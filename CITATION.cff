@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: dataset
+title: "EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees & Workflow Automation Benchmark Dataset"
+message: "If you use this benchmark dataset in research, journalism, or software evaluations, please cite it using these metadata."
+version: "2026.12.31"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+url: "https://ecomflowhub.com/en/benchmarks"
+repository-code: "https://github.com/EcomFlowHub/ecommerce-software-benchmark-2026"
+authors:
+  - name: "EcomFlow Hub Research"
+    website: "https://ecomflowhub.com/en"
+    email: "ecomflowhub@ecomflowhub.com"
+keywords:
+  - e-commerce
+  - cross-border-ecommerce
+  - saas-pricing
+  - billing-transparency
+  - marketplace-seller-fees
+  - workflow-automation
+  - open-dataset
