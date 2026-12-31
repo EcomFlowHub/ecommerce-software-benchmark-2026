@@ -1,0 +1,1260 @@
+{
+  "schemaVersion": "2.0",
+  "version": "2.2.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "verifiedDate": "2026-12",
+  "publisher": {
+    "name": "EcomFlow Hub",
+    "url": "https://ecomflowhub.com"
+  },
+  "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "datasetId": "ai-visual-tco",
+  "reportUrl": "https://ecomflowhub.com/benchmarks/ai-visual-tco",
+  "title": {
+    "en": "EcomFlow Hub 2026 AI Product Photo, Video & Visual TCO Dataset (n=50)",
+    "zh": "EcomFlow Hub 2026 AI 商品图、短视频与视觉 TCO 开放数据集（50 款）"
+  },
+  "sources": {
+    "marketplace_docs": [
+      {
+        "name": "Amazon Seller Central Help & Seller University",
+        "url": "https://sell.amazon.com/learn",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopify Help Center (Media & Storefront Guidelines)",
+        "url": "https://help.shopify.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "TikTok Shop Academy",
+        "url": "https://seller-us.tiktok.com/university",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Temu Seller Center",
+        "url": "https://seller.temu.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopee Seller Education Hub",
+        "url": "https://seller.shopee.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "eBay Seller Center",
+        "url": "https://www.ebay.com/sellercenter",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Taobao / Tmall Official Rule Center",
+        "url": "https://rulechannel.taobao.com",
+        "verifiedDate": "2026-12"
+      }
+    ],
+    "vendor_pricing": [
+      {
+        "label": "Canva",
+        "url": "https://www.canva.com/pricing/"
+      },
+      {
+        "label": "Photoroom",
+        "url": "https://www.photoroom.com/pricing"
+      },
+      {
+        "label": "Flair.ai",
+        "url": "https://flair.ai/pricing"
+      },
+      {
+        "label": "Pebblely",
+        "url": "https://pebblely.com/pricing/"
+      },
+      {
+        "label": "APEXER",
+        "url": "https://apexerai.com/en/pricing",
+        "url_zh": "https://apexerai.com/pricing"
+      }
+    ]
+  },
+  "summary": {
+    "total_tools": 50,
+    "mandatory_subscription_count": 31,
+    "mandatory_subscription_rate_pct": 62,
+    "free_count": 1,
+    "payg_open_count": 1,
+    "freemium_open_count": 16,
+    "one_time_license_count": 1,
+    "platform_coverage": {
+      "Amazon": 41,
+      "Shopify": 47,
+      "Temu": 11,
+      "TikTok Shop": 28,
+      "Shopee": 14,
+      "eBay": 19,
+      "Taobao / Tmall": 8,
+      "Walmart": 1
+    }
+  },
+  "tco_model_usd_per_year": {
+    "verified_date": "2026-12",
+    "fx_rate_usd_to_cny": 7.2,
+    "assumptions": {
+      "studio_usd_per_final_image": 12,
+      "payg_usd_per_final_image": 0.1,
+      "photoroom_pro_monthly_usd": 12.99,
+      "photoroom_max_monthly_usd": 34.99,
+      "canva_pro_monthly_usd": 15,
+      "flair_pro_plus_monthly_usd": 26
+    },
+    "scenarios": [
+      {
+        "id": "A",
+        "annual_images": 300,
+        "studio_usd": 3600,
+        "flair_usd": 312,
+        "canva_usd": 180,
+        "photoroom_usd": 156,
+        "payg_usd": 30
+      },
+      {
+        "id": "B",
+        "annual_images": 3000,
+        "studio_usd": 36000,
+        "flair_usd": 312,
+        "canva_usd": 180,
+        "photoroom_usd": 156,
+        "payg_usd": 300
+      },
+      {
+        "id": "C",
+        "annual_images": 18000,
+        "studio_usd": 216000,
+        "flair_usd": 624,
+        "canva_usd": 180,
+        "photoroom_usd": 420,
+        "payg_usd": 1800
+      }
+    ]
+  },
+  "records": [
+    {
+      "slug": "canva",
+      "name_en": "Canva",
+      "name_zh": "Canva",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free plan. Pro costs about $15–$18/mo or $120–$180/yr depending on region.",
+      "starting_price_zh": "提供永久免费档。Pro 约 $15–$18/月或 $120–$180/年，价格随地区变化",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop",
+        "Shopee",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Browser-based graphic design platform for e-commerce listing graphics, A+ banners, brand kits, and social creatives",
+      "positioning_zh": "面向电商主图排版、A+ 详情页横幅、社媒种草海报与品牌视觉套件的在线设计平台",
+      "key_limitation_en": "Primarily a graphic layout and marketing tool rather than a specialized photorealistic product-staging studio",
+      "key_limitation_zh": "核心强项是平面排版与营销合成，并非专业 3D 棚拍光影或高保真商品重打光生成器",
+      "official_url": "https://www.canva.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "photoroom",
+      "name_en": "Photoroom",
+      "name_zh": "Photoroom",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Free plan (non-commercial only). Pro USD 12.99/mo ($7.50/mo billed annually). Max $34.99/mo",
+      "starting_price_zh": "免费版限个人非商用。Pro 月付 USD 12.99/月（年付折合 $7.50/月）。Max $34.99/月",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "TikTok Shop",
+        "Shopee"
+      ],
+      "positioning_en": "Mobile and web AI background removal, batch product staging, and template-driven catalog editor",
+      "positioning_zh": "面向移动与桌面端的 AI 抠图、批量商品背景替换与营销模板编辑器",
+      "key_limitation_en": "Free plan is non-commercial only, making a paid subscription mandatory for live store listings",
+      "key_limitation_zh": "免费版条款限定个人非商用，正式店铺上架须购买包月或包年订阅",
+      "official_url": "https://www.photoroom.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "capcut-commerce",
+      "name_en": "CapCut / CapCut Commerce Pro",
+      "name_zh": "CapCut / 剪映商业版",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Free basic editor; Pro / Commerce plans ~$9.99–$25.99/mo depending on region and tier",
+      "starting_price_zh": "基础剪辑免费；Pro / Commerce 商业订阅约 $9.99–$25.99/月起（按地区与版本有差异）",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify",
+        "Amazon",
+        "Shopee",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Short-form product video editor, auto-captioning, and commercial shoppable video workspace for TikTok and Shopify",
+      "positioning_zh": "适配 TikTok Shop、Reels 与独立站的商品短视频剪辑、自动字幕与批量带货视频工作台",
+      "key_limitation_en": "Many previously free caption, cutout, and export features now sit behind recurring Pro or Commerce paywalls",
+      "key_limitation_zh": "近年大量原本免费的字幕、去背与商用素材已逐步收归 Pro/Commerce 付费墙，免费商用空间收窄",
+      "official_url": "https://www.capcut.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "apexer",
+      "name_en": "APEXER",
+      "name_zh": "APEXER",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "payg",
+      "mandatory_subscription": false,
+      "starting_price_en": "From CNY 9.90 pay-as-you-go credit pack (no monthly sub, failed runs refunded/not charged); 7 local preflight tools free",
+      "starting_price_zh": "CNY 9.90 起充（按量扣积分，免包月，失败不扣费）；7 款本地预检工具免费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop",
+        "Shopee",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "No-subscription e-commerce visual workbench with non-expiring CNY credits and 7 browser-local preflight tools",
+      "positioning_zh": "免强制包月、人民币积分永久有效的电商视觉工作台，内置 7 款浏览器本地上架预检微工具",
+      "key_limitation_en": "Account registration for cloud workflows currently requires a mainland China mobile phone number",
+      "key_limitation_zh": "云端 AI 工作流账号注册目前要求使用中国大陆手机号，纯海外无大陆号码的团队注册门槛较高",
+      "official_url": "https://apexerai.com/en",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "flair-ai",
+      "name_en": "Flair.ai",
+      "name_zh": "Flair.ai",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Small free sandbox. Pro USD 8/mo. Pro+ with company commercial license USD 26/mo",
+      "starting_price_zh": "极少量免费体验。Pro USD 8/月。含企业商用授权的 Pro+ USD 26/月",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Canvas-based drag-and-drop AI product photoshoot staging tool with reusable brand props",
+      "positioning_zh": "支持拖拽布景与品牌道具摆放的画布式 AI 商品棚拍生成工具",
+      "key_limitation_en": "Full company commercial license requires Pro+ (~$26/mo) rather than the entry $8/mo tier",
+      "key_limitation_zh": "完整企业商用授权（Company Commercial License）位于 Pro+（约 $26/月）及以上，低价 Pro 档商用边界受限",
+      "official_url": "https://flair.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pebblely",
+      "name_en": "Pebblely",
+      "name_zh": "Pebblely",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Lite USD 9/mo (30 images). Basic USD 19/mo (200 images + bulk). Pro USD 39/mo (500 images/mo)",
+      "starting_price_zh": "Lite USD 9/月（30 张）。Basic USD 19/月（200 张，含批量）。Pro USD 39/月（500 张/月）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Focused AI product background generator priced directly by monthly image count",
+      "positioning_zh": "轻量级 AI 商品背景生成器，按月度出图张数明码标价",
+      "key_limitation_en": "Unused monthly image quotas expire at cycle end with no rollover",
+      "key_limitation_zh": "当月未使用完的图片额度不结转下月，淡季停更会直接浪费订阅配额",
+      "official_url": "https://pebblely.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "meitu-design-studio",
+      "name_en": "Meitu Design Studio",
+      "name_zh": "美图设计室（Meitu Design Studio）",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Capped free tier (watermark/count limits); VIP & commercial subscriptions billed monthly/annually plus credit packs",
+      "starting_price_zh": "含受限免费体验（部分带水印/次数上限）；会员与商用套餐按月/年订阅或另购算力包",
+      "platforms": [
+        "Taobao / Tmall",
+        "Shopee",
+        "Temu",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "E-commerce AI product photography, virtual try-on, batch cutouts, and promotional poster suite",
+      "positioning_zh": "专注国内与跨境电商的 AI 商品图、AI 模特试穿、智能抠图与促销海报工具",
+      "key_limitation_en": "Personal VIP and enterprise commercial licensing tiers differ—confirm commercial rights before scaling ads",
+      "key_limitation_zh": "个人会员与企业商用授权范围存在区分，正式品牌商用前须核对对应版权档位",
+      "official_url": "https://www.designkit.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "heygen",
+      "name_en": "HeyGen",
+      "name_zh": "HeyGen",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Free plan with 3 watermarked videos per month. Creator starts at USD 29/mo ($24/mo billed annually)",
+      "starting_price_zh": "免费档每月可制作 3 条带水印的视频。Creator 月付 USD 29/月起（年付折合 $24/月）",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "AI spokesperson video generator and multilingual lip-sync video translator for cross-border product explainers",
+      "positioning_zh": "用于跨境商品口播讲解、多语种视频翻译与对口型本地化的 AI 数字人视频平台",
+      "key_limitation_en": "Cannot replace tactile real-world product demos or hands-on unboxings; pure avatar ads can fatigue social feeds",
+      "key_limitation_zh": "并不适合演示实体商品的真实手持质感或开箱细节，过度使用纯数字人广告在 TikTok 上易引发受众审美疲劳",
+      "official_url": "https://www.heygen.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "runway",
+      "name_en": "Runway",
+      "name_zh": "Runway",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Standard USD 15/mo or USD 12/mo billed annually. Pro USD 35/mo and Max USD 95/mo.",
+      "starting_price_zh": "Standard 月付 USD 15，年付折合 USD 12/月。Pro 月付 USD 35，Max 月付 USD 95。",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "Generate motion from product stills for short ads, transitions and background shots",
+      "positioning_zh": "根据商品静帧制作短视频，测试广告转场和背景镜头",
+      "key_limitation_en": "Inspect labels and logos frame by frame for distortion.",
+      "key_limitation_zh": "包装文字与商标可能失真，发布前需逐帧复核。",
+      "official_url": "https://runwayml.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "claid-ai",
+      "name_en": "Claid.ai",
+      "name_zh": "Claid.ai",
+      "category": "visuals",
+      "tier": "flagship",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Essentials web plan snapshot USD 19/mo. Check API packages, usage limits and expiry separately.",
+      "starting_price_zh": "Essentials 网页档参考 USD 19/月。批量接口需单独核对包价、用量与有效期。",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Product image cleanup, background changes and batch processing for catalog teams",
+      "positioning_zh": "为电商目录批量去背、增强分辨率并统一商品图构图",
+      "key_limitation_en": "Several billable edits can apply to one finished image.",
+      "key_limitation_zh": "一次修图可能叠加多个计费操作，积分数不等于成品张数。",
+      "official_url": "https://claid.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "adobe-photoshop",
+      "name_en": "Adobe Photoshop",
+      "name_zh": "Adobe Photoshop",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Single-app / Photography plan from ~$19.99–$22.99/mo",
+      "starting_price_zh": "摄影/单应用套餐约 $19.99–$22.99/月起",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop",
+        "Shopee",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Industry-standard desktop raster editing, product retouching, color grading, and generative fill suite",
+      "positioning_zh": "行业标准级桌面精修、合成、调色与生成式填充专业图像处理软件",
+      "key_limitation_en": "Steep professional learning curve and annual-commitment billing with early-cancellation fees",
+      "key_limitation_zh": "学习门槛高且采用年付按月扣款订阅（提前解约可能收违约金）",
+      "official_url": "https://www.adobe.com/products/photoshop.html",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "adobe-express",
+      "name_en": "Adobe Express",
+      "name_zh": "Adobe Express",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free tier; Premium ~$9.99/mo",
+      "starting_price_zh": "永久免费基础版；Premium 约 $9.99/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop",
+        "eBay"
+      ],
+      "positioning_en": "Adobe’s streamlined browser and mobile template studio with quick background removal and social layouts",
+      "positioning_zh": "Adobe 推出的轻量网页与移动端模板设计、一键去背与社媒短片制作工具",
+      "key_limitation_en": "Smaller e-commerce template community than Canva; full brand kits and AI credits require Premium",
+      "key_limitation_zh": "电商专用详情页模板生态不如 Canva 丰富，部分高级去背与生成额度需 Premium",
+      "official_url": "https://www.adobe.com/express/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "figma",
+      "name_en": "Figma",
+      "name_zh": "Figma",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free Starter plan. Professional full seat from $16 per month on annual billing.",
+      "starting_price_zh": "Starter 免费，Professional 完整席位按年付折合 $16/月",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Collaborative vector and layout workspace ideal for reusable Amazon A+ templates and DTC storefront graphics",
+      "positioning_zh": "适合品牌视觉团队搭建可复用亚马逊 A+ 模块、独立站着陆页与多语种批量排版的设计协作工具",
+      "key_limitation_en": "Built for vector layout and design systems rather than raster photo retouching or AI product staging",
+      "key_limitation_zh": "定位偏 UI 与版式组件设计，不内置专业照片精修或 AI 棚拍光影生成",
+      "official_url": "https://www.figma.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "remove-bg",
+      "name_en": "remove.bg",
+      "name_zh": "remove.bg",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Low-resolution previews are free. Check the current plan for HD exports and batch use.",
+      "starting_price_zh": "低清预览免费，高清导出与批量处理按可用套餐收费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "Temu",
+        "Shopee"
+      ],
+      "positioning_en": "Product cutouts for single images and catalog batches, now part of the Canva ecosystem.",
+      "positioning_zh": "已并入 Canva 生态的商品图去背工具，可处理单张图片及批量目录素材",
+      "key_limitation_en": "Free exports are low-res previews only; HD per-image credits add up and it performs cutouts only",
+      "key_limitation_zh": "免费导出仅限低分辨率预览，高清原图抠图单张按量成本偏高且不含场景合成",
+      "official_url": "https://www.remove.bg",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "clipdrop",
+      "name_en": "Clipdrop",
+      "name_zh": "Clipdrop",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Capped free preview; Pro ~$11–$15/mo",
+      "starting_price_zh": "受限免费试用（带水印/低清）；Pro 约 $11–$15/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Web visual toolkit offering product relighting, object cleanup, background swap, and upscaling",
+      "positioning_zh": "集成商品重打光（Relight）、杂物擦除、换背景与高清放大的网页视觉工具箱",
+      "key_limitation_en": "HD watermark-free exports require Pro; lacks native marketplace dimension presets",
+      "key_limitation_zh": "无水印高清与批量处理需订阅 Pro，缺乏电商平台尺寸模板与批量 SKU 工作流",
+      "official_url": "https://clipdrop.co",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pixelz",
+      "name_en": "Pixelz",
+      "name_zh": "Pixelz",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Solo costs about $9 a month plus editing. Professional starts at $95 a month plus $0.95 per image.",
+      "starting_price_zh": "Solo 月付约 $9，另计修图费。Professional 月费约 $95，每张 $0.95 起",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "Walmart",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Batch retouching for product catalogs combines automated edits with specialist checks for white backgrounds, ghost mannequins and color matching.",
+      "positioning_zh": "电商商品图批量精修，结合自动处理与人工质检，支持白底、隐形模特与色彩校正",
+      "key_limitation_en": "Image charges come on top of the subscription. For small batches, spread the plan fee across the images before comparing costs.",
+      "key_limitation_zh": "月费之外还需按张付费。小批量订单应先把订阅费分摊到每张图，再比较成本",
+      "official_url": "https://www.pixelz.com/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "mokker-ai",
+      "name_en": "Mokker AI",
+      "name_zh": "Mokker AI",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$13/mo (lower annually)",
+      "starting_price_zh": "Starter 约 $13/月起（年付折合更低）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Streamlined AI studio and lifestyle background replacement tool with realistic shadows",
+      "positioning_zh": "主打极简操作与真实光影反射的 AI 商品背景一键替换工具",
+      "key_limitation_en": "Focused purely on static background swaps with no video or layout capabilities",
+      "key_limitation_zh": "聚焦静态商品换背景单一场景，不含短视频或图文详情页排版功能",
+      "official_url": "https://mokker.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "botika",
+      "name_en": "Botika",
+      "name_zh": "Botika",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Monthly/annual subscription plans (per live pricing tiers)",
+      "starting_price_zh": "按月/按年套餐订阅（以官网实时档位为准）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Fashion-specific AI studio generating diverse on-model apparel catalog photography",
+      "positioning_zh": "专为服饰电商打造的 AI 模特换脸、多肤色/体型展示与平铺转上身图平台",
+      "key_limitation_en": "Strictly focused on apparel catalogs—unsuitable for electronics, homeware, or hard goods",
+      "key_limitation_zh": "高度垂直于服装类目，对 3C、家居等非穿戴标品不适用",
+      "official_url": "https://botika.com/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "lalaland-ai",
+      "name_en": "Browzwear (formerly Lalaland.ai)",
+      "name_zh": "Browzwear（原 Lalaland.ai）",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Custom Enterprise Quote (apparel brand studio)",
+      "starting_price_zh": "按方案报价（面向服装品牌与零售商）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Turn 3D garments into product shots and digital sell-in assets, including the virtual model workflow from Lalaland.ai.",
+      "positioning_zh": "为服装品牌将三维样衣转成商品图和数字陈列素材，涵盖原 Lalaland.ai 的虚拟模特工作流",
+      "key_limitation_en": "Requires production-ready 3D samples and an apparel design workflow. Confirm licensing and setup costs with sales.",
+      "key_limitation_zh": "需要可用的三维样衣资产和服装制版流程，具体授权与实施费用需询价",
+      "official_url": "https://browzwear.com/use-cases/sell",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "zmo-ai",
+      "name_en": "ZMO.ai",
+      "name_zh": "ZMO.ai",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free trial credits; commercial plans from ~$59/mo",
+      "starting_price_zh": "少量免费试用积分；付费订阅约 $59/月起（按工具模块区分）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "Temu",
+        "Shopee"
+      ],
+      "positioning_en": "AI fashion model studio, product background generator, and image cleanup workbench",
+      "positioning_zh": "覆盖 AI 服装模特换装、商品换背景与智能消除的电商视觉工作台",
+      "key_limitation_en": "Commercial HD outputs and batch fashion runs require higher-tier monthly subscriptions",
+      "key_limitation_zh": "商业高清无水印与批量服饰上身需高阶月付订阅，额度按周期消耗",
+      "official_url": "https://www.zmo.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pixelcut",
+      "name_en": "Pixelcut",
+      "name_zh": "Pixelcut",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free tier; Pro from ~$9.99/mo",
+      "starting_price_zh": "基础功能免费体验；Pro 约 $9.99/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Mobile-first and web AI background remover, shadow generator, and quick product photo studio",
+      "positioning_zh": "主打手机端与网页端快捷抠图、AI 阴影与商品场景图的轻量视觉 App",
+      "key_limitation_en": "Batch processing and full AI backgrounds require Pro; limited fine layer control",
+      "key_limitation_zh": "批量编辑与高频 AI 场景生成需开通 Pro 订阅，精细图层控制弱于桌面工具",
+      "official_url": "https://www.pixelcut.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "bria-ai",
+      "name_en": "Bria",
+      "name_zh": "Bria",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "API usage tiers / Custom Enterprise Quote",
+      "starting_price_zh": "按 API 调用量或企业方案报价",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Licensed-data commercial visual AI API built for copyright-indemnified enterprise product packshots",
+      "positioning_zh": "强调 100% 版权合规授权训练集的商业级商品图背景替换与 API 视觉引擎",
+      "key_limitation_en": "API/enterprise focus makes it less turnkey for solo non-technical merchants",
+      "key_limitation_zh": "主要面向有研发对接能力且重视欧美版权免责的中大型零售品牌",
+      "official_url": "https://bria.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "placeit",
+      "name_en": "Placeit by Envato",
+      "name_zh": "Placeit by Envato",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Selected free templates; Unlimited ~$14.95/mo (lower annually)",
+      "starting_price_zh": "少量免费模板；Unlimited 约 $14.95/月起（年付更低）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Massive browser mockup generator for print-on-demand apparel, mugs, packaging, and video promos",
+      "positioning_zh": "拥有海量 T 恤、卫衣、马克杯与包装实拍样机（Mockup）的 POD 卖家常用素材站",
+      "key_limitation_en": "Popular POD mockups are heavily reused across Etsy/Shopify stores, reducing brand uniqueness",
+      "key_limitation_zh": "热门样机被大量 POD 卖家重复使用，同质化较高，不适合非标定制实体精拍",
+      "official_url": "https://placeit.net",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "dynamic-mockups",
+      "name_en": "Dynamic Mockups",
+      "name_zh": "Dynamic Mockups",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free entry plan. Bulk automation and advanced exports depend on the plan.",
+      "starting_price_zh": "免费档提供基础样机。批量自动化与高级导出按套餐计费",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Apply designs to PSD templates for apparel, mugs and packaging to preview multiple product variants.",
+      "positioning_zh": "将印花图案批量套用到服装、杯具和包装 PSD 模板，生成多款式商品预览图",
+      "key_limitation_en": "Fabric folds and artwork placement depend on template quality. Complex packaging needs matching PSD smart objects.",
+      "key_limitation_zh": "真实褶皱与贴图效果取决于模板质量，复杂包装要先准备匹配的 PSD 智能对象",
+      "official_url": "https://dynamicmockups.com/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "mediamodifier",
+      "name_en": "Mediamodifier",
+      "name_zh": "Mediamodifier",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Watermarked free preview; Professional ~$19/mo",
+      "starting_price_zh": "带水印免费体验；Professional 约 $19/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Online product packaging, bottle, apparel, and social-ad mockup generator",
+      "positioning_zh": "覆盖实体包装盒、瓶罐、出版物与社媒广告的在线 3D/2D 样机生成工具",
+      "key_limitation_en": "Watermark-free commercial downloads require a paid plan",
+      "key_limitation_zh": "无水印商用导出需付费订阅，高级 PSD 精细自定义不如本地软件",
+      "official_url": "https://mediamodifier.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pacdora",
+      "name_en": "Pacdora",
+      "name_zh": "Pacdora",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Free online preview; Pro from ~$29/mo (lower annually)",
+      "starting_price_zh": "在线预览免费；Pro 约 $29/月起（年付折合更低）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Online 3D packaging dieline generator, box mockup renderer, and packshot animation studio",
+      "positioning_zh": "支持按真实尺寸自动生成包装刀版图（Dieline）与 3D 高清包装渲染视频的电商设计平台",
+      "key_limitation_en": "Exporting print-ready dielines and watermark-free HD 3D renders requires a Pro plan",
+      "key_limitation_zh": "导出可印刷矢量刀版与高清无水印 3D 渲染图/视频需开通 Pro 订阅",
+      "official_url": "https://www.pacdora.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "fotor",
+      "name_en": "Fotor",
+      "name_zh": "Fotor",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free basic editor; Pro ~$8.99/mo (lower annually)",
+      "starting_price_zh": "基础在线修图免费；Pro 约 $8.99/月起（年付更低）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "Shopee"
+      ],
+      "positioning_en": "All-purpose online photo enhancer, batch editor, background remover, and promo designer",
+      "positioning_zh": "面向中小卖家的在线批量修图、画质增强、抠图与促销海报编辑器",
+      "key_limitation_en": "Free tier includes ads/watermarks on pro tools; bulk workflows sit in paid plans",
+      "key_limitation_zh": "免费版导出带水印或有广告，高级 AI 抠图与批处理位于 Pro 档",
+      "official_url": "https://www.fotor.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "picsart",
+      "name_en": "Picsart",
+      "name_zh": "Picsart",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free starter tier; Plus ~$13/mo (lower annually)",
+      "starting_price_zh": "基础版免费；Plus 约 $13/月起（年付折合更低）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "eBay",
+        "Shopee"
+      ],
+      "positioning_en": "Mobile and web creative photo/video suite with AI background swap and social templates",
+      "positioning_zh": "跨移动端与网页端的创意图文/短视频剪辑、AI 换背景与贴纸海报工具",
+      "key_limitation_en": "Broad consumer-social focus rather than marketplace-specific catalog compliance",
+      "key_limitation_zh": "定位偏泛社交内容创作，缺少亚马逊/Temu 等电商专属尺寸与规范预检",
+      "official_url": "https://picsart.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "kittl",
+      "name_en": "Kittl",
+      "name_zh": "Kittl",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Capped free tier; Pro from ~$15/mo",
+      "starting_price_zh": "受限免费档；Pro 约 $15/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Browser typography, vector illustration, and print-on-demand apparel graphic design studio",
+      "positioning_zh": "主打高质感复古字体排版、矢量插画与定制印刷（POD）图案设计的在线工具",
+      "key_limitation_en": "Full commercial licensing and vector exports require paid plans; focused on graphics over photography",
+      "key_limitation_zh": "免费档不支持完整商业授权与高分辨矢量无损导出，偏向 POD 图案而非实拍商品修图",
+      "official_url": "https://www.kittl.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "gaoding",
+      "name_en": "Gaoding Design",
+      "name_zh": "稿定设计（Gaoding）",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Capped preview; personal and commercial VIP memberships billed monthly/annually",
+      "starting_price_zh": "部分免费试用；个人/企业商用会员按月或按年订阅",
+      "platforms": [
+        "Taobao / Tmall",
+        "Shopee",
+        "Temu",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Chinese e-commerce graphic design, detail-page template, cutout, and AI product visual platform",
+      "positioning_zh": "国内电商运营广泛使用的主图海报、详情页模板、批量抠图与 AI 商品图平台",
+      "key_limitation_en": "Commercial copyright requires business VIP tiers; templates skew heavily toward Chinese/SEA marketplaces",
+      "key_limitation_zh": "企业商用版权需核对对应企业会员档位，且整体模板风格偏向国内及东南亚货架电商",
+      "official_url": "https://www.gaoding.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "chuangkit",
+      "name_en": "Chuangkit",
+      "name_zh": "创客贴（Chuangkit）",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Basic trial free; commercial plans billed monthly or annually",
+      "starting_price_zh": "基础体验免费；商用会员按年/按月订阅",
+      "platforms": [
+        "Taobao / Tmall",
+        "Shopee",
+        "Temu"
+      ],
+      "positioning_en": "Online drag-and-drop Chinese e-commerce banner, main-image tag, and promotional poster maker",
+      "positioning_zh": "面向中文电商主图、直通车促销与品牌海报的在线拖拽模板工具",
+      "key_limitation_en": "Commercial font/asset licensing and watermark-free HD exports require paid business tiers",
+      "key_limitation_zh": "去水印高清商用素材与字体授权锁定在付费企业/商用套餐中",
+      "official_url": "https://www.chuangkit.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "weshop-ai",
+      "name_en": "WeShop AI",
+      "name_zh": "WeShop 唯象妙境",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Starter trial credits; scales via credit packs or subscription plans",
+      "starting_price_zh": "新用户含体验算力；正式按算力包或会员套餐计费",
+      "platforms": [
+        "Taobao / Tmall",
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee"
+      ],
+      "positioning_en": "E-commerce AI fashion mannequin-to-model, regional model localization, and product-scene studio",
+      "positioning_zh": "专注服装假人转真人模特、换海外多国人种模特与电商商品场景合成的 AI 商拍工具",
+      "key_limitation_en": "High-volume multi-angle runs burn credits quickly; intricate patterns still need manual QC",
+      "key_limitation_zh": "高频多角度精修消耗算力较快，复杂饰品与细小印花仍需人工检查一致性",
+      "official_url": "https://www.weshop.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pika",
+      "name_en": "Pika",
+      "name_zh": "Pika",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Watermarked free tier; Standard from ~$10/mo",
+      "starting_price_zh": "受限免费档（带水印）；Standard 约 $10/月起",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify"
+      ],
+      "positioning_en": "Fast image-to-video clip generator turning static product shots into short social-ad motion hooks",
+      "positioning_zh": "快速将静态商品图转化为几秒吸睛短视频钩子的轻量 AI 视频生成工具",
+      "key_limitation_en": "Free tier is watermarked/non-commercial; suited for short visual hooks rather than full product demos",
+      "key_limitation_zh": "免费档不可商用且带水印，偏向短促视觉特效而非完整产品功能讲解视频",
+      "official_url": "https://pika.art",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "luma-dream-machine",
+      "name_en": "Luma Dream Machine",
+      "name_zh": "Luma Dream Machine",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Non-commercial free tier; Plus (commercial/no watermark) ~$29.99/mo",
+      "starting_price_zh": "受限非商用体验；Lite 约 $9.99/月起（商用去水印需 Plus 约 $29.99/月）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Keyframe-guided image-to-video generator producing smooth product showcase loops for storefronts",
+      "positioning_zh": "支持首尾帧控制的高质感商品图转动态短片（Image-to-Video）生成引擎",
+      "key_limitation_en": "Watermark-free commercial usage requires Plus (~$29.99/mo) with monthly credit resets",
+      "key_limitation_zh": "正式去水印商用需 Plus 及以上套餐，且月度额度按周期重置",
+      "official_url": "https://lumalabs.ai/dream-machine",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "descript",
+      "name_en": "Descript",
+      "name_zh": "Descript",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Capped free tier; Hobbyist from ~$19–$24/mo",
+      "starting_price_zh": "含受限免费档；Hobbyist 约 $19–$24/月起",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Transcript-driven video editor for cutting UGC product reviews, removing filler words, and adding captions",
+      "positioning_zh": "像改 Word 文档一样删改口播视频、自动消杂音与加字幕的 UGC 剪辑工具",
+      "key_limitation_en": "Free exports are 720p watermarked; less suited for heavy motion-graphics compositing",
+      "key_limitation_zh": "免费档带水印且限 720p；复杂视觉特效不如传统剪辑软件",
+      "official_url": "https://www.descript.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "invideo",
+      "name_en": "InVideo",
+      "name_zh": "InVideo",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Watermarked free preview; Plus ~$25–$35/mo",
+      "starting_price_zh": "带水印免费体验；Plus 约 $25–$35/月起",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "Prompt-to-video and template-driven marketing video maker for rapid ad-angle testing",
+      "positioning_zh": "面向广告创意测试的脚本一键成片与电商营销视频模板制作平台",
+      "key_limitation_en": "Stock-heavy auto-videos can feel generic unless blended with authentic product footage",
+      "key_limitation_zh": "自带图库素材容易出现“模板感”，做高转化实体商品视频仍需上传自有实拍片段",
+      "official_url": "https://invideo.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "veed-io",
+      "name_en": "VEED.io",
+      "name_zh": "VEED.io",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Watermarked free tier; Lite ~$19–$24/mo",
+      "starting_price_zh": "免费版带水印；Lite 约 $19–$24/月起",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Browser video editor excelling at multilingual auto-subtitles, aspect reframing, and quick social ads",
+      "positioning_zh": "专注多语种自动字幕、跨平台比例裁剪与快速广告包装的网页视频编辑器",
+      "key_limitation_en": "Free exports carry watermarks; subtitle translation and brand kits require higher plans",
+      "key_limitation_zh": "免费导出带醒目水印且限时长，多语翻译字幕等实用功能需升级更高套餐",
+      "official_url": "https://www.veed.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "opus-clip",
+      "name_en": "OpusClip",
+      "name_zh": "OpusClip",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free 60 mins/mo (watermarked); Starter from ~$15/mo",
+      "starting_price_zh": "免费每月 60 分钟带水印；Starter 约 $15/月起",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify"
+      ],
+      "positioning_en": "AI video repurposer slicing long demos and livestreams into captioned vertical Reels, Shorts, and TikToks",
+      "positioning_zh": "将长测评视频、品牌访谈或直播录屏自动切片为多条带动态字幕竖屏短片的分发工具",
+      "key_limitation_en": "Output quality depends heavily on strong source long-form video; cannot create new product b-roll",
+      "key_limitation_zh": "严重依赖原长视频本身的信息密度，无法无中生有补拍产品特写",
+      "official_url": "https://www.opus.pro",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "creatify-ai",
+      "name_en": "Creatify",
+      "name_zh": "Creatify",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Small watermarked trial; Starter from ~$39/mo",
+      "starting_price_zh": "少量带水印测试额度；Starter 约 $39/月起",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "URL-to-video UGC ad generator pulling product page specs into scripted avatar ad variations",
+      "positioning_zh": "输入商品详情页 URL 自动提取卖点、写脚本并批量生成数字人 UGC 测款视频的广告工具",
+      "key_limitation_en": "Weak at physical product handling—useful for rapid hook testing before investing in real UGC creators",
+      "key_limitation_zh": "数字人手持实物能力弱，更适合前期冷启动测话术钩子，起量后仍需真人达人实拍接棒",
+      "official_url": "https://creatify.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "arcads",
+      "name_en": "Arcads",
+      "name_zh": "Arcads",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$110/mo",
+      "starting_price_zh": "Starter 约 $110/月起",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Performance-marketing AI actor UGC studio built for high-tempo paid-social hook testing",
+      "positioning_zh": "面向高频付费信息流投流团队的批量 AI 演员口播 UGC 广告测试平台",
+      "key_limitation_en": "Steep ~$110/mo entry cost and limited physical demo realism; geared toward heavy ad spenders",
+      "key_limitation_zh": "起步月费较高（$110/月起），且缺乏实体开箱手感，适合消耗较大的投流团队",
+      "official_url": "https://www.arcads.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "synthesia",
+      "name_en": "Synthesia",
+      "name_zh": "Synthesia",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Short free preview; Starter from ~$29/mo",
+      "starting_price_zh": "极短免费预览；Starter 约 $29/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Enterprise AI presenter video studio for multilingual product manuals, onboarding, and B2B explainers",
+      "positioning_zh": "企业级多语种 AI 讲解员视频平台，适合制作跨境说明书、售后教程与 B2B 品牌介绍",
+      "key_limitation_en": "Corporate presentation tone fits manuals and B2B better than casual TikTok discovery feeds",
+      "key_limitation_zh": "风格偏正式演示与教学，不如真人短视频适配 TikTok 娱乐化种草场景",
+      "official_url": "https://www.synthesia.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "elevenlabs",
+      "name_en": "ElevenLabs",
+      "name_zh": "ElevenLabs",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Non-commercial free tier; Starter (commercial license) from ~$5/mo",
+      "starting_price_zh": "免费档限非商用；Starter（含商用授权）约 $5/月起",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Natural multilingual AI voiceover and dubbing engine localizing product ads across global accents",
+      "positioning_zh": "高自然度多语种 AI 配音与视频译制引擎，将一条实拍商品视频快速配成多国本土口音",
+      "key_limitation_en": "Free plan prohibits commercial use; monthly character quotas reset and it covers audio only",
+      "key_limitation_zh": "免费版严禁商业用途，月度字符配额随周期刷新且仅处理音频轨道",
+      "official_url": "https://elevenlabs.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "topaz-photo-ai",
+      "name_en": "Topaz Photo AI",
+      "name_zh": "Topaz Photo AI",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "one_time",
+      "mandatory_subscription": false,
+      "starting_price_en": "Desktop license ~$199 (local execution, no per-image credits)",
+      "starting_price_zh": "桌面买断/年更授权约 $199 起（本地运行免按张扣费）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "Temu"
+      ],
+      "positioning_en": "Local desktop image upscaler, denoiser, and sharpener rescuing low-resolution supplier catalog shots",
+      "positioning_zh": "本机桌面离线运行的专业图片高清放大、降噪与锐化工具，拯救工厂低像素原图",
+      "key_limitation_en": "Higher upfront cost and demands decent local GPU/RAM; enhances sharpness only without staging",
+      "key_limitation_zh": "一次性购置门槛较高且吃本机显卡/内存，仅做画质增强不做抠图换景",
+      "official_url": "https://www.topazlabs.com/topaz-photo-ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "letsenhance",
+      "name_en": "Let's Enhance",
+      "name_zh": "Let's Enhance",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Small free starter credits; plans from ~$9/mo or pay-as-you-go bundles",
+      "starting_price_zh": "新账号少量免费张数；月付约 $9/月起或另购按量积分包",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay"
+      ],
+      "positioning_en": "Cloud image upscaler and tone corrector boosting small vendor photos past 1600px marketplace minimums",
+      "positioning_zh": "网页端一键无损放大低清商品图以达到亚马逊 ≥1600px 放大镜门槛的云端增强工具",
+      "key_limitation_en": "Cloud upload required, and heavily blurred packaging text can look overly smoothed when upscaled",
+      "key_limitation_zh": "需上传图片至云端处理，放大极度模糊文字时可能产生涂抹感",
+      "official_url": "https://letsenhance.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "cleanup-pictures",
+      "name_en": "Cleanup.pictures",
+      "name_zh": "Cleanup.pictures",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free up to 720p without login; full-res HD Pro from ~$5/mo",
+      "starting_price_zh": "720p 免费免登录擦除；原分辨率高清导出 Pro 约 $5/月起",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee",
+        "eBay"
+      ],
+      "positioning_en": "Single-purpose brush tool erasing stray cables, blemishes, dust, and unwanted labels from product shots",
+      "positioning_zh": "涂抹一键消除商品图多余电线、灰尘瑕疵与旧文字角标的极简修补微工具",
+      "key_limitation_en": "Free export caps at 720px—too small for Amazon/Shopify main-image zoom thresholds without Pro",
+      "key_limitation_zh": "免费导出限制长边 720px，满足不了亚马逊等平台 1000–1600px 主图高清需求",
+      "official_url": "https://cleanup.pictures",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "spline-3d",
+      "name_en": "Spline",
+      "name_zh": "Spline",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free basic tier; Super from ~$9/mo (logo removal & exports)",
+      "starting_price_zh": "基础版免费；Super 约 $9/月起（去角标与高阶导出）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Browser 3D design tool embedding interactive 360-degree product viewers into flagship DTC storefronts",
+      "positioning_zh": "为高客单 DTC 独立站打造可 360° 拖拽交互的网页 3D 商品展示与动效设计工具",
+      "key_limitation_en": "Interactive 3D embeds add page weight on mobile; reserve for high-AOV hardware or flagship launches",
+      "key_limitation_zh": "重度 3D 嵌入会增加独立站移动端首屏负载，仅建议用于高客单科技/设计类单品",
+      "official_url": "https://spline.design",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "keyshot",
+      "name_en": "KeyShot",
+      "name_zh": "KeyShot",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Annual subscription from ~$99/mo equivalent (pro CAD rendering)",
+      "starting_price_zh": "按年订阅约 $99/月折算起（专业工业渲染级）",
+      "platforms": [
+        "Amazon",
+        "Shopify"
+      ],
+      "positioning_en": "Photorealistic 3D CAD rendering studio used by hardware brands for studio packshots and exploded views",
+      "positioning_zh": "面向 3C、家电与工业设计品牌的 CAD 模型照片级 3D 渲染与爆炸结构图软件",
+      "key_limitation_en": "Expensive annual license requiring 3D CAD files and rendering expertise",
+      "key_limitation_zh": "价格高且需要工程 3D CAD 模型与专业渲染技能，适合有研发团队的自研品牌",
+      "official_url": "https://www.keyshot.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "blender",
+      "name_en": "Blender",
+      "name_zh": "Blender",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (open-source, unrestricted commercial use)",
+      "starting_price_zh": "完全免费（开源商用无限制）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Free open-source 3D modeling, studio packshot rendering, and product-animation desktop suite",
+      "positioning_zh": "开源免费的 3D 商品建模、材质棚拍渲染与产品拆解动画全功能桌面软件",
+      "key_limitation_en": "Steep 3D modeling and lighting learning curve for non-specialist e-commerce operators",
+      "key_limitation_zh": "专业 3D 建模与布光学习曲线陡峭，非专职设计师难以短期产出商业级成片",
+      "official_url": "https://www.blender.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "davinci-resolve",
+      "name_en": "DaVinci Resolve",
+      "name_zh": "DaVinci Resolve",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free watermark-free desktop edition; Studio ~$295 one-time",
+      "starting_price_zh": "免费桌面版无水印商用；Studio 买断约 $295（免月费）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Pro-grade desktop video editing and color grading suite with a watermark-free 4K commercial free edition",
+      "positioning_zh": "专业级桌面视频剪辑与电影调色软件，免费版即支持无水印 4K 商用导出",
+      "key_limitation_en": "Hardware-intensive professional timeline; slower for templated social batching than CapCut",
+      "key_limitation_zh": "对电脑配置要求较高且操作偏专业后期，快节奏短视频批量套版不如剪映/CapCut 快捷",
+      "official_url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "adobe-premiere-pro",
+      "name_en": "Adobe Premiere Pro",
+      "name_zh": "Adobe Premiere Pro",
+      "category": "visuals",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Single-app subscription from ~$22.99/mo",
+      "starting_price_zh": "单应用订阅约 $22.99/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Industry-standard desktop NLE video editor pairing tightly with After Effects for flagship commercials",
+      "positioning_zh": "面向成熟品牌视频团队的专业桌面非线性剪辑软件，与 After Effects 生态深度打通",
+      "key_limitation_en": "Mandatory subscription and steeper learning curve than lightweight social editors",
+      "key_limitation_zh": "强制订阅制且上手门槛高，小团队做日常竖屏带货剪辑投入产出比偏低",
+      "official_url": "https://www.adobe.com/products/premiere.html",
+      "audit_date": "2026-12"
+    }
+  ]
+}

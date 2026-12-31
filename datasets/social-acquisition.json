@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": "2.0",
+  "version": "2.2.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "verifiedDate": "2026-12",
+  "publisher": {
+    "name": "EcomFlow Hub",
+    "url": "https://ecomflowhub.com"
+  },
+  "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "datasetId": "social-acquisition",
+  "reportUrl": "https://ecomflowhub.com/benchmarks/social-acquisition",
+  "title": {
+    "en": "EcomFlow Hub 2026 Social Acquisition, Retention & Outreach Tools Dataset (n=50)",
+    "zh": "EcomFlow Hub 2026 社媒引流、留存与获客自动化工具开放数据集（50 款）"
+  },
+  "sources": {
+    "marketplace_docs": [
+      {
+        "name": "Amazon Seller Central Help & Seller University",
+        "url": "https://sell.amazon.com/learn",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopify Help Center (Media & Storefront Guidelines)",
+        "url": "https://help.shopify.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "TikTok Shop Academy",
+        "url": "https://seller-us.tiktok.com/university",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Temu Seller Center",
+        "url": "https://seller.temu.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopee Seller Education Hub",
+        "url": "https://seller.shopee.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "eBay Seller Center",
+        "url": "https://www.ebay.com/sellercenter",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Taobao / Tmall Official Rule Center",
+        "url": "https://rulechannel.taobao.com",
+        "verifiedDate": "2026-12"
+      }
+    ],
+    "vendor_pricing": [
+      {
+        "label": "Klaviyo",
+        "url": "https://www.klaviyo.com/pricing"
+      },
+      {
+        "label": "Omnisend",
+        "url": "https://www.omnisend.com/pricing/"
+      },
+      {
+        "label": "Manychat",
+        "url": "https://manychat.com/pricing"
+      },
+      {
+        "label": "Buffer",
+        "url": "https://buffer.com/pricing"
+      },
+      {
+        "label": "Make",
+        "url": "https://www.make.com/en/pricing"
+      }
+    ]
+  },
+  "summary": {
+    "total_tools": 50,
+    "mandatory_subscription_count": 23,
+    "mandatory_subscription_rate_pct": 46,
+    "free_count": 1,
+    "payg_open_count": 0,
+    "freemium_open_count": 26,
+    "one_time_license_count": 0,
+    "platform_coverage": {
+      "Shopify": 50,
+      "TikTok Shop": 11,
+      "Amazon": 17,
+      "eBay": 3,
+      "Walmart": 1
+    }
+  },
+  "records": [
+    {
+      "slug": "klaviyo",
+      "name_en": "Klaviyo",
+      "name_zh": "Klaviyo",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free up to 250 active profiles (500 emails/mo). Email plans start at USD 20/mo by profile tier",
+      "starting_price_zh": "免费档（≤250 活跃联系人、500 封/月）。Email 付费档 USD 20/月起（按联系人梯度涨价）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "E-commerce email and SMS lifecycle automation platform deeply integrated with Shopify storefronts",
+      "positioning_zh": "与 Shopify 深度集成的电商邮件与短信（EDM / SMS）全生命周期自动化营销平台",
+      "key_limitation_en": "Profile-based pricing escalates quickly as lists grow—requires regular list-suppression hygiene",
+      "key_limitation_zh": "按活跃客户档案数（Active Profiles）阶梯计费，名单增长后月费爬升较快，需定期清理无效邮箱",
+      "official_url": "https://www.klaviyo.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "manychat",
+      "name_en": "Manychat",
+      "name_zh": "Manychat",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (25 active contacts/mo). Pro (2,500 contacts) USD 29/mo billed annually (USD 39/mo monthly)",
+      "starting_price_zh": "免费档（月限 25 活跃联系人）。Pro 含 2,500 联系人，年付折合 USD 29/月（月付 USD 39/月）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Social DM and comment-to-message automation across Instagram, TikTok, WhatsApp, and Messenger",
+      "positioning_zh": "覆盖 Instagram、TikTok、WhatsApp 与 Messenger 的社媒评论自动私信获客工具",
+      "key_limitation_en": "Free plan’s 25 monthly active contact limit is exhausted almost immediately on any viral post",
+      "key_limitation_zh": "免费版月活跃联系人额度极小（25 人），一旦单条视频起量必须立刻升级付费档",
+      "official_url": "https://manychat.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "buffer",
+      "name_en": "Buffer",
+      "name_zh": "Buffer",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (up to 3 channels, 10 queued posts each). Essentials USD 5/channel/mo annual ($6 monthly)",
+      "starting_price_zh": "永久免费档（≤3 频道、每频道 10 条队列）。Essentials 年付 USD 5/频道/月（月付 $6）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "Lightweight multi-channel social media scheduler priced transparently per connected channel",
+      "positioning_zh": "按连接社媒频道数量清晰计费的轻量级多平台定时发帖与排期工作台",
+      "key_limitation_en": "Free tier caps scheduled queue at 10 posts per channel and omits deeper engagement analytics",
+      "key_limitation_zh": "免费版单频道排期上限为 10 条且缺少深度数据报表与首评自动发布",
+      "official_url": "https://buffer.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "make",
+      "name_en": "Make",
+      "name_zh": "Make（原 Integromat）",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free tier (1,000 credits/mo, 2 scenarios). Core (10K credits) USD 12/mo annual (USD 16/mo monthly)",
+      "starting_price_zh": "永久免费档（1,000 credits/月，2 活跃场景）。Core（10K credits）年付折合 USD 12/月（月付 USD 16/月）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Visual no-code workflow automation engine connecting Shopify, spreadsheets, email, CRM, and social apps",
+      "positioning_zh": "可视化无代码跨应用自动化引擎，串联 Shopify、表单、邮件、CRM 与社媒工作流",
+      "key_limitation_en": "Requires basic comfort with data mapping, JSON structures, and webhook triggers",
+      "key_limitation_zh": "需要理解 Webhook、JSON 字段映射与轮询间隔等基础逻辑，有一定上手学习门槛",
+      "official_url": "https://www.make.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "omnisend",
+      "name_en": "Omnisend",
+      "name_zh": "Omnisend",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free tier (≤250 contacts, 500 emails/mo). Standard from USD 16/mo (Pro USD 59/mo with SMS credit)",
+      "starting_price_zh": "永久免费档（≤250 联系人、500 封/月）。Standard USD 16/月起（Pro USD 59/月含等额 SMS 额度）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Cost-efficient e-commerce email and SMS automation platform tailored for Shopify and WooCommerce stores",
+      "positioning_zh": "面向 Shopify 与 WooCommerce 独立站的高性价比邮件 + 短信（SMS）自动化留存平台",
+      "key_limitation_en": "Slightly smaller third-party integration ecosystem and narrower custom predictive analytics than Klaviyo",
+      "key_limitation_zh": "超深度自定义事件分群、第三方 App 生态广度与高阶预测分析略逊于 Klaviyo",
+      "official_url": "https://www.omnisend.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "hubspot-crm",
+      "name_en": "HubSpot CRM",
+      "name_zh": "HubSpot CRM",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free CRM core (USD 0). Paid suites vary by seat count and marketing contacts.",
+      "starting_price_zh": "核心 CRM 免费（USD 0）。付费套件按席位及营销联系人数分档",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Free-to-start CRM for managing B2B wholesale buyers, regional distributors, and affiliate creator pipelines",
+      "positioning_zh": "免费起步的 B2B 批发客户、海外渠道分销商与核心带货达人关系管理（CRM）平台",
+      "key_limitation_en": "Steep pricing cliff between Starter (~$15–$20/seat/mo) and Professional tiers required for advanced workflows",
+      "key_limitation_zh": "价格阶梯断层极大：从 $15–$20/月的 Starter 升级至含完整自定义工作流的 Professional 档往往需年付数千美元以上",
+      "official_url": "https://www.hubspot.com/products/crm",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "apollo-io",
+      "name_en": "Apollo.io",
+      "name_zh": "Apollo.io",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier with limited monthly credits. Basic USD 49/user/mo billed annually (USD 65/user/mo monthly)",
+      "starting_price_zh": "免费档含少量月度邮箱积分。Basic 年付折合 USD 49/人/月（月付 USD 65/人/月）",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "B2B contact intelligence database and outbound email sequencing platform for wholesale and retail buyer outreach",
+      "positioning_zh": "面向跨境 B2B 批发开发、海外零售采购商寻源与自动开发信序列的商业线索数据库",
+      "key_limitation_en": "Free credit allowances deplete quickly; active outreach requires per-seat paid plans ($49+/mo)",
+      "key_limitation_zh": "免费版导出与电话积分极少，规模化外贸开发需按席位开通 $49+/月付费套餐",
+      "official_url": "https://www.apollo.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "zapier",
+      "name_en": "Zapier",
+      "name_zh": "Zapier",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free tier (100 tasks/mo, 2-step Zaps). Professional (750 tasks) USD 19.99/mo annual (USD 29.99/mo monthly)",
+      "starting_price_zh": "永久免费档（100 tasks/月，两步 Zap）。Professional（750 tasks）年付折合 USD 19.99/月（月付 USD 29.99/月）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "TikTok Shop"
+      ],
+      "positioning_en": "No-code workflow automation hub connecting 7,000+ SaaS apps across Shopify, ad lead forms, CRM, and Slack",
+      "positioning_zh": "连接 7,000+ 国际 SaaS 应用的老牌无代码跨系统自动化连接器，零代码串联店铺、表单与 CRM",
+      "key_limitation_en": "Significantly higher cost per task than Make (~$19.99–$29.99/mo for 750 tasks), scaling steeply with order volume",
+      "key_limitation_zh": "同等执行量下的单价显著高于 Make（$19.99–$29.99/月仅含 750 tasks），高单量店铺账单上涨很快",
+      "official_url": "https://zapier.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "mailchimp",
+      "name_en": "Mailchimp",
+      "name_zh": "Mailchimp",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free for 250 contacts and 500 sends/month. Essentials from USD 13/mo and Standard from USD 20/mo.",
+      "starting_price_zh": "免费档 250 名联系人，每月 500 封。Essentials 从 USD 13/月起，Standard 从 USD 20/月起。",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Manage newsletter audiences, signup forms and automated email campaigns",
+      "positioning_zh": "管理邮件受众、订阅表单、定期简报与自动发送流程",
+      "key_limitation_en": "The same address in multiple audiences can count more than once.",
+      "key_limitation_zh": "跨受众的相同地址可能被多次计数。",
+      "official_url": "https://mailchimp.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "gorgias",
+      "name_en": "Gorgias",
+      "name_zh": "Gorgias",
+      "category": "growth",
+      "tier": "flagship",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter USD 10/mo for 50 tickets. Basic USD 60/mo for 300 or USD 50/mo billed annually.",
+      "starting_price_zh": "Starter 月付 USD 10 含 50 个工单。Basic 月付 USD 60 含 300 个，年付折合 USD 50/月。",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "An ecommerce help desk with order history and returns alongside messages",
+      "positioning_zh": "汇集电商客服消息，在回复时核对订单与售后记录",
+      "key_limitation_en": "Sales events and carrier delays can trigger overages.",
+      "key_limitation_zh": "促销或物流延误会让工单量突然超额。",
+      "official_url": "https://www.gorgias.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "brevo",
+      "name_en": "Brevo",
+      "name_zh": "Brevo（原 Sendinblue）",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free for 300 emails/day and up to 100,000 stored contacts. Starter from ~$9/mo.",
+      "starting_price_zh": "免费档每天可发 300 封，最多存储 10 万名联系人。Starter 约 $9/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Email-volume-priced CRM, transactional SMTP, SMS, and WhatsApp automation platform",
+      "positioning_zh": "按发送量分档的邮件、事务通知、短信与 WhatsApp 营销平台",
+      "key_limitation_en": "Free and Starter emails include Brevo branding unless removed via add-on or Business tier",
+      "key_limitation_zh": "免费版与 Starter 档发信带 Brevo 品牌角标（去标需另购或升 Business 档）",
+      "official_url": "https://www.brevo.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "activecampaign",
+      "name_en": "ActiveCampaign",
+      "name_zh": "ActiveCampaign",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$15/mo (scales by contact count)",
+      "starting_price_zh": "Starter 约 $15/月起（按联系人梯度涨价）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Advanced multi-branch email marketing and sales-CRM automation engine",
+      "positioning_zh": "擅长复杂多分支条件自动化与 B2B/高客单销售漏斗协同的邮件营销 CRM",
+      "key_limitation_en": "No permanent free plan; deeper e-commerce triggers require Plus or Pro tiers",
+      "key_limitation_zh": "无永久免费档，电商深度联动与预测发送功能集中在较贵 Plus/Pro 档",
+      "official_url": "https://www.activecampaign.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "drip",
+      "name_en": "Drip",
+      "name_zh": "Drip",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "From ~$39/mo (up to 2,500 contacts, unlimited sends)",
+      "starting_price_zh": "约 $39/月起（≤2,500 联系人，含不限发信）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "DTC e-commerce behavioral email and onsite popup automation built for Shopify and WooCommerce",
+      "positioning_zh": "专注 DTC 独立站购物行为细分、站内弹窗与复购生命周期流的邮件自动化平台",
+      "key_limitation_en": "No permanent free tier and narrower multi-channel ecosystem than Klaviyo",
+      "key_limitation_zh": "无永久免费冷启动档且已剥离原生 SMS，功能生态广度小于 Klaviyo",
+      "official_url": "https://www.drip.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "privy",
+      "name_en": "Privy",
+      "name_zh": "Privy",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "15-day trial; Starter from ~$30/mo",
+      "starting_price_zh": "15 天试用；Starter 约 $30/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify list-growth popups, spin-to-win wheels, exit bars, and starter email/SMS flows",
+      "positioning_zh": "面向中小 Shopify 卖家的弹窗留资、大转盘领券、弃购拦截条与基础邮件短信一体化工具",
+      "key_limitation_en": "Scaling brands frequently migrate to Klaviyo or Omnisend for deeper segmentation",
+      "key_limitation_zh": "品牌做大后复杂分群与归因报表通常仍会迁移至 Klaviyo 或 Omnisend",
+      "official_url": "https://www.privy.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "attentive",
+      "name_en": "Attentive",
+      "name_zh": "Attentive",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Custom Enterprise Quote (mid-market/enterprise SMS & email)",
+      "starting_price_zh": "按方案报价（面向北美中大型 DTC 品牌）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Enterprise-grade conversational SMS and email marketing platform for high-volume North American DTC brands",
+      "positioning_zh": "北美头部对话式短信（SMS）与邮件个性化营销平台，主打高转化两步点击留资弹窗",
+      "key_limitation_en": "Sales-quoted contracts with carrier surcharges—overbuilt for smaller storefronts",
+      "key_limitation_zh": "无透明自助入门价，需要签约定制合同，小卖家直接用 Klaviyo/Omnisend 更省心",
+      "official_url": "https://www.attentive.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "postscript",
+      "name_en": "Postscript",
+      "name_zh": "Postscript",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Starter $0 base ($25/mo min SMS spend); Growth ~$100/mo",
+      "starting_price_zh": "Starter 免费月租（最低消费 $25/月短信费起）；Growth 约 $100/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify-native SMS lifecycle automation and two-way text commerce platform",
+      "positioning_zh": "专为 Shopify 打造的合规美国短信（SMS）生命周期营销与双向短信导购工具",
+      "key_limitation_en": "SMS-only with carrier fees and primary focus on US/North American compliance",
+      "key_limitation_zh": "专注 SMS 单通道且主要面向北美手机号合规体系，另计运营商通道费",
+      "official_url": "https://postscript.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "yotpo",
+      "name_en": "Yotpo",
+      "name_zh": "Yotpo",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Capped free tiers for Reviews/Loyalty; paid modules ~$15–$199+/mo",
+      "starting_price_zh": "评论/忠诚度含受限免费档；各模块付费版约 $15–$199/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Unified DTC retention suite spanning product reviews, loyalty points, referrals, and SMS/email",
+      "positioning_zh": "整合商品带图评论、积分忠诚度、裂变推荐与短信邮件的独立站留存产品家族",
+      "key_limitation_en": "Each module scales independently by order volume, making full-suite bundles costly",
+      "key_limitation_zh": "各子模块分别按月订单量阶梯收费，全部开通时年度总费用上升非常快",
+      "official_url": "https://www.yotpo.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "judge-me",
+      "name_en": "Judge.me",
+      "name_zh": "Judge.me",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Forever Free (unlimited review requests); Awesome flat $15/mo",
+      "starting_price_zh": "Forever Free 永久免费（不限评论收集数）；Awesome 固定 $15/月",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "High-value Shopify product reviews, photo/video UGC, and Google Shopping review syndication app",
+      "positioning_zh": "口碑极佳的高性价比独立站图文/视频评论收集、富媒体星标与 Google Shopping 评论同步插件",
+      "key_limitation_en": "Default widget styling is utilitarian unless customized via CSS",
+      "key_limitation_zh": "默认组件样式偏实用简洁，追求极强视觉杂志感需自定义 CSS 或评估 Loox",
+      "official_url": "https://judge.me",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "loox",
+      "name_en": "Loox",
+      "name_zh": "Loox",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Beginner from ~$9.99/mo (scales by monthly review requests)",
+      "starting_price_zh": "Beginner 约 $9.99/月起（按月邀评单量升档）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Visual photo/video review gallery and post-purchase referral widget for Shopify stores",
+      "positioning_zh": "主打高颜值瀑布流买家秀晒图、视频评论与裂变折扣码的 Shopify 社媒口碑插件",
+      "key_limitation_en": "No permanent free tier and scales much pricier than Judge.me’s flat $15/mo at high volume",
+      "key_limitation_zh": "无永久免费档，高单量店铺在 Scale 档及以上费用显著高于 Judge.me 固定 $15/月",
+      "official_url": "https://loox.app/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "stamped-io",
+      "name_en": "Stamped.io",
+      "name_zh": "Stamped.io",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free Lite tier (≤50 orders/mo); Basic from ~$23/mo",
+      "starting_price_zh": "Lite 免费档（≤50 单/月）；Basic 约 $23/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Combined product reviews, customer Q&A, loyalty points, and VIP tiers suite for DTC brands",
+      "positioning_zh": "融合图文评价、站内问答（Q&A）与积分 VIP 等级体系的独立站口碑留存工具",
+      "key_limitation_en": "Reviews and Loyalty products are billed separately—budget both suites together",
+      "key_limitation_zh": "Reviews 与 Loyalty 两大套件分别计费，组合使用预算需提前加总",
+      "official_url": "https://stamped.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "smile-io",
+      "name_en": "Smile.io",
+      "name_zh": "Smile.io",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (≤200 orders/mo); Starter from ~$49/mo",
+      "starting_price_zh": "免费档（≤200 单/月）；Starter 约 $49/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Self-serve loyalty points, VIP tiers, and referral rewards widget built for growing Shopify stores",
+      "positioning_zh": "零代码在独立站部署消费积分、会员分级与老带新推荐奖励计划的轻量忠诚度插件",
+      "key_limitation_en": "Removing branding and unlocking full VIP tiers sits at the ~$199/mo Growth plan",
+      "key_limitation_zh": "超过 200 单/月须升级付费，去 Smile 品牌标识与深度 VIP 等级位于 $199/月 Growth 档",
+      "official_url": "https://smile.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "referralcandy",
+      "name_en": "ReferralCandy",
+      "name_zh": "ReferralCandy",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Premium from ~$59/mo + referral sales commission",
+      "starting_price_zh": "Premium 约 $59/月 + 推荐成交阶梯佣金",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Automated post-purchase word-of-mouth referral incentives and fraud-checked payouts for DTC stores",
+      "positioning_zh": "专注独立站老客口碑裂变与自动发放双边优惠券/现金返利的推荐营销工具",
+      "key_limitation_en": "Charges both monthly subscription and tiered referral commissions—check margin fit",
+      "key_limitation_zh": "除固定月费外还按推荐成交额抽取阶梯佣金，低毛利商品需核算真实成本",
+      "official_url": "https://www.referralcandy.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "tidio",
+      "name_en": "Tidio",
+      "name_zh": "Tidio",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (50 handled conversations/mo); Starter from ~$29/mo",
+      "starting_price_zh": "免费档（50 活跃对话/月）；Starter 约 $29/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Live chat, order-status flows, and automated FAQ chatbot built for small online stores",
+      "positioning_zh": "面向中小独立站的在线实时聊天、售前导购 FAQ 流程与自动查物流机器人",
+      "key_limitation_en": "Free conversation cap is modest and AI responder allowances bill separately",
+      "key_limitation_zh": "免费版对话条数较少，AI 自动回复额度（Lyro）需单独按档加购",
+      "official_url": "https://www.tidio.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "intercom",
+      "name_en": "Intercom",
+      "name_zh": "Intercom",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Essential from ~$29/seat/mo + per-resolution AI billing",
+      "starting_price_zh": "Essential 约 $29/席位/月起 + AI 解决按次计费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Modern customer messaging inbox, help center, and AI support platform for higher-AOV brands",
+      "positioning_zh": "适合高客单消费电子、订阅制品牌与 B2B 站点的现代化客服收件箱与帮助中心",
+      "key_limitation_en": "Per-seat plus per-resolution fees add up, and native Shopify order actions lag Gorgias",
+      "key_limitation_zh": "按席位 + AI 解决条数叠加计费，且原生 Shopify 订单改单深度不如 Gorgias",
+      "official_url": "https://www.intercom.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "zendesk",
+      "name_en": "Zendesk",
+      "name_zh": "Zendesk",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Support Team ~$19/agent/mo; Suite from ~$55/agent/mo",
+      "starting_price_zh": "Support Team 约 $19/席位/月起；Suite 约 $55/席位/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "Walmart"
+      ],
+      "positioning_en": "Enterprise omnichannel customer service ticketing, phone support, and multilingual knowledge base",
+      "positioning_zh": "企业级多语言全渠道客服工单、电话中心与自助帮助文档平台",
+      "key_limitation_en": "Per-agent recurring fees and heavy setup make it slower for tiny stores than Gorgias or Tidio",
+      "key_limitation_zh": "按客服席位持续付费且前期路由配置较重，小团队轻量起步通常选 Gorgias 或 Tidio",
+      "official_url": "https://www.zendesk.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "hootsuite",
+      "name_en": "Hootsuite",
+      "name_zh": "Hootsuite",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Professional from ~$99/mo (billed annually)",
+      "starting_price_zh": "Standard / Professional 约 $99/月起（年付折算）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "Multi-brand social scheduling, unified social inbox, and approval-workflow suite",
+      "positioning_zh": "面向多品牌团队的社媒矩阵排期、统一评论收件箱与多级审核发布平台",
+      "key_limitation_en": "No free tier and high ~$99/mo entry price compared to leaner schedulers like Buffer",
+      "key_limitation_zh": "已取消旧版免费档，起步月费较高（约 $99/月），单人卖家用 Buffer 性价比更高",
+      "official_url": "https://www.hootsuite.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "later",
+      "name_en": "Later",
+      "name_zh": "Later",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$25/mo (lower annually)",
+      "starting_price_zh": "Starter 约 $25/月起（年付折合更低）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Visual Instagram/TikTok/Pinterest planner featuring shoppable Linkin.bio storefront pages",
+      "positioning_zh": "主打 Instagram 九宫格视觉预览、TikTok 排期与 Linkin.bio 可购物导流页的社媒工具",
+      "key_limitation_en": "Starter caps monthly posts per profile; best suited for visual lifestyle brands",
+      "key_limitation_zh": "核心优势在视觉类品牌（美妆/服饰/家居），Starter 档限 1 套社媒账号组与月发文数",
+      "official_url": "https://later.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "sprout-social",
+      "name_en": "Sprout Social",
+      "name_zh": "Sprout Social",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Standard from ~$199/seat/mo",
+      "starting_price_zh": "Standard 约 $199/席位/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Enterprise social publishing, brand sentiment listening, competitor analytics, and care suite",
+      "positioning_zh": "企业级社媒发布、品牌舆情监听（Social Listening）、竞品社媒基准与客服协作平台",
+      "key_limitation_en": "Steep per-seat enterprise pricing (~$199+/seat/mo) geared strictly toward larger teams",
+      "key_limitation_zh": "按席位高价订阅（$199+/席位/月），仅适合成熟出海品牌或代运营机构",
+      "official_url": "https://sproutsocial.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "metricool",
+      "name_en": "Metricool",
+      "name_zh": "Metricool",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (1 brand, 50 posts/mo); Starter ~$18–$22/mo",
+      "starting_price_zh": "永久免费档（1 个品牌、50 条/月）；Starter 约 $18–$22/月起",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "Affordable all-in-one social scheduler, competitor monitor, ad metrics dashboard, and bio links",
+      "positioning_zh": "集多平台发帖排期、竞品社媒追踪、广告报表与 SmartLinks 于一体的高性价比增长仪表盘",
+      "key_limitation_en": "Free tier omits LinkedIn/X scheduling and automated PDF client reports",
+      "key_limitation_zh": "免费版不支持 LinkedIn 与 X 排期且缺少自动化报表导出",
+      "official_url": "https://metricool.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "publer",
+      "name_en": "Publer",
+      "name_zh": "Publer",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (3 accounts); Professional from ~$12/mo",
+      "starting_price_zh": "免费档（3 账号）；Professional 约 $12/月起",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Budget-friendly multi-channel scheduler supporting CSV bulk uploads, auto-watermarks, and first comments",
+      "positioning_zh": "支持 CSV 表格批量导入排期、水印自动加标与首评自动发布的轻量多平台社媒调度器",
+      "key_limitation_en": "Lighter on team social-care inboxes and enterprise social listening",
+      "key_limitation_zh": "深度社媒客服收件箱与企业级舆情监听能力弱于 Sprout Social",
+      "official_url": "https://publer.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "typefully",
+      "name_en": "Typefully",
+      "name_zh": "Typefully",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free starter plan; Creator from ~$12.50/mo (annual)",
+      "starting_price_zh": "基础写作排期免费；Creator 约 $12.50/月起（年付折算）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Focused writing, thread-scheduling, and engagement studio for X, LinkedIn, and Threads brand building",
+      "positioning_zh": "专为出海品牌创始人与独立开发者打造的 X（Twitter）、LinkedIn 与 Threads 长文串排期工具",
+      "key_limitation_en": "Built for text-centric social platforms rather than TikTok or Instagram video commerce",
+      "key_limitation_zh": "聚焦文字与长帖型社媒（X / LinkedIn / Threads），不面向 TikTok 或 Instagram 视觉短视频",
+      "official_url": "https://typefully.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "n8n",
+      "name_en": "n8n",
+      "name_zh": "n8n",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Self-hosted Community edition free; Cloud Starter ~€20/mo",
+      "starting_price_zh": "社区版可免费自托管；官方云端 Starter 约 €20/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Fair-code workflow automation platform supporting self-hosting, custom code nodes, and AI pipelines",
+      "positioning_zh": "支持私有服务器自部署、写自定义 JS/Python 节点与复杂 AI 代理工作流的可视化自动化引擎",
+      "key_limitation_en": "Self-hosting and custom API wiring require technical comfort compared to turnkey Zapier",
+      "key_limitation_zh": "自托管与复杂 API/Webhook 编排需要一定技术运维能力，不如 Zapier 开箱即用",
+      "official_url": "https://n8n.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pabbly-connect",
+      "name_en": "Pabbly Connect",
+      "name_zh": "Pabbly Connect",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (100 tasks/mo); Standard from ~$16/mo",
+      "starting_price_zh": "免费档（100 tasks/月）；Standard 约 $16/月起（不计触发步费）",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Budget workflow-automation alternative to Zapier that excludes internal triggers/filters from task counts",
+      "positioning_zh": "内部过滤与触发步骤不扣额度、性价比突出的 Zapier 替代无代码工作流连接器",
+      "key_limitation_en": "Smaller app integration library and less polished debugging UI than Zapier or Make",
+      "key_limitation_zh": "第三方冷门 SaaS 官方集成数量与文档精细度少于 Zapier 与 Make",
+      "official_url": "https://www.pabbly.com/connect/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "triple-whale",
+      "name_en": "Triple Whale",
+      "name_zh": "Triple Whale",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Free summary dashboard; Attribution Starter from ~$129/mo (scales by GMV)",
+      "starting_price_zh": "Founders Dashboard 含免费版；Starter 归因像素约 $129/月起（按 GMV 阶梯）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify first-party attribution pixel, blended MER dashboard, creative analytics, and cohort reporting",
+      "positioning_zh": "Shopify 品牌广泛使用的第一方像素归因、跨渠道 MER 汇总、素材 ROAS 与复购队列分析看板",
+      "key_limitation_en": "GMV-tiered pricing escalates quickly—best justified once monthly paid-ad spend scales",
+      "key_limitation_zh": "按店铺年度 GMV 阶梯涨价显著，月广告消耗较低的冷启动小店投入产出比不划算",
+      "official_url": "https://www.triplewhale.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "northbeam",
+      "name_en": "Northbeam",
+      "name_zh": "Northbeam",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$1,000/mo (mid-market/enterprise ad spenders)",
+      "starting_price_zh": "Starter 约 $1,000/月起（面向中大型多渠道投流品牌）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Enterprise multi-touch attribution and media-mix modeling platform for high-spend DTC brands",
+      "positioning_zh": "面向高消耗欧美 DTC 品牌的多触点归因与媒体组合模型（MMM）全渠道广告测量平台",
+      "key_limitation_en": "Starts around $1,000/mo—strictly for brands running substantial multi-channel ad budgets",
+      "key_limitation_zh": "月费 $1,000 起步，完全面向月广告预算数万美元以上的成熟品牌",
+      "official_url": "https://www.northbeam.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "hyros",
+      "name_en": "Hyros",
+      "name_zh": "Hyros",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Revenue-tiered subscription starting around ~$230+/mo",
+      "starting_price_zh": "按追踪营收规模阶梯订阅（约 $230+/月起）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Long-window paid-ad tracking and conversion-API feedback system for high-ticket e-commerce",
+      "positioning_zh": "主打长归因周期与跨设备付费广告回传优化的独立站与高客单转化追踪系统",
+      "key_limitation_en": "Higher subscription cost and careful tracking setup; unnecessary for low-spend impulse stores",
+      "key_limitation_zh": "价格较高且埋点配置要求严谨，低客单冲动消费小店未必需要复杂长窗口归因",
+      "official_url": "https://hyros.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "microsoft-clarity",
+      "name_en": "Microsoft Clarity",
+      "name_zh": "Microsoft Clarity",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free forever from Microsoft (no traffic caps)",
+      "starting_price_zh": "微软官方永久完全免费（不限流量）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Free unlimited heatmaps, session recordings, and rage-click analytics diagnosing Shopify checkout friction",
+      "positioning_zh": "零成本查看独立站买家点击热力图、滚动深度、录屏回放与愤怒点击（Rage Click）的 CRO 诊断神器",
+      "key_limitation_en": "Focused on heatmaps and session replays—does not run A/B experiments or onsite polls",
+      "key_limitation_zh": "不内置站内弹窗调研问卷或 A/B 分流测试引擎，偏向行为录屏诊断",
+      "official_url": "https://clarity.microsoft.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "hotjar",
+      "name_en": "Hotjar by Contentsquare",
+      "name_zh": "Hotjar by Contentsquare",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free Basic (35 sessions/day); Plus from ~$39/mo",
+      "starting_price_zh": "Basic 免费（35 会话/天）；Plus 约 $39/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Storefront CRO suite pairing heatmaps and replays with exit-intent customer feedback surveys",
+      "positioning_zh": "结合热力图、会话录屏与弃购退出原因弹窗调研的独立站转化率优化（CRO）工具",
+      "key_limitation_en": "Tight 35 daily sessions on free plan—Microsoft Clarity beats it on pure free heatmaps/replays",
+      "key_limitation_zh": "免费档每日录屏额度极低（仅 35 会话），单纯看热力图与录屏时 Microsoft Clarity 更划算",
+      "official_url": "https://contentsquare.com/hotjar/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "convert-com",
+      "name_en": "Convert",
+      "name_zh": "Convert",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Growth from ~$299/mo (scales by tested monthly visitors)",
+      "starting_price_zh": "Growth 约 $299/月起（按测试月访问量阶梯）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Privacy-focused, low-flicker A/B testing and multivariate CRO platform for scaling DTC storefronts",
+      "positioning_zh": "强调隐私合规与低闪烁加载的欧美独立站专业 A/B 测试与多变量 CRO 实验平台",
+      "key_limitation_en": "Requires substantial monthly traffic for statistical significance and carries mid-market pricing",
+      "key_limitation_zh": "需足够月订单样本量才能跑出统计显著结论，且月费门槛面向成熟增长团队",
+      "official_url": "https://www.convert.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "unbounce",
+      "name_en": "Unbounce",
+      "name_zh": "Unbounce",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Build from ~$99/mo (scales by traffic & conversions)",
+      "starting_price_zh": "Build 约 $99/月起（按流量与转化数分级）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Paid-traffic landing page builder featuring built-in A/B testing and dynamic text replacement",
+      "positioning_zh": "专为付费广告承接页打造的高转化独立落地页搭建器，内置 A/B 测试与动态关键词替换",
+      "key_limitation_en": "Runs outside Shopify’s native cart/inventory layer compared to Shopify-native builders like Replo",
+      "key_limitation_zh": "运行在 Shopify 之外的独立落地页体系，商品加购与库存同步不如 Replo 原生紧密",
+      "official_url": "https://unbounce.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "replo",
+      "name_en": "Replo",
+      "name_zh": "Replo",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Basic from ~$99/mo",
+      "starting_price_zh": "Basic 约 $99/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify-native visual builder for high-converting paid-ad advertorials, listicles, and product landers",
+      "positioning_zh": "与 Shopify 商品与加购原生深度打通的高转化软文落地页（Advertorial）与榜单页可视化搭建器",
+      "key_limitation_en": "Starts at ~$99/mo with published-page caps; early stores can start cheaper with PageFly",
+      "key_limitation_zh": "按已发布页面数量分级订阅且起价 $99/月，小预算独立站可用 PageFly 起步",
+      "official_url": "https://www.replo.app",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pagefly",
+      "name_en": "PageFly",
+      "name_zh": "PageFly",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (1 published slot); paid from ~$24/mo (5 slots)",
+      "starting_price_zh": "免费档（1 个已发布槽位）；Pay as you go 约 $24/月起（5 槽位）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Drag-and-drop Shopify product and landing-page builder with a permanent 1-slot free tier",
+      "positioning_zh": "支持单页免费试水的 Shopify 拖拽式高转化商品详情页与专题落地页构建插件",
+      "key_limitation_en": "Free plan publishes only 1 slot, and heavy custom sections can slow mobile LCP if not audited",
+      "key_limitation_zh": "免费档仅支持发布 1 个页面/区块，且过度堆叠复杂模块可能拖慢移动端首屏 LCP",
+      "official_url": "https://pagefly.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "grin",
+      "name_en": "GRIN",
+      "name_zh": "GRIN",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Custom Enterprise Quote (annual DTC brand contract)",
+      "starting_price_zh": "按方案报价（中大型 DTC 品牌年度合同）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "End-to-end creator CRM, Shopify product seeding, UGC rights tracking, and affiliate ROI suite",
+      "positioning_zh": "面向欧美中大型消费品牌的红人关系管理、Shopify 一键免费寄样、素材版权归档与联盟 ROI 平台",
+      "key_limitation_en": "Enterprise annual commitment priced for dedicated in-house influencer teams",
+      "key_limitation_zh": "年付门槛较高，主要服务全职红人团队运作的中大型出海 DTC 品牌",
+      "official_url": "https://grin.co",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "modash",
+      "name_en": "Modash",
+      "name_zh": "Modash",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Essentials ~$199–$299/mo (discounted annually)",
+      "starting_price_zh": "Essentials 约 $199–$299/月起（年付折合更低）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Global Instagram, TikTok, and YouTube creator discovery database with fake-follower and audience-geo audits",
+      "positioning_zh": "覆盖全球 Instagram、TikTok 与 YouTube 创作者的红人寻源库，内置假粉排查与受众国家分布检验",
+      "key_limitation_en": "Higher monthly fee with capped profile-unlock and email-export quotas",
+      "key_limitation_zh": "起步月费较高且每月查看达人档案/导出邮箱数有明确配额上限",
+      "official_url": "https://www.modash.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "uppromote",
+      "name_en": "UpPromote",
+      "name_zh": "UpPromote",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (≤200 referral orders/mo); Growth ~$29.99/mo",
+      "starting_price_zh": "免费档（≤200 推荐单/月）；Growth 约 $29.99/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify affiliate and influencer link/coupon tracking app with tiered commissions and automated payouts",
+      "positioning_zh": "Shopify 商家常用的联盟客与红人专属链接/折扣码追踪、阶梯佣金核算与自动打款插件",
+      "key_limitation_en": "Automated coupon sync, white-labeling, and deeper fraud guards sit in paid tiers",
+      "key_limitation_zh": "免费版功能限基础追踪，自动同步折扣码、去水印与高级防作弊需升级 Growth/Professional",
+      "official_url": "https://uppromote.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "impact-com",
+      "name_en": "impact.com",
+      "name_zh": "impact.com",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$30/mo + payout fees; enterprise plans custom-quoted",
+      "starting_price_zh": "Starter 约 $30/月起（含平台结算费）；中大型按方案报价",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Global partnership network connecting DTC brands with media publishers, deal sites, and creators",
+      "positioning_zh": "国际主流品牌联盟营销（Affiliate）、海外测评媒体（Publisher）与创作者合作撮合结算网络",
+      "key_limitation_en": "Requires active publisher recruitment, competitive commissions, and a credible storefront",
+      "key_limitation_zh": "对品牌客单价、海外官网信任度与联盟佣金政策有要求，需专人持续招募和审核媒体",
+      "official_url": "https://impact.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "instantly-ai",
+      "name_en": "Instantly",
+      "name_zh": "Instantly",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Growth from ~$37/mo (unlimited email accounts & warm-up)",
+      "starting_price_zh": "Growth 约 $37/月起（支持多发信邮箱预热与自动轮询）",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "High-deliverability B2B and creator cold-email sequencing platform with automated multi-inbox warm-up",
+      "positioning_zh": "面向出海 B2B 批发、海外渠道代理与批量红人建联的多邮箱自动预热与冷邮件序列工具",
+      "key_limitation_en": "Outreach sequencing only (lead database costs extra or pairs with Apollo.io); requires strict compliance",
+      "key_limitation_zh": "仅负责外发序列与预热，线索库需额外购买或搭配 Apollo.io，且须严守反垃圾邮件合规",
+      "official_url": "https://instantly.ai",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "hunter-io",
+      "name_en": "Hunter.io",
+      "name_zh": "Hunter.io",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (25 searches + 50 verifications/mo); Starter ~$49/mo",
+      "starting_price_zh": "永久免费档（25 次查邮 + 50 次验活/月）；Starter 约 $49/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Domain email finder and verifier locating overseas retail buyers, PR editors, and distributor contacts",
+      "positioning_zh": "按海外零售商/媒体官网域名反查采购与编辑公开工作邮箱并批量验活防退信的寻源工具",
+      "key_limitation_en": "Small free cap and limited strictly to corporate domain emails rather than personal creator addresses",
+      "key_limitation_zh": "免费额度小，且仅聚焦公司域名邮箱检索，不覆盖社媒达人私域或个人 Gmail",
+      "official_url": "https://hunter.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "clay",
+      "name_en": "Clay",
+      "name_zh": "Clay",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (100 credits/mo); Starter from ~$149/mo",
+      "starting_price_zh": "免费档（100 积分/月）；Starter 约 $149/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Waterfall data-enrichment spreadsheet automating personalized B2B retail buyer and distributor research",
+      "positioning_zh": "串联数十家商业数据供应商进行瀑布流补全与个性化开发信研究的 B2B 增长自动化表格",
+      "key_limitation_en": "High ~$149/mo paid entry and workflow learning curve—best suited for higher-ACV B2B export sales",
+      "key_limitation_zh": "付费起步价高（$149/月起）且表格编排有一定学习曲线，适合高客单 B2B 出海团队",
+      "official_url": "https://www.clay.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pipedrive",
+      "name_en": "Pipedrive",
+      "name_zh": "Pipedrive",
+      "category": "growth",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Essential ~$14–$24/seat/mo (billed annually)",
+      "starting_price_zh": "Essential 约 $14–$24/席位/月起（年付折算）",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Clean deal-pipeline CRM tailored for B2B wholesale negotiations, OEM custom orders, and trade-show leads",
+      "positioning_zh": "界面极其清爽的交易漏斗驱动型销售 CRM，适合跟进 OEM 定制大单、海外分销商与展会询盘",
+      "key_limitation_en": "No permanent free plan (14-day trial only) and built for B2B sales pipelines rather than B2C retail flows",
+      "key_limitation_zh": "无永久免费档（仅 14 天试用），且聚焦 B2B 销售跟单而非 C 端零售自动营销",
+      "official_url": "https://www.pipedrive.com",
+      "audit_date": "2026-12"
+    }
+  ]
+}

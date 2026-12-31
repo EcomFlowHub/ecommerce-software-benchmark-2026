@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": "2.0",
+  "version": "2.2.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "verifiedDate": "2026-12",
+  "publisher": {
+    "name": "EcomFlow Hub",
+    "url": "https://ecomflowhub.com"
+  },
+  "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "datasetId": "product-research",
+  "reportUrl": "https://ecomflowhub.com/benchmarks/product-research",
+  "title": {
+    "en": "EcomFlow Hub 2026 Product Research & Competitive Spy Tool Dataset (n=50)",
+    "zh": "EcomFlow Hub 2026 电商选品与竞品分析工具开放数据集（50 款）"
+  },
+  "sources": {
+    "marketplace_docs": [
+      {
+        "name": "Amazon Seller Central Help & Seller University",
+        "url": "https://sell.amazon.com/learn",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopify Help Center (Media & Storefront Guidelines)",
+        "url": "https://help.shopify.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "TikTok Shop Academy",
+        "url": "https://seller-us.tiktok.com/university",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Temu Seller Center",
+        "url": "https://seller.temu.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopee Seller Education Hub",
+        "url": "https://seller.shopee.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "eBay Seller Center",
+        "url": "https://www.ebay.com/sellercenter",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Taobao / Tmall Official Rule Center",
+        "url": "https://rulechannel.taobao.com",
+        "verifiedDate": "2026-12"
+      }
+    ],
+    "vendor_pricing": [
+      {
+        "label": "Helium 10",
+        "url": "https://www.helium10.com/pricing/"
+      },
+      {
+        "label": "Jungle Scout",
+        "url": "https://www.junglescout.com/pricing/"
+      },
+      {
+        "label": "SellerSprite",
+        "url": "https://www.sellersprite.com/en/price",
+        "url_zh": "https://www.sellersprite.com/cn/price"
+      },
+      {
+        "label": "Kalodata",
+        "url": "https://www.kalodata.com/academy/en/docs/guide/pricing"
+      },
+      {
+        "label": "Keepa",
+        "url": "https://keepa.com"
+      }
+    ]
+  },
+  "summary": {
+    "total_tools": 50,
+    "mandatory_subscription_count": 32,
+    "mandatory_subscription_rate_pct": 64,
+    "free_count": 5,
+    "payg_open_count": 0,
+    "freemium_open_count": 13,
+    "one_time_license_count": 0,
+    "platform_coverage": {
+      "Amazon": 27,
+      "Walmart": 3,
+      "TikTok Shop": 15,
+      "Shopify": 27,
+      "eBay": 6
+    }
+  },
+  "records": [
+    {
+      "slug": "helium-10",
+      "name_en": "Helium 10",
+      "name_zh": "Helium 10",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free tier. The old Starter plan has been retired. Platinum USD 99/mo billed annually (USD 129/mo monthly)",
+      "starting_price_zh": "免费试用受限。旧 Starter 已下线，Platinum 年付折合 USD 99/月（月付 USD 129/月）",
+      "platforms": [
+        "Amazon",
+        "Walmart",
+        "TikTok Shop"
+      ],
+      "positioning_en": "All-in-one Amazon and Walmart product research, keyword reverse-ASIN, and listing analytics suite",
+      "positioning_zh": "面向亚马逊与沃尔玛卖家的全功能选品、关键词反查与运营分析套件",
+      "key_limitation_en": "Steep entry price for solo sellers after lower starter tiers were consolidated into Platinum",
+      "key_limitation_zh": "入门付费门槛较高（取消旧版低价 Starter 后，常规付费档从 Platinum 起步）",
+      "official_url": "https://www.helium10.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "jungle-scout",
+      "name_en": "Jungle Scout",
+      "name_zh": "Jungle Scout",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "No permanent free tier. Starter USD 29/mo billed annually (USD 49/mo billed monthly)",
+      "starting_price_zh": "无永久免费档。Starter 年付折合 USD 29/月（月付 USD 49/月）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon product validation, sales estimation, and verified supplier database platform",
+      "positioning_zh": "老牌亚马逊选品验证、竞品销量估算与供应商数据库工具",
+      "key_limitation_en": "No ongoing free tier for casual validation before committing to a paid plan",
+      "key_limitation_zh": "无长期免费档，未付费难以完整体验核心选品与追踪功能",
+      "official_url": "https://www.junglescout.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "sellersprite",
+      "name_en": "SellerSprite",
+      "name_zh": "卖家精灵（SellerSprite）",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free tier. Basic starts at USD 39/mo (lower on annual plans)",
+      "starting_price_zh": "含受限免费版。付费基础档 USD 39/月起（年付折合更低）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Bilingual Amazon keyword mining, category intelligence, and browser-extension research suite",
+      "positioning_zh": "兼具中英双语体验的亚马逊关键词挖掘、类目大数据与插件选品工具",
+      "key_limitation_en": "Free tier caps data rows and exports tightly; serious research requires a recurring plan",
+      "key_limitation_zh": "免费版数据条数与导出限制较严，重度选品仍需按月或按年订阅",
+      "official_url": "https://www.sellersprite.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "kalodata",
+      "name_en": "Kalodata",
+      "name_zh": "Kalodata",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "~7-day trial; entry plans typically ~$45.90–$59.90/mo depending on region and billing cycle",
+      "starting_price_zh": "提供约 7 天试用；入门月付约 $45.9–$59.9/月起（按站点/年付有差异）",
+      "platforms": [
+        "TikTok Shop"
+      ],
+      "positioning_en": "Dedicated TikTok Shop analytics for winning products, creator attribution, videos, and livestreams",
+      "positioning_zh": "聚焦 TikTok Shop 的爆品榜单、达人带货归因与短视频/直播拆解分析平台",
+      "key_limitation_en": "No permanent free tier, and full regional pricing details are frequently gated behind sign-up",
+      "key_limitation_zh": "无长期免费档，且部分实时套餐报价需注册登录后在后台查看",
+      "official_url": "https://www.kalodata.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "keepa",
+      "name_en": "Keepa",
+      "name_zh": "Keepa",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Basic price charts are free. Data Access costs EUR 29/mo or EUR 290/yr.",
+      "starting_price_zh": "基础价格曲线免费。Data Access 完整订阅 EUR 29/月，年付 EUR 290/年",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon historical price, BSR sales-rank curve, and Buy Box tracking standard",
+      "positioning_zh": "亚马逊全站点历史价格、BSR 排名曲线与 Buy Box 变动追踪基准工具",
+      "key_limitation_en": "Strictly Amazon-only; lacks keyword search-volume mining, reverse-ASIN, or listing copy tools",
+      "key_limitation_zh": "核心数据仅覆盖亚马逊生态，不提供关键词反查、PPC 词频或广告文案优化功能",
+      "official_url": "https://keepa.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "amzscout",
+      "name_en": "AMZScout",
+      "name_zh": "AMZScout",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free trial. Seller's Bundle USD 49.99/mo billed monthly (discounted annually)",
+      "starting_price_zh": "提供有限次免费试用。Seller's Bundle 月付 USD 49.99/月（年付折合更低）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Beginner-friendly Amazon product validation suite and Chrome sales-estimator bundle",
+      "positioning_zh": "主打入门友好与浏览器插件即时测算的亚马逊选品与关键词调研套装",
+      "key_limitation_en": "No permanent free tier once initial trial lookups expire",
+      "key_limitation_zh": "无长期持续免费档，免费试用次数用尽后必须付费订阅",
+      "official_url": "https://amzscout.net",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "fastmoss",
+      "name_en": "FastMoss",
+      "name_zh": "FastMoss",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free tier. Standard starts at USD 59/mo (lower on quarterly/annual plans)",
+      "starting_price_zh": "含受限免费版。Standard USD 59/月起（季付/年付有折扣，高阶达人库更高）",
+      "platforms": [
+        "TikTok Shop"
+      ],
+      "positioning_en": "Global TikTok Shop product, shop, affiliate creator, and livestream analytics platform",
+      "positioning_zh": "面向全球 TikTok Shop 站点的商品榜、店铺榜、达人库与直播带货数据分析平台",
+      "key_limitation_en": "Free plan masks key metrics and caps rows; full exports and deep history require $59+/mo tiers",
+      "key_limitation_zh": "免费版字段脱敏与条数限制明显，深度数据与批量导出需 $59+/月及以上付费档",
+      "official_url": "https://www.fastmoss.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "similarweb",
+      "name_en": "Similarweb",
+      "name_zh": "Similarweb",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Free web/extension traffic snapshots; Starter from ~$125–$199/mo (lower billed annually)",
+      "starting_price_zh": "官网/插件提供免费快照预览；Starter 约 $125–$199/月起（年付折合更低）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "Walmart"
+      ],
+      "positioning_en": "Competitive traffic, channel-mix, referral, and keyword intelligence platform for DTC storefronts and marketplaces",
+      "positioning_zh": "用于拆解独立站与竞品官网总流量、渠道结构、核心外链与付费投放来源的竞争情报平台",
+      "key_limitation_en": "High paid entry cost (~$125–$199/mo), and traffic estimates lose precision on small domains (<10k visits/mo)",
+      "key_limitation_zh": "付费版价格偏高（Starter 档即超 $125/月），对低月流量的冷启动独立站估算误差较大",
+      "official_url": "https://www.similarweb.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "semrush",
+      "name_en": "Semrush",
+      "name_zh": "Semrush",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Pro snapshot USD 139.95/mo. Check the current SEO package and tracked keyword allowance.",
+      "starting_price_zh": "目录记录的 Pro 月付参考价为 USD 139.95。SEO 套餐按项目与跟踪词数分档，组合方案另计。",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Keyword gaps, organic rankings and search ad history for online stores",
+      "positioning_zh": "用搜索词、排名与广告记录评估独立站品类需求",
+      "key_limitation_en": "Traffic and search volumes are estimates. They do not measure sales.",
+      "key_limitation_zh": "流量和搜索量是估计值，不能直接推算订单。",
+      "official_url": "https://www.semrush.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "minea",
+      "name_en": "Minea",
+      "name_zh": "Minea",
+      "category": "research",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo and Business USD 199/mo. Network access varies.",
+      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月，Business USD 199/月。跨渠道查询范围随套餐变化。",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Social ad history, creative formats and storefront research by market",
+      "positioning_zh": "按地区和日期查找社媒广告，对照素材与独立站商品页",
+      "key_limitation_en": "Engagement does not establish profit or order volume.",
+      "key_limitation_zh": "互动数据无法证明广告盈利或真实成交量。",
+      "official_url": "https://www.minea.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "datadive",
+      "name_en": "DataDive",
+      "name_zh": "DataDive",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter costs $39 on monthly billing. Annual billing is discounted.",
+      "starting_price_zh": "Starter 月付 $39，年付另有折扣",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Compare Amazon niches and competing listings, research search terms and monitor keyword rankings before launch.",
+      "positioning_zh": "对比亚马逊细分市场的竞品、搜索词和关键词排名，辅助选品与商品页优化",
+      "key_limitation_en": "Starter tracks 25 keywords in Rank Radar. Larger watchlists require a higher tier.",
+      "key_limitation_zh": "Starter 的 Rank Radar 限跟踪 25 个关键词，大词表需更高档位",
+      "official_url": "https://datadive.tools/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "smartscout",
+      "name_en": "SmartScout",
+      "name_zh": "SmartScout",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Basic from ~$29/mo",
+      "starting_price_zh": "Basic 约 $29/月起",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon brand, subcategory share, wholesale seller, and Traffic Graph intelligence platform",
+      "positioning_zh": "亚马逊品牌库、类目份额、批发商反查与流量关联图谱分析工具",
+      "key_limitation_en": "Focused strictly on Amazon brand and wholesale intel; no TikTok or DTC coverage",
+      "key_limitation_zh": "高度聚焦亚马逊品牌与批发调研，不覆盖 TikTok Shop 或独立站",
+      "official_url": "https://www.smartscout.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "zonbase",
+      "name_en": "ZonBase",
+      "name_zh": "ZonBase",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Standard ~$47/mo (discounted annually)",
+      "starting_price_zh": "Standard 约 $47/月起（年付折合更低）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon FBA product validation, reverse-ASIN keywords, and listing optimization suite",
+      "positioning_zh": "面向亚马逊 FBA 卖家的选品库、反查关键词与 Listing 优化组合工具",
+      "key_limitation_en": "Short trial only; narrower international marketplace depth than flagship suites",
+      "key_limitation_zh": "仅提供短期试用，取消订阅需留意账单周期且部分数据深度弱于头部套件",
+      "official_url": "https://www.zonbase.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "zonguru",
+      "name_en": "ZonGuru",
+      "name_zh": "ZonGuru",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Researcher from ~$49/mo",
+      "starting_price_zh": "Researcher 约 $49/月起",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon niche finder, customer-sentiment analysis, and listing keyword optimizer",
+      "positioning_zh": "亚马逊利基市场筛选、买家情绪拆解与 Listing 关键词工具",
+      "key_limitation_en": "Subscription-only and Amazon-exclusive; higher SKU limits require pricier tiers",
+      "key_limitation_zh": "纯订阅制且仅限亚马逊生态，多店铺大团队需按 SKU 规模升级",
+      "official_url": "https://www.zonguru.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "selleramp",
+      "name_en": "SellerAmp SAS",
+      "name_zh": "SellerAmp SAS",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Getting Started ~$19.95/mo",
+      "starting_price_zh": "Getting Started 约 $19.95/月起",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon online-arbitrage and wholesale profit, IP-alert, and gating-check extension",
+      "positioning_zh": "亚马逊线上套利（OA）与批发选品的利润、侵权预警与限制核查插件",
+      "key_limitation_en": "Built for arbitrage and wholesale resellers rather than private-label keyword discovery",
+      "key_limitation_zh": "专为套利/批发分销设计，不适合从零开发私模精品的关键词挖掘",
+      "official_url": "https://selleramp.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "tactical-arbitrage",
+      "name_en": "Tactical Arbitrage",
+      "name_zh": "Tactical Arbitrage",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Online Arbitrage from ~$59/mo",
+      "starting_price_zh": "Online Arbitrage 约 $59/月起",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Automated retail-website price scanner surfacing online-arbitrage spreads for Amazon",
+      "positioning_zh": "自动扫描上千家海外零售官网与亚马逊价差的批量套利选品软件",
+      "key_limitation_en": "Steep filter setup curve and exclusively geared toward Amazon arbitrage/wholesale",
+      "key_limitation_zh": "筛选规则配置复杂、上手周期长，且仅服务于亚马逊套利/批发模式",
+      "official_url": "https://tacticalarbitrage.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "source-mogul",
+      "name_en": "Source Mogul",
+      "name_zh": "Source Mogul",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Standard ~$97/mo (discounted annually)",
+      "starting_price_zh": "标准月付约 $97/月起（年付折合更低）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Automated US/UK retailer and wholesale-list scanner for Amazon resellers",
+      "positioning_zh": "面向美英亚马逊卖家的零售商与批发价单自动比价选品引擎",
+      "key_limitation_en": "Higher monthly fee and arbitrage leads require manual brand-gating checks",
+      "key_limitation_zh": "月费较高，且发现的零售折扣货源存在同质竞争与品牌授权风险",
+      "official_url": "https://www.sourcemogul.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "camelcamelcamel",
+      "name_en": "CamelCamelCamel",
+      "name_zh": "CamelCamelCamel",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free",
+      "starting_price_zh": "完全免费",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Free Amazon historical price-chart lookup and price-drop alert utility",
+      "positioning_zh": "免费亚马逊历史售价曲线查询与降价提醒工具",
+      "key_limitation_en": "Tracks price history only—omits BSR rank curves, sales estimates, and Buy Box share",
+      "key_limitation_zh": "仅追踪价格历史，不提供 BSR 排名曲线、销量估算或 Buy Box 占比",
+      "official_url": "https://camelcamelcamel.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "google-trends",
+      "name_en": "Google Trends",
+      "name_zh": "Google Trends",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official tool",
+      "starting_price_zh": "官方完全免费",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop",
+        "eBay"
+      ],
+      "positioning_en": "Official free Google explorer for macro search seasonality, regional interest, and breakout queries",
+      "positioning_zh": "Google 官方免费全球搜索热度、季节性周期与区域需求对比工具",
+      "key_limitation_en": "Reports relative 0–100 index values rather than absolute search volume or purchase volume",
+      "key_limitation_zh": "返回的是 0–100 相对热度指数而非绝对搜索量或真实成交单量",
+      "official_url": "https://trends.google.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "exploding-topics",
+      "name_en": "Exploding Topics",
+      "name_zh": "Exploding Topics",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free public trend browser; Pro from ~$39/mo (annual billing)",
+      "starting_price_zh": "免费浏览基础榜单；Pro 约 $39/月起（按年计费为主）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Macro-trend database spotting rising consumer products and niches before mainstream saturation",
+      "positioning_zh": "在趋势爆发前发掘消费品新概念、细分品类与新兴关键词的趋势库",
+      "key_limitation_en": "Macro discovery only—no marketplace-level SKU sales, review counts, or margin telemetry",
+      "key_limitation_zh": "偏向宏观趋势启发，缺乏平台内具体 SKU 销量、评价数与毛利数据",
+      "official_url": "https://explodingtopics.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "glimpse",
+      "name_en": "Glimpse",
+      "name_zh": "Glimpse",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Limited free extension lookups; paid tiers from ~$49/mo",
+      "starting_price_zh": "插件提供少量免费查询；付费档约 $49/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Browser extension enriching Google Trends with absolute search volumes and year-over-year growth",
+      "positioning_zh": "为 Google Trends 补齐绝对搜索量、同比增长率与细分渠道趋势的增强插件",
+      "key_limitation_en": "Free plan caps monthly lookups tightly; full trend database requires a subscription",
+      "key_limitation_zh": "免费版月查询次数很少，完整品类趋势库需付费订阅",
+      "official_url": "https://meetglimpse.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "ahrefs",
+      "name_en": "Ahrefs",
+      "name_zh": "Ahrefs",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter ~$29/mo; Lite from ~$129/mo",
+      "starting_price_zh": "Starter 约 $29/月；Lite 约 $129/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "SEO keyword research, competitor organic-traffic audit, and backlink intelligence suite for DTC stores",
+      "positioning_zh": "独立站 SEO 选词、竞品自然流量拆解、外链反查与内容机会分析套件",
+      "key_limitation_en": "Starter credits are very tight; Lite starts at $129/mo and focuses on web SEO rather than marketplace orders",
+      "key_limitation_zh": "Starter 档查询额度极紧，常规商用 Lite 档起价较高且偏重搜索 SEO 而非平台内单量",
+      "official_url": "https://ahrefs.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "ubersuggest",
+      "name_en": "Ubersuggest",
+      "name_zh": "Ubersuggest",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Limited free daily lookups; Individual from ~$29/mo",
+      "starting_price_zh": "每日限量免费查词；Individual 约 $29/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Budget-friendly keyword search volume, top competitor pages, and starter SEO audit tool",
+      "positioning_zh": "低门槛独立站关键词搜索量、竞品热页与基础 SEO 体检工具",
+      "key_limitation_en": "Smaller backlink index and shallower long-tail keyword coverage than Ahrefs or Semrush",
+      "key_limitation_zh": "外链索引库与长尾词库覆盖深度不如 Ahrefs / Semrush",
+      "official_url": "https://neilpatel.com/ubersuggest/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "answerthepublic",
+      "name_en": "AnswerThePublic",
+      "name_zh": "AnswerThePublic",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "3 free daily searches; Individual from ~$11/mo",
+      "starting_price_zh": "每日 3 次免费检索；Individual 约 $11/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Consumer question and pain-point query visualizer across Google, YouTube, and Amazon autocomplete",
+      "positioning_zh": "可视化挖掘海外消费者在 Google / YouTube / Amazon 上的真实疑问与痛点长尾词",
+      "key_limitation_en": "Great for copywriting angles and FAQs, not a SKU-level sales or margin estimator",
+      "key_limitation_zh": "适合挖卖点痛点与 FAQ 文案，无法直接输出精准 SKU 销售估算",
+      "official_url": "https://answerthepublic.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pipiads",
+      "name_en": "PiPiADS",
+      "name_zh": "PiPiADS",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$77/mo (discounted annually)",
+      "starting_price_zh": "Starter 约 $77/月起（年付折合更低）",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify"
+      ],
+      "positioning_en": "Dedicated TikTok paid-ad creative library, winning product finder, and advertiser spy tool",
+      "positioning_zh": "专注 TikTok 信息流广告素材库、爆品落地页与广告主投放趋势的分析平台",
+      "key_limitation_en": "Relatively steep monthly subscription with daily query caps on lower plans",
+      "key_limitation_zh": "入门订阅价格偏高且单日查询条数受套餐档位限制",
+      "official_url": "https://www.pipiads.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "adspy",
+      "name_en": "AdSpy",
+      "name_zh": "AdSpy",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Standard plan ~$149/mo",
+      "starting_price_zh": "标准订阅约 $149/月",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Deep searchable archive of Facebook and Instagram ads filterable by demographics, comments, and tech stack",
+      "positioning_zh": "支持按受众性别年龄、评论关键词与落地页技术栈筛选的 Meta 历史广告数据库",
+      "key_limitation_en": "High $149/mo flat fee; smaller teams should exhaust free Meta Ad Library first",
+      "key_limitation_zh": "单月固定成本高（$149/月），对小预算卖家不如先用免费 Meta 广告资料库",
+      "official_url": "https://www.adspy.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "bigspy",
+      "name_en": "BigSpy",
+      "name_zh": "BigSpy",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free tier; Basic ~$9/mo (Pro ~$99/mo)",
+      "starting_price_zh": "受限免费版；Basic 约 $9/月起（Pro 约 $99/月）",
+      "platforms": [
+        "Shopify",
+        "TikTok Shop",
+        "Amazon"
+      ],
+      "positioning_en": "Cross-channel ad creative search engine spanning Meta, TikTok, Google, YouTube, and Pinterest",
+      "positioning_zh": "覆盖 Meta、TikTok、Google、YouTube 与 Pinterest 的多渠道广告创意检索工具",
+      "key_limitation_en": "Entry Basic plan limits daily queries and networks; full e-commerce filters require Pro",
+      "key_limitation_zh": "低价 Basic 档每日搜索与平台覆盖受限，完整 TikTok/电商筛选需升级 Pro",
+      "official_url": "https://bigspy.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "dropispy",
+      "name_en": "Dropispy",
+      "name_zh": "Dropispy",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Capped free tier; Premium from ~€29.90/mo",
+      "starting_price_zh": "含受限免费档；Premium 约 €29.90/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Facebook e-commerce ad database and Shopify store spy built for dropshipping validation",
+      "positioning_zh": "面向独立站一件代发卖家的 Facebook 爆款广告与竞品店铺监控工具",
+      "key_limitation_en": "Heavily centered on Facebook dropshipping ads; limited value for private-label or Amazon brands",
+      "key_limitation_zh": "高度依赖 Facebook 单一广告渠道数据，对品牌精品与亚马逊选品帮助有限",
+      "official_url": "https://dropispy.com/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "shophunter",
+      "name_en": "ShopHunter",
+      "name_zh": "ShopHunter",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Basic from ~$50/mo",
+      "starting_price_zh": "Basic 约 $50/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify store monitor tracking competitor new arrivals, bestsellers, and estimated daily revenue",
+      "positioning_zh": "追踪竞品 Shopify 独立站新品上架、热销榜单与预估销售额的监控平台",
+      "key_limitation_en": "Revenue figures are modeled from public storefront signals and lose accuracy when stores restrict feeds",
+      "key_limitation_zh": "独立站营收为基于公开页面信号的推算值，若竞品隐藏畅销排序误差会明显放大",
+      "official_url": "https://www.shophunter.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "koala-inspector",
+      "name_en": "Koala Inspector",
+      "name_zh": "Koala Inspector",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free starter extension; Professional from ~$7.99/mo",
+      "starting_price_zh": "含免费基础插件；Professional 约 $7.99/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Chrome extension inspecting any Shopify store’s theme, installed apps, price distribution, and product launches",
+      "positioning_zh": "一键拆解任意 Shopify 竞品所用主题、已装插件、价格区间与新品上架记录的浏览器插件",
+      "key_limitation_en": "Works exclusively on Shopify storefronts—not custom-coded sites or marketplaces",
+      "key_limitation_zh": "仅适用于 Shopify 架构站点，无法分析自建站、亚马逊或封闭电商平台",
+      "official_url": "https://koala-apps.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "ppspy",
+      "name_en": "PPSPY",
+      "name_zh": "PPSPY",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Capped free extension; Basic from ~$19.90/mo",
+      "starting_price_zh": "含受限免费插件；Basic 约 $19.90/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Shopify competitor research extension surfacing bestsellers, live sales tracking, and installed apps",
+      "positioning_zh": "Shopify 竞品店铺热销款分析、实时销量追踪与商品 CSV 导出插件",
+      "key_limitation_en": "Tracked store counts and CSV export allowances are tightly capped by plan tier",
+      "key_limitation_zh": "追踪的竞品店铺数量与导出上限按付费档位严格分级",
+      "official_url": "https://www.ppspy.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "niche-scraper",
+      "name_en": "Niche Scraper",
+      "name_zh": "Niche Scraper",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Very limited free preview; Pro ~$49.95/mo",
+      "starting_price_zh": "极受限免费浏览；Pro 约 $49.95/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "AliExpress and Shopify dropshipping winning-product scraper with curated daily picks",
+      "positioning_zh": "面向速卖通与 Shopify 一件代发的每日手工精选爆品库与店铺分析工具",
+      "key_limitation_en": "Shared winning lists attract heavy copycat saturation if products are not differentiated",
+      "key_limitation_zh": "热门榜单被大量同平台新手同时看到，盲目照搬极易陷入严重同质化竞争",
+      "official_url": "https://nichescraper.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "sell-the-trend",
+      "name_en": "Sell The Trend",
+      "name_zh": "Sell The Trend",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Essential from ~$39.97/mo",
+      "starting_price_zh": "Essential 约 $39.97/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Dropshipping research suite combining trending-product discovery, store spy, and supplier links",
+      "positioning_zh": "整合趋势选品库、竞品店铺侦察与供应商一键铺货的独立站测品平台",
+      "key_limitation_en": "No permanent free plan; tailored for dropshipping workflows rather than custom-manufactured brands",
+      "key_limitation_zh": "无长期免费档，偏向轻模式一件代发而非深耕供应链的品牌卖家",
+      "official_url": "https://www.sellthetrend.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "autods-product-finder",
+      "name_en": "AutoDS Product Research",
+      "name_zh": "AutoDS Product Research",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Starter from ~$26.90/mo (scales by platform & product count)",
+      "starting_price_zh": "入门套餐约 $26.90/月起（按店铺平台与导入商品数计费）",
+      "platforms": [
+        "Shopify",
+        "eBay",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Trending dropshipping product finder combined with price monitoring and automated order fulfillment",
+      "positioning_zh": "结合热销爆品库、广告间谍与自动改价发货的一件代发自动化平台",
+      "key_limitation_en": "Key research and auto-order modules are billed as add-ons, raising effective monthly spend",
+      "key_limitation_zh": "多项选品与自动履约功能拆分为独立加购插件，叠加后真实月费高于标称起步价",
+      "official_url": "https://www.autods.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "echotik",
+      "name_en": "EchoTik",
+      "name_zh": "EchoTik",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Capped free preview; paid tiers ~$29–$69/mo",
+      "starting_price_zh": "含受限免费预览；付费档约 $29–$69/月起",
+      "platforms": [
+        "TikTok Shop"
+      ],
+      "positioning_en": "TikTok Shop analytics platform tracking products, affiliate creators, shops, and livestreams",
+      "positioning_zh": "专注 TikTok Shop 美区与东南亚站点的商品榜、达人库与直播带货数据工具",
+      "key_limitation_en": "TikTok Shop only; free tier limits historical lookback and bulk creator exports",
+      "key_limitation_zh": "仅限 TikTok Shop 垂直场景，免费版历史趋势与批量导出受限明显",
+      "official_url": "https://echotik.live",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "shoplus",
+      "name_en": "Shoplus",
+      "name_zh": "Shoplus",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Capped free tier; paid plans tiered by region and depth",
+      "starting_price_zh": "受限免费版；付费套餐按站点与功能分级订阅",
+      "platforms": [
+        "TikTok Shop"
+      ],
+      "positioning_en": "TikTok commerce intelligence tracking breakout products, shoppable videos, and creator sales",
+      "positioning_zh": "追踪 TikTok 热门带货视频、商品销量增速与达人合作数据的分析平台",
+      "key_limitation_en": "Detailed pricing and export quotas require signup; sales figures remain statistical models",
+      "key_limitation_zh": "部分实时报价与高阶达人建联额度需登录后查看，且估算销量存在建模偏差",
+      "official_url": "https://www.shoplus.net",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "tabcut",
+      "name_en": "Tabcut",
+      "name_zh": "Tabcut 特看",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Limited free preview; paid monthly/annual subscription tiers",
+      "starting_price_zh": "含受限体验版；付费版按月/年分级订阅",
+      "platforms": [
+        "TikTok Shop"
+      ],
+      "positioning_en": "TikTok Shop product leaderboards, video script breakdown, and affiliate discovery analytics",
+      "positioning_zh": "国内跨境团队常用的 TikTok 电商商品榜、带货视频拆解与达人筛选工具",
+      "key_limitation_en": "Single-channel TikTok focus; full metrics and CSV exports sit behind paid plans",
+      "key_limitation_zh": "专注 TikTok 单一渠道，完整数据明细与导出功能需付费会员解锁",
+      "official_url": "https://www.tabcut.com/en",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "tiktok-creative-center",
+      "name_en": "TikTok Creative Center",
+      "name_zh": "TikTok Creative Center",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official tool",
+      "starting_price_zh": "官方完全免费",
+      "platforms": [
+        "TikTok Shop",
+        "Shopify"
+      ],
+      "positioning_en": "Official free TikTok hub for top-performing ads, trending hashtags, commercial audio, and hook trends",
+      "positioning_zh": "TikTok 官方免费的爆款商业广告案例、热门标签、商用音乐与脚本结构库",
+      "key_limitation_en": "Creative and trend benchmark only—does not expose per-shop GMV or affiliate payouts",
+      "key_limitation_zh": "偏向创意与宏观趋势洞察，不直接显示单个小店的精确成交额与达人佣金",
+      "official_url": "https://ads.tiktok.com/business/creativecenter",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "amazon-brand-analytics",
+      "name_en": "Amazon Brand Analytics",
+      "name_zh": "Amazon Brand Analytics",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free for Amazon Brand Registry sellers",
+      "starting_price_zh": "品牌备案卖家官方免费",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Authoritative first-party Amazon search query performance, click/conversion share, and market-basket telemetry",
+      "positioning_zh": "亚马逊官方一手搜索词表现（SQP）、点击转化份额与关联购买（Market Basket）数据源",
+      "key_limitation_en": "Requires registered trademark and Amazon Brand Registry approval—unavailable to pre-launch sellers",
+      "key_limitation_zh": "必须完成商标注册与 Amazon Brand Registry 备案后方可访问，新手测品期不可用",
+      "official_url": "https://sellercentral.amazon.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "terapeak-ebay",
+      "name_en": "eBay Product Research (Terapeak)",
+      "name_zh": "eBay Product Research (Terapeak)",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "Included free inside eBay Seller Hub",
+      "starting_price_zh": "eBay 卖家中心内置免费",
+      "platforms": [
+        "eBay"
+      ],
+      "positioning_en": "Official eBay Seller Hub research tool showing actual sold prices, sell-through rates, and multi-year trends",
+      "positioning_zh": "eBay 官方一手历史成交均价、售出率（Sell-through）与近 3 年供需趋势查询工具",
+      "key_limitation_en": "Strictly eBay marketplace data and requires an active eBay Seller Hub login",
+      "key_limitation_zh": "仅限 eBay 站内数据，且需登录 eBay 卖家账号使用",
+      "official_url": "https://www.ebay.com/sellercenter/growth/ebay-research-tools",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "zik-analytics",
+      "name_en": "ZIK Analytics",
+      "name_zh": "ZIK Analytics",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Pro from ~$29.99/mo",
+      "starting_price_zh": "Pro 约 $29.99/月起",
+      "platforms": [
+        "eBay",
+        "Shopify"
+      ],
+      "positioning_en": "Specialized eBay and Shopify competitor sales scanner, niche validator, and title keyword builder",
+      "positioning_zh": "专注 eBay 与 Shopify 竞品销量分析、标题热词组合与利基选品的垂直工具",
+      "key_limitation_en": "No permanent free plan; tailored primarily to eBay and dropshipping workflows",
+      "key_limitation_zh": "无永久免费档，重心偏向 eBay 与轻铺货场景而非亚马逊精品品牌",
+      "official_url": "https://www.zikanalytics.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "erank",
+      "name_en": "eRank",
+      "name_zh": "eRank",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free tier; Basic from ~$5.99/mo",
+      "starting_price_zh": "含永久免费档；Basic 约 $5.99/月起",
+      "platforms": [
+        "Shopify",
+        "eBay"
+      ],
+      "positioning_en": "Widely used Etsy SEO keyword demand, competition tracker, and listing-audit suite for handmade & POD sellers",
+      "positioning_zh": "手工定制与 POD（按需印刷）卖家常用的 Etsy 关键词搜索量、竞争度与 Listing 体检工具",
+      "key_limitation_en": "Built primarily around Etsy search behavior rather than Amazon or Temu commodity goods",
+      "key_limitation_zh": "核心数据源围绕 Etsy 生态，对标品亚马逊或 Temu 卖家参考价值有限",
+      "official_url": "https://erank.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "everbee",
+      "name_en": "EverBee",
+      "name_zh": "EverBee",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free tier (10 analyses/mo); Growth ~$29.99/mo",
+      "starting_price_zh": "免费档限 10 次/月；Growth 约 $29.99/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Browser extension estimating Etsy product monthly revenue, tag search volume, and POD niche demand",
+      "positioning_zh": "面向 Etsy 与定制礼品独立站的浏览器插件，快速估算单品月营收与标签流量",
+      "key_limitation_en": "Tight free monthly cap and revenue projections rely on review-multiplier estimates",
+      "key_limitation_zh": "免费版额度极少，且营收数字基于评论转化率模型估算",
+      "official_url": "https://everbee.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "marmalead",
+      "name_en": "Marmalead",
+      "name_zh": "Marmalead",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Entrepreneur ~$19/mo",
+      "starting_price_zh": "Entrepreneur 约 $19/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Etsy long-tail keyword forecasting, seasonal trend, and price-spread research platform",
+      "positioning_zh": "专注 Etsy 长尾词搜索量预测、季节性波动与定价区间对比的选品调研工具",
+      "key_limitation_en": "No free tier and strictly limited to the Etsy marketplace",
+      "key_limitation_zh": "无免费档且仅覆盖 Etsy 垂直市场",
+      "official_url": "https://www.marmalead.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "alihunter",
+      "name_en": "AliHunter",
+      "name_zh": "AliHunter",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free starter extension; paid plans by tracking volume",
+      "starting_price_zh": "含免费基础插件；付费档按监控额度订阅",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "AliExpress supplier lookup, order-history spy, and Shopify store analyzer extension",
+      "positioning_zh": "速卖通货源反查、历史价格与 Shopify 竞品店铺追踪浏览器插件",
+      "key_limitation_en": "Oriented toward AliExpress dropshipping rather than private-label category research",
+      "key_limitation_zh": "偏向一件代发比价寻源，不适合中大型自有品牌精细化市场研究",
+      "official_url": "https://alihunter.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "builtwith",
+      "name_en": "BuiltWith",
+      "name_zh": "BuiltWith",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Single-site lookups free; bulk lead lists from ~$295/mo",
+      "starting_price_zh": "单站点技术栈查询免费；批量线索导出约 $295/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Web-technology profiler exposing competitor DTC storefront platforms, checkout tools, and marketing apps",
+      "positioning_zh": "反查竞品独立站所用建站系统、支付网关、留存插件与广告追踪像素的技术情报库",
+      "key_limitation_en": "Identifies tech stacks rather than product sales; bulk commercial plans are expensive",
+      "key_limitation_zh": "仅识别技术栈而非商品销量，且批量筛选导出套餐价格非常高昂",
+      "official_url": "https://builtwith.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "wappalyzer",
+      "name_en": "Wappalyzer",
+      "name_zh": "Wappalyzer",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free browser extension; bulk lookup API from ~$250/mo",
+      "starting_price_zh": "浏览器插件单站识别免费；批量 API 约 $250/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Lightweight browser extension surfacing CRM, review widgets, and analytics scripts on competitor stores",
+      "positioning_zh": "轻量级浏览器插件，一键识别竞品独立站所装 Klaviyo、评论插件与归因工具",
+      "key_limitation_en": "Utility for dissecting competitor software stacks rather than product demand research",
+      "key_limitation_zh": "用于拆解竞品营销工具栈而非商品选品或关键词热度",
+      "official_url": "https://www.wappalyzer.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "jungle-scout-cobalt",
+      "name_en": "Jungle Scout Cobalt",
+      "name_zh": "Jungle Scout Cobalt",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Custom Enterprise Quote (annual contract)",
+      "starting_price_zh": "按方案报价（企业级年付）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Enterprise Amazon category market share, share-of-voice, and retail-media intelligence platform",
+      "positioning_zh": "面向大型消费品牌与代运营机构的亚马逊类目市占率、品牌声量与广告份额分析平台",
+      "key_limitation_en": "Enterprise-quoted annual pricing far beyond SMB and solo seller budgets",
+      "key_limitation_zh": "企业级定制年付报价，完全超出中小卖家与单人团队预算",
+      "official_url": "https://www.junglescout.com/enterprise/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "datahawk",
+      "name_en": "DataHawk",
+      "name_zh": "DataHawk",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Custom Enterprise Quote (brand analytics subscription)",
+      "starting_price_zh": "按方案报价（面向中大型品牌的数据仓库级订阅）",
+      "platforms": [
+        "Amazon",
+        "Walmart"
+      ],
+      "positioning_en": "Commerce analytics platform syncing Amazon and Walmart SEO rank, share-of-voice, and ad telemetry into BI",
+      "positioning_zh": "将亚马逊与沃尔玛关键词排名、类目份额与广告数据自动汇总至 BI/数仓的商业分析平台",
+      "key_limitation_en": "Built for mid-market/enterprise analytics teams with no low-cost self-serve starter tier",
+      "key_limitation_zh": "偏重中大型品牌数据团队与数仓对接，缺少轻量自助入门月付档",
+      "official_url": "https://datahawk.co",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "sorftime",
+      "name_en": "Sorftime",
+      "name_zh": "Sorftime",
+      "category": "research",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": true,
+      "starting_price_en": "Capped free extension; paid annual/tiered memberships",
+      "starting_price_zh": "含受限免费插件；付费会员按年/按套餐订阅",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Amazon category market-concentration reports and Chrome-overlay research suite popular with China exporters",
+      "positioning_zh": "国内亚马逊卖家常用的类目大盘报告、竞品垄断度与插件快速选品分析工具",
+      "key_limitation_en": "Tailored primarily to Chinese-speaking Amazon teams; full category dossiers require paid plans",
+      "key_limitation_zh": "界面与内容体系偏向中文亚马逊卖家，完整类目深度报告需付费会员",
+      "official_url": "https://www.sorftime.com",
+      "audit_date": "2026-12"
+    }
+  ]
+}

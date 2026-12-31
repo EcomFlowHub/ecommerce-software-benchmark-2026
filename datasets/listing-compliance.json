@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": "2.0",
+  "version": "2.2.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "verifiedDate": "2026-12",
+  "publisher": {
+    "name": "EcomFlow Hub",
+    "url": "https://ecomflowhub.com"
+  },
+  "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "datasetId": "listing-compliance",
+  "reportUrl": "https://ecomflowhub.com/benchmarks/listing-compliance",
+  "title": {
+    "en": "EcomFlow Hub 2026 Listing Compliance, 7-Platform Specs & Preflight Tools Dataset (n=50)",
+    "zh": "EcomFlow Hub 2026 七大平台主图合规规范与 50 款预检工具开放数据集"
+  },
+  "sources": {
+    "marketplace_docs": [
+      {
+        "name": "Amazon Seller Central Help & Seller University",
+        "url": "https://sell.amazon.com/learn",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopify Help Center (Media & Storefront Guidelines)",
+        "url": "https://help.shopify.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "TikTok Shop Academy",
+        "url": "https://seller-us.tiktok.com/university",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Temu Seller Center",
+        "url": "https://seller.temu.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Shopee Seller Education Hub",
+        "url": "https://seller.shopee.com",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "eBay Seller Center",
+        "url": "https://www.ebay.com/sellercenter",
+        "verifiedDate": "2026-12"
+      },
+      {
+        "name": "Taobao / Tmall Official Rule Center",
+        "url": "https://rulechannel.taobao.com",
+        "verifiedDate": "2026-12"
+      }
+    ],
+    "vendor_pricing": [
+      {
+        "label": "Squoosh",
+        "url": "https://squoosh.app"
+      },
+      {
+        "label": "Photopea",
+        "url": "https://www.photopea.com"
+      },
+      {
+        "label": "TinyPNG",
+        "url": "https://tinypng.com/pricing/web"
+      },
+      {
+        "label": "PageSpeed Insights",
+        "url": "https://pagespeed.web.dev"
+      },
+      {
+        "label": "Meta Ad Library",
+        "url": "https://www.facebook.com/ads/library/"
+      }
+    ]
+  },
+  "summary": {
+    "total_tools": 50,
+    "mandatory_subscription_count": 0,
+    "mandatory_subscription_rate_pct": 0,
+    "free_count": 34,
+    "payg_open_count": 0,
+    "freemium_open_count": 16,
+    "one_time_license_count": 0,
+    "platform_coverage": {
+      "Shopify": 46,
+      "Amazon": 35,
+      "Temu": 19,
+      "Shopee": 14,
+      "TikTok Shop": 20,
+      "eBay": 24,
+      "Taobao / Tmall": 5,
+      "Walmart": 4
+    }
+  },
+  "marketplace_main_image_baseline": [
+    {
+      "platform": "Amazon",
+      "min_px": 1000,
+      "recommended_px": 1600,
+      "max_mb": 10,
+      "aspect_ratio": "1:1",
+      "note": "Min 1000px for zoom; 1600px recommended; pure white main background; zero promotional text",
+      "source_url": "https://sell.amazon.com/learn"
+    },
+    {
+      "platform": "Shopify",
+      "min_px": 800,
+      "recommended_px": 2048,
+      "max_mb": 20,
+      "aspect_ratio": "1:1 / 4:5",
+      "note": "20 MB hard cap; optimize under 300 KB WebP/JPEG for storefront LCP speed",
+      "source_url": "https://help.shopify.com"
+    },
+    {
+      "platform": "Temu",
+      "min_px": 800,
+      "recommended_px": 1000,
+      "max_mb": 3,
+      "aspect_ratio": "1:1 (3:4 apparel)",
+      "note": "3 MB max file cap; apparel often uses 3:4 vertical ratio",
+      "source_url": "https://seller.temu.com"
+    },
+    {
+      "platform": "TikTok Shop",
+      "min_px": 600,
+      "recommended_px": 1200,
+      "max_mb": 5,
+      "aspect_ratio": "1:1",
+      "note": "600x600px minimum; 1200x1200px recommended; clean uncluttered hero subject",
+      "source_url": "https://seller-us.tiktok.com/university"
+    },
+    {
+      "platform": "Shopee",
+      "min_px": 800,
+      "recommended_px": 1024,
+      "max_mb": 2,
+      "aspect_ratio": "1:1",
+      "note": "Strictest 2 MB main-image file ceiling across all 7 platforms",
+      "source_url": "https://seller.shopee.com"
+    },
+    {
+      "platform": "eBay",
+      "min_px": 500,
+      "recommended_px": 1600,
+      "max_mb": 12,
+      "aspect_ratio": "1:1",
+      "note": "500px min longest edge; 1600px recommended; no borders or watermarks",
+      "source_url": "https://www.ebay.com/sellercenter"
+    },
+    {
+      "platform": "Taobao / Tmall",
+      "min_px": 800,
+      "recommended_px": 1000,
+      "max_mb": 3,
+      "aspect_ratio": "1:1 / 3:4",
+      "note": "800px square minimum; optional 3:4 mobile feed ratio",
+      "source_url": "https://rulechannel.taobao.com"
+    }
+  ],
+  "records": [
+    {
+      "slug": "squoosh",
+      "name_en": "Squoosh",
+      "name_zh": "Squoosh",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (open-source, no login)",
+      "starting_price_zh": "完全免费（开源，免注册登录）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "Temu",
+        "Shopee",
+        "TikTok Shop",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Open-source browser-local image compression and WebP/AVIF codec converter with live split preview",
+      "positioning_zh": "开源、浏览器本地运行的无损/有损图片极限压缩与 WebP/AVIF 转码工具",
+      "key_limitation_en": "Web interface processes one image at a time—unsuitable for batch-converting 100+ SKU galleries",
+      "key_limitation_zh": "Web 界面一次仅支持处理单张图片，面对上百张 SKU 图缺乏批量队列能力",
+      "official_url": "https://squoosh.app",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "birme",
+      "name_en": "BIRME",
+      "name_zh": "BIRME",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free, with local browser processing and no account required",
+      "starting_price_zh": "完全免费（免登录，浏览器本地处理）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee",
+        "TikTok Shop",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Free browser-local bulk image resizer, focal-point cropper, and WebP batch converter",
+      "positioning_zh": "免费免登录的浏览器本地批量裁切、统一像素尺寸与 WebP 批量转换微工具",
+      "key_limitation_en": "Strict cropping/resizing utility—cannot remove backgrounds or upscale low-resolution source shots",
+      "key_limitation_zh": "纯裁剪与尺寸缩放工具，无法执行 AI 抠图换白底或画质无损超分",
+      "official_url": "https://www.birme.net",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "amazon-fba-calculator",
+      "name_en": "Amazon FBA Revenue Calculator",
+      "name_zh": "Amazon FBA 收入计算器",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "Official free tool (guest mode supported without seller login)",
+      "starting_price_zh": "官方完全免费（支持访客模式直接测算）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Official Amazon FBA vs. FBM referral fee, fulfillment, storage, and net-margin preflight calculator",
+      "positioning_zh": "亚马逊官方 FBA / FBM 佣金、配送费、仓储费与单品净利上架前核算工具",
+      "key_limitation_en": "Amazon-only; does not model PPC ACOS, import tariffs, or return rates unless entered manually as misc costs",
+      "key_limitation_zh": "仅限亚马逊生态，不涵盖广告 ACOS、头程关税细分、退货损耗等隐性运营成本，需手工填入杂费栏",
+      "official_url": "https://sellercentral.amazon.com/hz/fba/profitabilitycalculator/index",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "shopify-margin-calculator",
+      "name_en": "Shopify Profit Margin Calculator",
+      "name_zh": "Shopify 毛利与定价计算器",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (no signup, instant browser calculation)",
+      "starting_price_zh": "完全免费（免注册、纯网页即时计算）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Login-free web micro-tool for DTC product pricing, markup percentage, and gross profit validation",
+      "positioning_zh": "免登录网页端独立站商品成本、加价率（Markup）与毛利率快速预检微工具",
+      "key_limitation_en": "Covers gross product margin only—omits payment gateway fees, shipping subsidies, and customer acquisition cost",
+      "key_limitation_zh": "仅计算基础进销毛利，未内置支付网关手续费（如 Stripe/PayPal 费率）、运费与获客 CPA",
+      "official_url": "https://www.shopify.com/tools/profit-margin-calculator",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "tinypng",
+      "name_en": "TinyPNG / TinyJPG",
+      "name_zh": "TinyPNG / TinyJPG",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free web batch without login (up to 20 images, 5 MB max each). Web Pro USD 39/yr",
+      "starting_price_zh": "网页免登录免费（每次 ≤20 张、单张 ≤5 MB）。Web Pro 年付 USD 39/年",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "Temu",
+        "Shopee",
+        "TikTok Shop",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Batch PNG, JPEG, and WebP smart lossy compressor for marketplace file caps and storefront speed",
+      "positioning_zh": "一键批量压缩 PNG、JPEG 与 WebP 商品图体积以适配平台上传上限与独立站提速的在线工具",
+      "key_limitation_en": "Uploads images to TinyPNG cloud servers—unsuitable for strictly confidential unreleased catalog shots",
+      "key_limitation_zh": "图片需上传至 TinyPNG 云端服务器处理，不适合绝密未发布新品（保密原图建议改用本地 Squoosh / BIRME）",
+      "official_url": "https://tinypng.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "photopea",
+      "name_en": "Photopea",
+      "name_zh": "Photopea",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanently free (ad-supported, no login). Ad-free Premium from USD 5/mo",
+      "starting_price_zh": "永久免费（含侧边广告，免登录全功能）。去广告 Premium USD 5/月起",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee",
+        "TikTok Shop",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Edit layered PSD, PNG, WebP and RAW files in your browser without signing in",
+      "positioning_zh": "免登录的浏览器图层编辑器，支持在本机编辑 PSD、PNG、WebP 和 RAW 文件",
+      "key_limitation_en": "Free version displays a persistent sidebar ad banner that narrows workspace on smaller laptops",
+      "key_limitation_zh": "免费版右侧常驻广告栏会压缩笔记本小屏画布宽度，且免费云存储 PeaDrive 仅 0.5 GB、AI 补图功能受月度积分上限约束",
+      "official_url": "https://www.photopea.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "pagespeed-insights",
+      "name_en": "Google PageSpeed Insights",
+      "name_zh": "Google PageSpeed Insights",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Google utility (no login required)",
+      "starting_price_zh": "官方完全免费（免注册登录，无次数限制）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Official free Google diagnostic for storefront loading speed and Core Web Vitals (LCP, INP, CLS)",
+      "positioning_zh": "Google 官方免费的独立站首屏速度与 Core Web Vitals（LCP / INP / CLS）上线前体检工具",
+      "key_limitation_en": "Only actionable for owned storefronts (Shopify/WooCommerce), not closed marketplaces like Amazon or Temu",
+      "key_limitation_zh": "主要服务于自有域名独立站（如 Shopify / WooCommerce），无法优化亚马逊、Temu 等封闭平台内部页面",
+      "official_url": "https://pagespeed.web.dev",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "meta-ad-library",
+      "name_en": "Meta Ad Library",
+      "name_zh": "Meta 广告资料库（Meta Ad Library）",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official tool (public search available without login)",
+      "starting_price_zh": "官方完全免费（免登录即可公开检索在投商业广告）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Official free public archive of active Facebook and Instagram ads for pre-launch creative and competitor research",
+      "positioning_zh": "Meta 官方免费的公开广告创意库，用于上架投流前核查同行 Facebook / Instagram 活跃广告角度",
+      "key_limitation_en": "Shows creative and start date only—no CTR, conversion rate, or ROAS telemetry (outside partial EU reach data)",
+      "key_limitation_zh": "仅公开在投商业广告素材与起投时间，不披露真实点击率（CTR）、消耗金额（欧盟部分透明度除外）或 ROAS",
+      "official_url": "https://www.facebook.com/ads/library/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "iloveimg",
+      "name_en": "iLoveIMG",
+      "name_zh": "iLoveIMG",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free basic tools. Premium snapshot USD 7/mo. Annual and regional prices vary.",
+      "starting_price_zh": "常用操作可免费体验。Premium 参考 USD 7/月，年付与地区报价可能不同。",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee",
+        "TikTok Shop",
+        "eBay"
+      ],
+      "positioning_en": "Batch image compression, resizing and format conversion before listing",
+      "positioning_zh": "在网页上批量压缩、裁切、缩放或转换上架图片",
+      "key_limitation_en": "Large catalogs may need multiple free batches.",
+      "key_limitation_zh": "免费档的单批上限可能迫使大目录分批上传。",
+      "official_url": "https://www.iloveimg.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "deepl",
+      "name_en": "DeepL",
+      "name_zh": "DeepL",
+      "category": "preflight",
+      "tier": "flagship",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free web translation. Starter snapshot USD 8.74 per user/month billed annually. Regional plans vary.",
+      "starting_price_zh": "网页基础翻译免费。Starter 年付参考 USD 8.74/人/月，实际方案因地区而异。",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "eBay",
+        "Shopee"
+      ],
+      "positioning_en": "Translate listings, specifications and product manuals across languages",
+      "positioning_zh": "翻译商品标题、规格表与说明书，统一不同站点的品类术语",
+      "key_limitation_en": "Units, warnings and regulated terms need human review.",
+      "key_limitation_zh": "尺寸单位、警示语和监管用词仍需人工确认。",
+      "official_url": "https://www.deepl.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "imageoptim",
+      "name_en": "ImageOptim",
+      "name_zh": "ImageOptim",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free open-source macOS app",
+      "starting_price_zh": "macOS 桌面端开源完全免费",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "Temu",
+        "Shopee",
+        "eBay"
+      ],
+      "positioning_en": "Free open-source macOS local batch image optimizer stripping bloated EXIF metadata offline",
+      "positioning_zh": "macOS 本机离线批量压缩商品图并自动剥离多余 EXIF 拍摄元数据的开源小工具",
+      "key_limitation_en": "Free desktop application is macOS-only (Windows teams should use Caesium or Squoosh)",
+      "key_limitation_zh": "官方免费桌面版仅支持 macOS（Windows 用户需改用 Caesium 或 Squoosh）",
+      "official_url": "https://imageoptim.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "caesium",
+      "name_en": "Caesium Image Compressor",
+      "name_zh": "Caesium Image Compressor",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free open-source desktop app (Windows/macOS)",
+      "starting_price_zh": "桌面端开源完全免费（Windows / macOS）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "Temu",
+        "Shopee",
+        "TikTok Shop",
+        "eBay"
+      ],
+      "positioning_en": "Open-source offline bulk image compressor shrinking entire SKU folders with quality controls",
+      "positioning_zh": "支持整文件夹数百张商品图离线批量压体积、统一导出 WebP/JPG 的开源桌面软件",
+      "key_limitation_en": "Compression and basic resizing only—no focal-point cropping or white-background QA",
+      "key_limitation_zh": "仅做压缩和基础缩放，不含裁剪焦点框或平台白底合规检查",
+      "official_url": "https://saerasoft.com/caesium",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "shortpixel",
+      "name_en": "ShortPixel",
+      "name_zh": "ShortPixel",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "100 free images/mo; one-time non-expiring credit packs from ~$9.99",
+      "starting_price_zh": "每月 100 张免费；一次性积分包约 $9.99 起（不过期）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Cloud and CMS WebP/AVIF optimizer offering non-expiring one-time credit packs for storefronts",
+      "positioning_zh": "支持一次性不过期积分包的独立站 WebP/AVIF 自动压缩与 CDN 加速服务",
+      "key_limitation_en": "Strongest for WooCommerce/CMS automation rather than quick one-off marketplace checks",
+      "key_limitation_zh": "核心优势在 WooCommerce / 自建站批量压图，平台卖家更常直接用免费本地工具",
+      "official_url": "https://shortpixel.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "kraken-io",
+      "name_en": "Kraken.io",
+      "name_zh": "Kraken.io",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free web tier (≤1 MB/file); Micro from ~$5/mo",
+      "starting_price_zh": "网页免费档单张 ≤1 MB；Micro 约 $5/月起",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Established web and API image optimizer trimming storefront and catalog image payload sizes",
+      "positioning_zh": "老牌网页与 API 图片无损/有损压缩引擎，适合独立站与批量图床前置压体积",
+      "key_limitation_en": "Free web 1 MB file cap is too tight for raw product photography without upgrading",
+      "key_limitation_zh": "免费网页版 1 MB 单图上限过低，高清摄影原图必须付费升级",
+      "official_url": "https://kraken.io",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "cloudconvert",
+      "name_en": "CloudConvert",
+      "name_zh": "CloudConvert",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "25 free conversions/day; non-expiring credit packages from ~$9",
+      "starting_price_zh": "每日免费 25 次转换；按量积分包约 $9 起（永久有效）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop",
+        "Shopee",
+        "eBay"
+      ],
+      "positioning_en": "200+ format converter handling iPhone HEIC, TIFF, WebP, MOV, and MP4 assets with pay-as-you-go packs",
+      "positioning_zh": "支持 HEIC、TIFF、WebP、PNG、MOV、MP4 等 200+ 格式互转的免包月在线转换器",
+      "key_limitation_en": "Cloud-uploaded conversion; large batch 4K video transcoding is faster locally with HandBrake",
+      "key_limitation_zh": "需上传文件至云端处理，超大 4K 视频批量转码不如本地 HandBrake 快捷免费",
+      "official_url": "https://cloudconvert.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "handbrake",
+      "name_en": "HandBrake",
+      "name_zh": "HandBrake",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free open-source desktop transcoder",
+      "starting_price_zh": "完全免费（开源跨平台桌面软件）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop",
+        "Shopee",
+        "eBay",
+        "Taobao / Tmall"
+      ],
+      "positioning_en": "Free local video transcoder compressing oversized MOV/4K files into marketplace MP4/H.264 caps",
+      "positioning_zh": "将超大 MOV / 4K 原片离线批量压成各电商平台要求 MP4（H.264）体积上限的免费神器",
+      "key_limitation_en": "Requires desktop install and basic familiarity with H.264/bitrate presets",
+      "key_limitation_zh": "需本地安装桌面软件，编码预设参数对纯新手略显专业",
+      "official_url": "https://handbrake.fr",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "ffmpeg",
+      "name_en": "FFmpeg",
+      "name_zh": "FFmpeg",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free open-source CLI toolkit",
+      "starting_price_zh": "完全免费（开源命令行引擎）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop",
+        "Shopee",
+        "eBay"
+      ],
+      "positioning_en": "Industry-standard open-source CLI for automated batch video transcoding, aspect crops, and bitrate caps",
+      "positioning_zh": "技术团队实现批量视频转码、裁切比例、压码率与抽帧预检的工业标准开源引擎",
+      "key_limitation_en": "Command-line only with no GUI—non-technical teams should use HandBrake instead",
+      "key_limitation_zh": "纯命令行工具无图形界面，非技术背景卖家建议直接使用 HandBrake",
+      "official_url": "https://ffmpeg.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "exiftool",
+      "name_en": "ExifTool",
+      "name_zh": "ExifTool",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free open-source local utility",
+      "starting_price_zh": "完全免费（开源本地工具）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "eBay"
+      ],
+      "positioning_en": "Local CLI metadata inspector stripping hidden EXIF, GPS, and authoring tags before marketplace upload",
+      "positioning_zh": "本地批量核查与清空商品图隐藏 EXIF 相机信息、GPS 位置与软件制作痕迹的隐私预检工具",
+      "key_limitation_en": "Command-line utility requiring basic terminal usage",
+      "key_limitation_zh": "命令行工具，需基本终端操作能力",
+      "official_url": "https://exiftool.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "gimp",
+      "name_en": "GIMP",
+      "name_zh": "GIMP",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free open-source desktop editor",
+      "starting_price_zh": "完全免费（开源跨平台桌面软件）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee",
+        "eBay"
+      ],
+      "positioning_en": "Offline open-source desktop raster editor for manual masking, color proofing, and edge cleanup",
+      "positioning_zh": "完全离线本地运行的开源桌面专业修图软件，适合批量抠图修边与颜色纯度校核",
+      "key_limitation_en": "Dated UI conventions compared to modern Photoshop or zero-install Photopea",
+      "key_limitation_zh": "界面逻辑偏传统工程风格，快速应急改 PSD 时多数卖家更喜欢免安装的 Photopea",
+      "official_url": "https://www.gimp.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "gtmetrix",
+      "name_en": "GTmetrix",
+      "name_zh": "GTmetrix",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free starter tests; Micro plans from ~$5/mo",
+      "starting_price_zh": "免费账号可测基础瀑布图；Micro 约 $5/月起",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Waterfall loading analyzer identifying oversized storefront images and slow Shopify apps",
+      "positioning_zh": "逐文件展示独立站商品页图片与脚本加载瀑布图的速度预检诊断工具",
+      "key_limitation_en": "Free account restricts test regions, daily runs, and mobile device locations",
+      "key_limitation_zh": "免费版测试节点与每日次数受限，移动端真机节点测试需付费档",
+      "official_url": "https://gtmetrix.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "webpagetest",
+      "name_en": "WebPageTest",
+      "name_zh": "WebPageTest",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free monthly test quota; Pro plans scale by test volume",
+      "starting_price_zh": "每月提供免费测试额度；Pro 按测试量订阅",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Global real-browser speed benchmark recording filmstrip load views from target buyer countries",
+      "positioning_zh": "模拟欧美日多国真实网络环境与首屏渲染录像的独立站跨国打开速度检测工具",
+      "key_limitation_en": "Deep engineering diagnostics can feel overwhelming compared to PageSpeed Insights",
+      "key_limitation_zh": "报告维度偏前端性能工程，新手解读不如 PageSpeed Insights 直观",
+      "official_url": "https://www.webpagetest.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "google-rich-results-test",
+      "name_en": "Google Rich Results Test",
+      "name_zh": "Google Rich Results Test",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Google validator",
+      "starting_price_zh": "Google 官方完全免费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Official validator checking whether Shopify Product, Offer, and FAQ JSON-LD qualify for Google rich snippets",
+      "positioning_zh": "上线前校验独立站商品页 Product、价格、库存状态与 FAQ 结构化数据能否出富媒体的官方工具",
+      "key_limitation_en": "Validates Google-supported rich-result types only—not a full technical SEO crawler",
+      "key_limitation_zh": "仅验证 Google 富媒体支持的结构化类型，不替代完整站点技术 SEO 巡检",
+      "official_url": "https://search.google.com/test/rich-results",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "schema-markup-validator",
+      "name_en": "Schema Markup Validator",
+      "name_zh": "Schema Markup Validator",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Schema.org tool",
+      "starting_price_zh": "Schema.org 官方完全免费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Login-free official validator auditing JSON-LD syntax and schema compliance across any webpage",
+      "positioning_zh": "免登录检测任意商品页或内容页 JSON-LD 语法与字段规范的官方校验器",
+      "key_limitation_en": "Checks schema grammar only without confirming Google rich-snippet eligibility",
+      "key_limitation_zh": "只检查语法与类型合规，不预测 Google 搜索展现资格",
+      "official_url": "https://validator.schema.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "google-search-console",
+      "name_en": "Google Search Console",
+      "name_zh": "Google Search Console",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Google portal",
+      "starting_price_zh": "Google 官方完全免费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Essential free Google portal for storefront indexing, sitemap submission, search queries, and CWV alerts",
+      "positioning_zh": "独立站必备官方收录监控、Sitemap 提交、自然搜索词表现与抓取异常诊断平台",
+      "key_limitation_en": "Requires domain ownership verification and reporting carries a 1–2 day lag",
+      "key_limitation_zh": "仅支持验证自有域名的独立站，数据存在约 1–2 天延迟",
+      "official_url": "https://search.google.com/search-console/about",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "bing-webmaster-tools",
+      "name_en": "Bing Webmaster Tools",
+      "name_zh": "Bing Webmaster Tools",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Microsoft portal",
+      "starting_price_zh": "微软官方完全免费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Official free Microsoft console monitoring IndexNow submissions, Bing crawl health, and search performance",
+      "positioning_zh": "微软官方免费 SEO 后台，直接监控 IndexNow 秒推回执、Bing 收录及部分 AI 搜索抓取源",
+      "key_limitation_en": "Owned domains only; Bing organic share is smaller than Google in most Western regions",
+      "key_limitation_zh": "仅面向自有域名网站，且自然流量体量通常小于 Google",
+      "official_url": "https://www.bing.com/webmasters",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "screaming-frog",
+      "name_en": "Screaming Frog SEO Spider",
+      "name_zh": "Screaming Frog SEO Spider",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free up to 500 URLs; paid license ~$259/yr",
+      "starting_price_zh": "500 URL 以内永久免费；付费年授权约 $259/年",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Desktop site crawler auditing broken links, duplicate titles, canonicals, and oversized images before launch",
+      "positioning_zh": "上线前一键全站扫描死链、重复标题、缺失 alt、超大商品图与 canonical 错误的桌面爬虫",
+      "key_limitation_en": "Free tier caps at 500 URLs and large crawls require substantial local RAM",
+      "key_limitation_zh": "免费版上限 500 URL，且本地桌面运行对大站较吃内存",
+      "official_url": "https://www.screamingfrog.co.uk/seo-spider/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "uspto-tmsearch",
+      "name_en": "USPTO Trademark Search",
+      "name_zh": "USPTO 商标检索库",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official USPTO database",
+      "starting_price_zh": "美国专利商标局官方免费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "TikTok Shop",
+        "Temu",
+        "eBay"
+      ],
+      "positioning_en": "Official free US trademark registry for pre-listing brand, title-keyword, and TRO infringement checks",
+      "positioning_zh": "美国站上架与品牌起名前必查的官方注册商标防侵权预检数据库",
+      "key_limitation_en": "Covers US federal marks only—cannot substitute for legal counsel on design patents or similarity risk",
+      "key_limitation_zh": "仅涵盖美国联邦商标，不能替代专业知识产权律师对近似混淆与外观专利的综合排查",
+      "official_url": "https://tmsearch.uspto.gov",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "euipo-esearch",
+      "name_en": "EUIPO eSearch plus",
+      "name_zh": "EUIPO 欧盟商标与外观库",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official EUIPO registry",
+      "starting_price_zh": "欧盟知识产权局官方免费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "eBay"
+      ],
+      "positioning_en": "Official free European Union database for checking trademark and registered-design infringement risks",
+      "positioning_zh": "欧洲站上架前排查欧盟商标（EUTM）与欧盟外观专利（RCD）侵权风险的官方检索工具",
+      "key_limitation_en": "Covers EU-wide filings only—UK and individual national registries require separate checks",
+      "key_limitation_zh": "仅查欧盟级注册，英国脱欧后需额外核查英国 UKIPO 与各国本土注册",
+      "official_url": "https://euipo.europa.eu/eSearch/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "wipo-brand-db",
+      "name_en": "WIPO Global Brand Database",
+      "name_zh": "WIPO 全球商标数据库",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official WIPO database",
+      "starting_price_zh": "世界知识产权组织官方免费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "Shopee",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Free international trademark and logo similarity search spanning dozens of global jurisdictions",
+      "positioning_zh": "一次跨多国司法管辖区检索文字商标与图形标志冲突风险的国际官方免费工具",
+      "key_limitation_en": "National registry sync lags occasionally—re-verify directly with destination trademark offices",
+      "key_limitation_zh": "各成员国同步存在时滞，最终注册前仍应回目标国官网二次确认",
+      "official_url": "https://branddb.wipo.int",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "google-patents",
+      "name_en": "Google Patents",
+      "name_zh": "Google Patents",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (no login required)",
+      "starting_price_zh": "完全免费（免登录检索）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Temu",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Free global utility and design patent search engine for early sourcing IP risk screening",
+      "positioning_zh": "打样与上架前初筛中美欧发明专利与外观专利风险的免费全球专利搜索引擎",
+      "key_limitation_en": "Text search can miss visually similar design patents—high-risk goods still warrant formal FTO review",
+      "key_limitation_zh": "外观专利关键词检索易漏检，高风险类目仍需结合图示分类号或委托专业查新",
+      "official_url": "https://patents.google.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "gs1-check-digit",
+      "name_en": "GS1 Check Digit Calculator",
+      "name_zh": "GS1 条码校验位计算器",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official GS1 utility",
+      "starting_price_zh": "GS1 官方完全免费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Walmart",
+        "eBay"
+      ],
+      "positioning_en": "Official GTIN, UPC, and EAN-13 check-digit validator preventing costly barcode misprints",
+      "positioning_zh": "印制外箱与商品包装前校验 GTIN / UPC / EAN-13 条码校验位是否合法的官方微工具",
+      "key_limitation_en": "Validates mathematical check digits only—does not verify brand ownership in GS1 GEPIR",
+      "key_limitation_zh": "仅验证编码数学校验位，不会核实该条码是否已在 GS1 正式归属你方品牌",
+      "official_url": "https://www.gs1.org/services/check-digit-calculator",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "barcode-tec-it",
+      "name_en": "TEC-IT Free Barcode Generator",
+      "name_zh": "TEC-IT 在线条码生成器",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free login-free single barcode web generator",
+      "starting_price_zh": "网页免登录免费生成单条条码",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "Walmart"
+      ],
+      "positioning_en": "Login-free generator creating downloadable EAN-13, UPC-A, Code-128, and QR code graphics",
+      "positioning_zh": "快速生成 EAN-13、UPC-A、Code-128 与二维码预览图的免登录在线微工具",
+      "key_limitation_en": "Best for quick single labels; bulk FNSKU sheets should be exported directly from Seller Central",
+      "key_limitation_zh": "适合小批量临时制码预览，大批量 FNSKU 贴标建议直接由卖家后台或 ERP 导出 PDF",
+      "official_url": "https://barcode.tec-it.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "usitc-hts",
+      "name_en": "USITC Harmonized Tariff Schedule",
+      "name_zh": "USITC 美国关税编码库（HTS）",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official USITC database",
+      "starting_price_zh": "美国国际贸易委员会官方免费",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "TikTok Shop",
+        "Walmart"
+      ],
+      "positioning_en": "Authoritative free US HTS code lookup for verifying import duty rates and Section 301 tariffs",
+      "positioning_zh": "发往美国前核查精确 10 位 HTS 税号、基础税率与 301 加征关税的官方权威查询工具",
+      "key_limitation_en": "Legal tariff classifications can be technical—confirm complex multi-material SKUs with your customs broker",
+      "key_limitation_zh": "关税归类条款偏法律专业术语，复杂复合材质商品应以清关行复核为准",
+      "official_url": "https://hts.usitc.gov",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "simplyduty",
+      "name_en": "SimplyDuty",
+      "name_zh": "SimplyDuty 关税与到岸价估算器",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free daily web calculations; paid plans by API/lookup volume",
+      "starting_price_zh": "每日限量免费测算；付费档按查询量/API 订阅",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay"
+      ],
+      "positioning_en": "Cross-border import duty, VAT/GST, and landed-cost calculator covering major export destinations",
+      "positioning_zh": "跨境发往多国前快速预估进口关税、VAT/GST 与综合到岸成本（Landed Cost）的在线计算器",
+      "key_limitation_en": "Daily free query caps apply and temporary surcharges should be double-checked with customs brokers",
+      "key_limitation_zh": "免费网页版每日限次且各国临时反倾销/附加税率仍需以目的国海关实时公告为准",
+      "official_url": "https://www.simplyduty.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "freightos-cbm",
+      "name_en": "Freightos CBM & Freight Calculator",
+      "name_zh": "Freightos CBM 与体积重计算器",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free login-free web calculator",
+      "starting_price_zh": "完全免费（免登录网页测算）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "Walmart",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Open the shipping calculators under Freightos resources to estimate cubic volume and dimensional weight from carton measurements.",
+      "positioning_zh": "从 Freightos 官网的货运资源进入计算器，按外箱尺寸和件数估算体积（CBM）及体积重",
+      "key_limitation_en": "Models cubic volume and dim-weight only—live freight rates must be quoted per sailing week",
+      "key_limitation_zh": "仅测算物理方数与体积重参考，实际海空运价需按实时船期向货代询价",
+      "official_url": "https://www.freightos.com/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "shopify-free-tools",
+      "name_en": "Shopify Free Business Tools",
+      "name_zh": "Shopify 免费商贸工具箱",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (no Shopify store required)",
+      "starting_price_zh": "完全免费（免绑 Shopify 店铺）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "eBay",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Free bundle of QR, barcode, invoice, refund/privacy policy template, and CPM calculators for new stores",
+      "positioning_zh": "整合二维码生成、形式发票、隐私/退款政策模板、条码与 CPM 计算器的免费独立站上线前置工具箱",
+      "key_limitation_en": "Generated legal policies are generic English baselines—review for EU GDPR or local compliance",
+      "key_limitation_zh": "法律条款模板为英文通用范本，面对欧盟 GDPR/美国州合规仍需按业务实际审校",
+      "official_url": "https://www.shopify.com/tools",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "amazon-seller-university",
+      "name_en": "Amazon Seller University",
+      "name_zh": "Amazon Seller University",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Amazon resource",
+      "starting_price_zh": "亚马逊官方完全免费",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Official Amazon training library covering FBA prep, barcode rules, listing compliance, and policy updates",
+      "positioning_zh": "亚马逊官方出品的 FBA 包装贴标规范、Listing 合规红线与类目审核视频/文档知识库",
+      "key_limitation_en": "Policy and educational reference only—no third-party analytics or automation features",
+      "key_limitation_zh": "属于官方规则与培训文档，不含第三方选品分析或自动化操作工具",
+      "official_url": "https://sell.amazon.com/learn",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "grammarly",
+      "name_en": "Grammarly",
+      "name_zh": "Grammarly",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Permanent free spelling/grammar tier; Pro ~$12/mo (annual)",
+      "starting_price_zh": "基础拼写语法永久免费；Pro 约 $12/月（年付折算）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Real-time English grammar, spelling, and tone checker polishing overseas product copy and support replies",
+      "positioning_zh": "英文标题、五点卖点、A+ 文案与海外客服邮件上架前的实时语法与地道表达校对工具",
+      "key_limitation_en": "English-only and does not flag marketplace-restricted health or compliance claims",
+      "key_limitation_zh": "仅支持英语，无法检测电商平台违禁医疗/夸大宣称词",
+      "official_url": "https://www.grammarly.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "languagetool",
+      "name_en": "LanguageTool",
+      "name_zh": "LanguageTool",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free 30+ language checker; Premium ~$4.99/mo (annual)",
+      "starting_price_zh": "免费版支持 30+ 语种基础校对；Premium 约 $4.99/月（年付折算）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay"
+      ],
+      "positioning_en": "Multilingual grammar and spelling proofreader supporting 30+ languages for European and global listings",
+      "positioning_zh": "支持德语、法语、西语、意语、英语等 30+ 语种的跨境多站点文案拼写与语法预检工具",
+      "key_limitation_en": "Free plan limits per-check character counts; deeper style rewrites require Premium",
+      "key_limitation_zh": "免费版单次检测字符上限较低，高级风格润色需开通 Premium",
+      "official_url": "https://languagetool.org",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "hemingway-editor",
+      "name_en": "Hemingway Editor",
+      "name_zh": "Hemingway Editor",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free web readability analyzer; optional AI rewrite plans",
+      "starting_price_zh": "网页可读性检测永久免费；AI 改写档另计费",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Login-free readability analyzer tightening verbose English product descriptions and DTC landing copy",
+      "positioning_zh": "免登录检测英文商品描述与落地页是否冗长拗口、提升移动端扫读转化率的免费工具",
+      "key_limitation_en": "English readability grading only—no multilingual or keyword-density checks",
+      "key_limitation_zh": "仅针对英语可读性分级，不含多语种或 SEO 词频校验",
+      "official_url": "https://hemingwayapp.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "wordcounter",
+      "name_en": "WordCounter",
+      "name_zh": "WordCounter",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free login-free web utility",
+      "starting_price_zh": "完全免费（免登录网页使用）",
+      "platforms": [
+        "Amazon",
+        "Shopify",
+        "eBay",
+        "Temu",
+        "Shopee"
+      ],
+      "positioning_en": "Free character-limit and keyword-density checker verifying marketplace title and bullet length caps",
+      "positioning_zh": "核对商品标题字符上限（如 80/200 字符）、关键词密度与重复词频的轻量免费工具",
+      "key_limitation_en": "Counts characters rather than multi-byte UTF-8 size—use a byte counter for German/Japanese search terms",
+      "key_limitation_zh": "按字符统计为主，核查亚马逊 250-byte 后台 Search Terms 需配合 UTF-8 字节计数工具",
+      "official_url": "https://wordcounter.net",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "utf8-byte-counter",
+      "name_en": "UTF-8 String Length & Byte Counter",
+      "name_zh": "UTF-8 字符与字节计数器",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free login-free browser tool",
+      "starting_price_zh": "完全免费（免登录纯网页计算）",
+      "platforms": [
+        "Amazon"
+      ],
+      "positioning_en": "Count characters and UTF-8 bytes in multilingual Amazon search terms before submitting a listing.",
+      "positioning_zh": "统计多语言文本的字符数与 UTF-8 字节数，便于提交前核对亚马逊后台搜索词长度",
+      "key_limitation_en": "Checks length only. Confirm the applicable field limit and search-term rules for each marketplace.",
+      "key_limitation_zh": "仅统计文本长度，需自行核对各站点的字段上限与搜索词规则",
+      "official_url": "https://mothereff.in/byte-counter",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "google-ads-transparency",
+      "name_en": "Google Ads Transparency Center",
+      "name_zh": "Google 广告透明度中心",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official Google archive (no login)",
+      "starting_price_zh": "Google 官方完全免费（免登录检索）",
+      "platforms": [
+        "Shopify",
+        "Amazon"
+      ],
+      "positioning_en": "Official free archive inspecting verified competitor Google Search, Shopping, and YouTube ad creatives",
+      "positioning_zh": "投流前免费查看同行在 Google 搜索、YouTube 与展示网络上公开投放文案与创意的官方库",
+      "key_limitation_en": "No spend or CTR telemetry, and searches filter by advertiser identity rather than niche keywords",
+      "key_limitation_zh": "不展示广告出价、点击率与转化数据，且按已验证广告主名称检索而非按商品关键词",
+      "official_url": "https://adstransparency.google.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "tiktok-shop-academy",
+      "name_en": "TikTok Shop Academy",
+      "name_zh": "TikTok Shop Academy",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free official TikTok Shop portal",
+      "starting_price_zh": "TikTok Shop 官方完全免费",
+      "platforms": [
+        "TikTok Shop"
+      ],
+      "positioning_en": "Official TikTok Shop policy hub documenting listing specs, restricted goods, and video compliance rules",
+      "positioning_zh": "TikTok Shop 官方禁限售类目、主图/短视频审核规范与履约考核红线查阅中心",
+      "key_limitation_en": "Policies are maintained separately by region (US, UK, SEA) and must be checked per target store",
+      "key_limitation_zh": "按美区/英区/东南亚分站点维护规则，跨站点卖家需分别切换区域查看",
+      "official_url": "https://seller-us.tiktok.com/university",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "coolors-contrast",
+      "name_en": "Coolors Contrast Checker",
+      "name_zh": "Coolors 对比度检测器",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free login-free utility",
+      "starting_price_zh": "对比度工具完全免费（免登录）",
+      "platforms": [
+        "Shopify",
+        "Amazon",
+        "Temu",
+        "TikTok Shop"
+      ],
+      "positioning_en": "Free WCAG contrast validator ensuring promo banners, callout badges, and mobile buttons remain legible",
+      "positioning_zh": "上架前校验商品附图卖点文字、促销横幅与按钮配色在手机小屏是否清晰可读的对比度工具",
+      "key_limitation_en": "Checks solid color pairs only—cannot automatically sample busy photographic backgrounds",
+      "key_limitation_zh": "仅检测纯色前景与背景对比度，无法直接分析复杂实景照片上的压字区域",
+      "official_url": "https://coolors.co/contrast-checker",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "webaim-contrast",
+      "name_en": "WebAIM Contrast Checker",
+      "name_zh": "WebAIM Contrast Checker",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (no login, ad-free)",
+      "starting_price_zh": "完全免费（免登录、无广告）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Benchmark free WCAG AA/AAA color-contrast tool supporting storefront accessibility compliance",
+      "positioning_zh": "独立站上线前快速核验文字与按钮是否满足欧美无障碍 WCAG AA/AAA 标准的行业基准工具",
+      "key_limitation_en": "Color-contrast only; full storefront accessibility audits require pairing with WAVE",
+      "key_limitation_zh": "功能专注色彩对比度，整页无障碍扫描需搭配 WAVE 使用",
+      "official_url": "https://webaim.org/resources/contrastchecker/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "mail-tester",
+      "name_en": "Mail-tester",
+      "name_zh": "Mail-tester",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "3 free tests/day; bulk test packs available",
+      "starting_price_zh": "每日免费 3 次测试；大批量测试按包购买",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Pre-send email spam-score and SPF/DKIM/DMARC deliverability checker for DTC and wholesale campaigns",
+      "positioning_zh": "独立站群发大促 EDM 或 B2B 开发信前检测进垃圾箱风险、SPF/DKIM/DMARC 配置的预检工具",
+      "key_limitation_en": "Free tier caps at 3 checks/day and provides pre-send diagnostics rather than live inbox placement",
+      "key_limitation_zh": "免费额度每日仅 3 次，且仅做发信前静态诊断不监测真实收件箱投递率",
+      "official_url": "https://www.mail-tester.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "mxtoolbox",
+      "name_en": "MXToolbox",
+      "name_zh": "MXToolbox",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free on-demand DNS/SPF/DMARC/blacklist checks; paid monitoring",
+      "starting_price_zh": "单次 DNS/SPF/DKIM/黑名单查询免费；持续监控付费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Free diagnostic verifying storefront domain DNS, SPF/DKIM/DMARC records, and email blacklist status",
+      "positioning_zh": "核验独立站企业邮箱 DNS 解析、SPF/DKIM/DMARC 记录及域名是否被列入发信黑名单的运维微工具",
+      "key_limitation_en": "Technical DNS terminology; automated continuous alerts require paid plans",
+      "key_limitation_zh": "界面偏技术运维术语，持续自动告警监控需付费升级",
+      "official_url": "https://mxtoolbox.com",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "ssl-labs",
+      "name_en": "Qualys SSL Labs",
+      "name_zh": "Qualys SSL Labs",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free (no login required)",
+      "starting_price_zh": "完全免费（免登录检测）",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Authoritative free HTTPS/TLS certificate-chain and cipher audit for independent storefronts",
+      "positioning_zh": "独立站绑完域名上线前核查 HTTPS 证书链完整性与 TLS 安全评级（A/A+）的权威免费测试",
+      "key_limitation_en": "Audits TLS/HTTPS security only—does not assess speed or merchandising UX",
+      "key_limitation_zh": "仅针对自有域名 TLS 安全配置，不涉及页面速度或电商转化内容",
+      "official_url": "https://www.ssllabs.com/ssltest/",
+      "audit_date": "2026-12"
+    },
+    {
+      "slug": "wave-accessibility",
+      "name_en": "WAVE Web Accessibility Tool",
+      "name_zh": "WAVE 无障碍检测工具",
+      "category": "preflight",
+      "tier": "indexed",
+      "pricing_model": "free",
+      "mandatory_subscription": false,
+      "starting_price_en": "100% Free web tool & browser extension",
+      "starting_price_zh": "网页与浏览器插件完全免费",
+      "platforms": [
+        "Shopify"
+      ],
+      "positioning_en": "Free storefront accessibility scanner surfacing missing alt text, contrast errors, and ADA compliance risks",
+      "positioning_zh": "面向欧美独立站上线前自查图片缺 alt、表单缺标签与 ADA/WCAG 无障碍风险的免费工具",
+      "key_limitation_en": "Automated checks catch common issues only—manual keyboard/screen-reader QA is still advised",
+      "key_limitation_zh": "自动化工具只能发现部分无障碍缺陷，高营收欧美站仍需结合键盘与读屏人工测试",
+      "official_url": "https://wave.webaim.org",
+      "audit_date": "2026-12"
+    }
+  ]
+}
