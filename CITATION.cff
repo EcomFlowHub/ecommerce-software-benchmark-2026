@@ -4,9 +4,20 @@ title: "EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees & W
 message: "If you use this benchmark dataset in research, journalism, or software evaluations, please cite it using these metadata."
 version: "2026.12.31"
 date-released: "2026-12-31"
+doi: "10.5281/zenodo.25823390"
 license: CC-BY-4.0
-url: "https://ecomflowhub.com/en/benchmarks"
+url: "https://doi.org/10.5281/zenodo.25823390"
 repository-code: "https://github.com/EcomFlowHub/ecommerce-software-benchmark-2026"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25823390"
+    description: "CERN Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25823391"
+    description: "CERN Zenodo Version DOI (v2026.12.31)"
+  - type: url
+    value: "https://ecomflowhub.com/en/benchmarks"
+    description: "Live EcomFlow Hub Benchmarks"
 authors:
   - name: "EcomFlow Hub Research"
     website: "https://ecomflowhub.com/en"
