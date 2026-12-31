@@ -1,0 +1,67 @@
+{
+  "title": "EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees & Workflow Automation Benchmark Dataset (8 Suites / 16 Files, v2026.12.31)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-31",
+  "version": "2026.12.31",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "EcomFlow Hub Research",
+      "affiliation": "EcomFlow Hub (https://ecomflowhub.com/en)"
+    }
+  ],
+  "keywords": [
+    "e-commerce",
+    "cross-border e-commerce",
+    "SaaS pricing benchmark",
+    "subscription lock-in",
+    "billing transparency",
+    "marketplace seller fees",
+    "ecommerce workflow automation",
+    "ERP inventory sync",
+    "FBA dimensional weight",
+    "ROAS ACOS",
+    "total cost of ownership",
+    "open dataset",
+    "CC-BY-4.0",
+    "Shopify",
+    "Amazon FBA",
+    "TikTok Shop",
+    "Temu",
+    "Shopee"
+  ],
+  "description": "<p><strong>EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees &amp; Workflow Automation Benchmark Dataset (Version 2026.12.31, verified December 2026)</strong> is an independent, bilingual (English/Chinese), CC-BY-4.0 open empirical research archive published alongside our <strong>372-page (v2.8.0)</strong> benchmark, hidden-cost audit, and automation blueprint platform (<a href=\"https://ecomflowhub.com/en\">https://ecomflowhub.com/en</a>).</p><p><strong>Archive Scope (8 Paired Datasets / 16 UTF-8 CSV &amp; JSON Files):</strong></p><ul><li><strong>Master Catalog &amp; 5 Operational Stages</strong> (<code>ecomflow-250-catalog</code>, <code>product-research</code>, <code>ai-visual-tco</code>, <code>listing-compliance</code>, <code>erp-listing-stack</code>, <code>social-acquisition</code>): <strong>n = 250</strong> real cross-border e-commerce tools (50 per stage; 50 flagship audited dossiers + 200 catalog entries). Mutually exclusive 5-bucket licensing split: <strong>115 mandatory subscription (46.0%)</strong>, <strong>87 open freemium (34.8%)</strong>, <strong>44 permanent free (17.6%)</strong>, <strong>3 open pay-as-you-go (1.2%)</strong>, and <strong>1 one-time license (0.4%)</strong>.</li><li><strong>Billing &amp; Pricing Transparency Audit</strong> (<code>billing-transparency</code>, n = 250, 17 CSV columns): Documents <strong>80.4%</strong> (201/250) public entry price disclosure vs. <strong>19.6%</strong> (49/250) sales-gated (peaking at <strong>54.0%</strong> hidden pricing in multi-channel ERP), <strong>86.8%</strong> (217/250) omitting credit-expiry rules on entry pages, and <strong>14.4%</strong> (36/250) requiring annual commitments or sales calls.</li><li><strong>7-Marketplace Official Seller Fees</strong> (<code>marketplace-seller-fees</code>, 21 verified rows, 16 CSV columns): Amazon US, Walmart US, Shopify US, TikTok Shop US, eBay US, Temu, and Shopee SEA classified by <code>fee_certainty_tier</code> (10 official-fixed, 9 official-tiered, 2 contract/site-variable stored as explicit <code>null</code> rather than fabricated).</li></ul><p><strong>Companion v2.8.0 Mirrors, Automation Blueprints &amp; Calculators:</strong></p><ul><li><strong>Hugging Face Dataset Mirror (Auto-Parquet, 771 Rows):</strong> <a href=\"https://huggingface.co/datasets/EcomFlowHub/ecommerce-software-benchmark-2026\">https://huggingface.co/datasets/EcomFlowHub/ecommerce-software-benchmark-2026</a></li><li><strong>Kaggle Dataset Mirror (16 Files, 117 Columns):</strong> <a href=\"https://www.kaggle.com/datasets/ecomflowhub/ecomflow-hub-2026-e-commerce-saas-and-fee-benchmark\">https://www.kaggle.com/datasets/ecomflowhub/ecomflow-hub-2026-e-commerce-saas-and-fee-benchmark</a></li><li><strong>17 End-to-End Automation Blueprints, 10 SaaS Hidden-Cost Audits &amp; 10 Vertical Stacks:</strong> <a href=\"https://ecomflowhub.com/en/solutions\">https://ecomflowhub.com/en/solutions</a> | <a href=\"https://ecomflowhub.com/en/benchmarks\">https://ecomflowhub.com/en/benchmarks</a></li><li><strong>5 Login-Free Online Seller Calculators:</strong> <a href=\"https://ecomflowhub.com/en/utilities\">https://ecomflowhub.com/en/utilities</a></li><li><strong>Public Pricing Changelog RSS 2.0:</strong> <a href=\"https://ecomflowhub.com/en/changelog\">https://ecomflowhub.com/en/changelog</a> | <a href=\"https://ecomflowhub.com/feed.xml\">https://ecomflowhub.com/feed.xml</a></li></ul><p>Independent, zero paid rankings, zero sponsored slots, zero synthetic star ratings. Contact: <strong>ecomflowhub@ecomflowhub.com</strong>.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://ecomflowhub.com/en/benchmarks",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/EcomFlowHub/ecommerce-software-benchmark-2026",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/ecomflowhub/ecomflow-hub-2026-e-commerce-saas-and-fee-benchmark",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://ecomflowhub.com/en/solutions",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://ecomflowhub.com/en/utilities",
+      "relation": "isReferencedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://ecomflowhub.com/feed.xml",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Published under CC-BY-4.0 by EcomFlow Hub Research (https://ecomflowhub.com/en). Independent, zero paid rankings, zero sponsored placements, and zero synthetic star ratings. Contact: ecomflowhub@ecomflowhub.com."
+}
