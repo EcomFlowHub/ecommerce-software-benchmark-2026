@@ -1,11 +1,13 @@
 # EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees & Workflow Automation Benchmark (`v2026.12.31`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25823390.svg)](https://doi.org/10.5281/zenodo.25823390)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Hugging Face Dataset](https://img.shields.io/badge/HuggingFace-Dataset-yellow.svg)](https://huggingface.co/datasets/EcomFlowHub/ecommerce-software-benchmark-2026)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-blue.svg)](https://www.kaggle.com/datasets/ecomflowhub/ecomflow-hub-2026-e-commerce-saas-and-fee-benchmark)
 
-**[EcomFlow Hub](https://ecomflowhub.com/en)** is an independent, neutral, data-driven cross-border e-commerce software benchmark and workflow research platform spanning **348 bilingual pages (`v2.7.0`)**—not a SaaS vendor storefront and not a pay-to-rank directory, with zero sponsored rankings and zero synthetic star ratings.
+**[EcomFlow Hub](https://ecomflowhub.com/en)** is an independent, neutral, data-driven cross-border e-commerce software benchmark and workflow research platform spanning **372 bilingual pages (`v2.8.0`)**—not a SaaS vendor storefront and not a pay-to-rank directory, with zero sponsored rankings and zero synthetic star ratings.
 
-This repository mirrors the **Version `2026.12.31`** open empirical archive (**CC-BY-4.0**, verified December 2026): **8 paired datasets (16 UTF-8 CSV and JSON files)** in [`datasets/`](./datasets/) covering **250 real cross-border e-commerce tools** across 5 operational stages and **21 official seller fee rows across 7 marketplaces**, paired with **10 SaaS hidden-cost audits**, **10 vertical & seller tool stacks**, **11 end-to-end automation blueprints**, and **5 login-free online calculators**.
+This repository mirrors the **Version `2026.12.31`** open empirical archive (**CC-BY-4.0**, CERN Concept DOI: [`10.5281/zenodo.25823390`](https://doi.org/10.5281/zenodo.25823390), verified December 2026): **8 paired datasets (16 UTF-8 CSV and JSON files)** in [`datasets/`](./datasets/) covering **250 real cross-border e-commerce tools** across 5 operational stages and **21 official seller fee rows across 7 marketplaces**, paired with **10 SaaS hidden-cost audits**, **10 vertical & seller tool stacks**, **17 end-to-end automation blueprints**, and **5 login-free online calculators**.
 
 ## Key Empirical Findings (`n = 250`, Verified `2026-12`)
 
@@ -42,17 +44,19 @@ This repository mirrors the **Version `2026.12.31`** open empirical archive (**C
 | Multi-Channel ERP | `datasets/erp-listing-stack.{csv,json}` | 50 ERP, inventory & order sync platforms |
 | Lifecycle Growth | `datasets/social-acquisition.{csv,json}` | 50 retention & acquisition tools |
 
-## Companion Mirrors, Automation Blueprints & Live Tools
+## Official Open Mirrors, Automation Blueprints & Live Tools
 
-- **Hugging Face Dataset Mirror (Auto-Parquet & Viewer):** https://huggingface.co/datasets/EcomFlowHub/ecommerce-software-benchmark-2026
-- **Live Benchmarks & Methodology (`v2.7.0`, 348 Pages):** https://ecomflowhub.com/en/benchmarks | https://ecomflowhub.com/en/methodology
-- **11 End-to-End Automation Blueprints & Solutions Hub:** https://ecomflowhub.com/en/solutions
+- **Zenodo CERN Permanent Archive (Concept DOI `10.5281/zenodo.25823390`):** https://doi.org/10.5281/zenodo.25823390 | https://zenodo.org/records/25823391
+- **Hugging Face Dataset Mirror (Auto-Parquet & 771-Row Viewer):** https://huggingface.co/datasets/EcomFlowHub/ecommerce-software-benchmark-2026
+- **Kaggle Dataset Mirror (16 Files, 117 Columns):** https://www.kaggle.com/datasets/ecomflowhub/ecomflow-hub-2026-e-commerce-saas-and-fee-benchmark
+- **Live Benchmarks & Methodology (`v2.8.0`, 372 Pages):** https://ecomflowhub.com/en/benchmarks | https://ecomflowhub.com/en/methodology
+- **17 End-to-End Automation Blueprints & Solutions Hub:** https://ecomflowhub.com/en/solutions
 - **10 SaaS Hidden-Cost Audits & 10 Vertical Seller Stacks:** https://ecomflowhub.com/en
 - **5 Login-Free Online Seller Calculators:** https://ecomflowhub.com/en/utilities
 - **Public Pricing & Fee Changelog RSS 2.0:** https://ecomflowhub.com/en/changelog | https://ecomflowhub.com/feed.xml
 
-## License & Contact
+## License & Citation
 
 - **License:** Creative Commons Attribution 4.0 International (**CC-BY-4.0**) — see [`LICENSE`](./LICENSE).
-- **Attribution:** `EcomFlow Hub Research (https://ecomflowhub.com/en/benchmarks), Version 2026.12.31`
+- **Citation / DOI:** `EcomFlow Hub Research (2026). EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees & Workflow Automation Benchmark Dataset (v2026.12.31). Zenodo. https://doi.org/10.5281/zenodo.25823390`
 - **Pricing Corrections & Architecture Inquiries:** `ecomflowhub@ecomflowhub.com`
