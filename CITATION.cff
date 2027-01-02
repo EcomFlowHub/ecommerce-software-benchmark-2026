@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 type: dataset
-title: "EcomFlow Hub 2026 Cross-Border E-Commerce Software, Marketplace Fees & Workflow Automation Benchmark Dataset"
-message: "If you use this benchmark dataset in research, journalism, or software evaluations, please cite it using these metadata."
-version: "2026.12.31"
-date-released: "2026-12-31"
+title: "EcomFlow Hub Cross-Border E-Commerce Software, Marketplace Fees & Workflow Automation Benchmark Dataset"
+message: "Cite the concept DOI for the series. For this release, use its version DOI once Zenodo registers it."
+version: "2.2.1"
+date-released: "2027-01-02"
 doi: "10.5281/zenodo.25823390"
 license: CC-BY-4.0
 url: "https://doi.org/10.5281/zenodo.25823390"
@@ -11,13 +11,13 @@ repository-code: "https://github.com/EcomFlowHub/ecommerce-software-benchmark-20
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25823390"
-    description: "CERN Zenodo Concept DOI (all versions)"
-  - type: doi
-    value: "10.5281/zenodo.25823391"
-    description: "CERN Zenodo Version DOI (v2026.12.31)"
+    description: "CERN Zenodo Concept DOI (always resolves to latest version)"
   - type: url
     value: "https://ecomflowhub.com/en/benchmarks"
     description: "Live EcomFlow Hub Benchmarks"
+  - type: url
+    value: "https://ecomflowhub.com/data/open-data-release.json"
+    description: "Machine-readable SHA-256 and record-level release manifest (2.2.1)"
 authors:
   - name: "EcomFlow Hub Research"
     website: "https://ecomflowhub.com/en"
