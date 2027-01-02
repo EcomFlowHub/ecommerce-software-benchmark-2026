@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "listing-compliance",
   "reportUrl": "https://ecomflowhub.com/benchmarks/listing-compliance",
   "title": {
@@ -97,47 +100,54 @@
   "marketplace_main_image_baseline": [
     {
       "platform": "Amazon",
-      "min_px": 1000,
+      "min_px": 500,
       "recommended_px": 1600,
       "max_mb": 10,
       "aspect_ratio": "1:1",
-      "note": "Min 1000px for zoom; 1600px recommended; pure white main background; zero promotional text",
-      "source_url": "https://sell.amazon.com/learn"
+      "note": "The upload minimum is 500 px on the longest side. Aim for at least 1,000 px on that side for zoom.",
+      "source_url": "https://sell.amazon.com/blog/product-photos"
     },
     {
       "platform": "Shopify",
-      "min_px": 800,
+      "min_px": null,
       "recommended_px": 2048,
       "max_mb": 20,
       "aspect_ratio": "1:1 / 4:5",
-      "note": "20 MB hard cap; optimize under 300 KB WebP/JPEG for storefront LCP speed",
+      "note": "Try a 2048 px square. Prepare a compressed version for the storefront.",
       "source_url": "https://help.shopify.com"
     },
     {
       "platform": "Temu",
       "min_px": 800,
       "recommended_px": 1000,
-      "max_mb": 3,
+      "max_mb": null,
+      "cap_range_mb": [
+        2.9,
+        3
+      ],
       "aspect_ratio": "1:1 (3:4 apparel)",
-      "note": "3 MB max file cap; apparel often uses 3:4 vertical ratio",
+      "note": "Check the upload limit for the slot. Apparel often uses 3:4.",
       "source_url": "https://seller.temu.com"
     },
     {
       "platform": "TikTok Shop",
       "min_px": 600,
       "recommended_px": 1200,
-      "max_mb": 5,
+      "max_mb": null,
+      "direct_max_mb": 10,
+      "some_bulk_max_mb": 5,
       "aspect_ratio": "1:1",
-      "note": "600x600px minimum; 1200x1200px recommended; clean uncluttered hero subject",
+      "note": "Start at 5 MB or less and confirm the market and upload method.",
       "source_url": "https://seller-us.tiktok.com/university"
     },
     {
       "platform": "Shopee",
-      "min_px": 800,
+      "min_px": 500,
       "recommended_px": 1024,
-      "max_mb": 2,
+      "max_mb": null,
+      "example_mb": 2,
       "aspect_ratio": "1:1",
-      "note": "Strictest 2 MB main-image file ceiling across all 7 platforms",
+      "note": "2 MB is a compression example. Check the limit for the market and category.",
       "source_url": "https://seller.shopee.com"
     },
     {
@@ -145,17 +155,18 @@
       "min_px": 500,
       "recommended_px": 1600,
       "max_mb": 12,
-      "aspect_ratio": "1:1",
-      "note": "500px min longest edge; 1600px recommended; no borders or watermarks",
+      "aspect_ratio": "1:1 / 16:9",
+      "note": "At least 500 px on the longer side. Aim for 1600 px for zoom.",
       "source_url": "https://www.ebay.com/sellercenter"
     },
     {
       "platform": "Taobao / Tmall",
       "min_px": 800,
-      "recommended_px": 1000,
-      "max_mb": 3,
+      "recommended_px": 1600,
+      "max_mb": null,
+      "target_mb": 3,
       "aspect_ratio": "1:1 / 3:4",
-      "note": "800px square minimum; optional 3:4 mobile feed ratio",
+      "note": "Aim for 1600 px square. Check category requirements for 3:4 portraits.",
       "source_url": "https://rulechannel.taobao.com"
     }
   ],
@@ -315,8 +326,8 @@
       "tier": "flagship",
       "pricing_model": "free",
       "mandatory_subscription": false,
-      "starting_price_en": "100% Free official Google utility (no login required)",
-      "starting_price_zh": "官方完全免费（免注册登录，无次数限制）",
+      "starting_price_en": "Free web tests without login. API quotas apply.",
+      "starting_price_zh": "网页检测免费，无需登录。API 受配额限制。",
       "platforms": [
         "Shopify"
       ],
@@ -357,8 +368,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free basic tools. Premium snapshot USD 7/mo. Annual and regional prices vary.",
-      "starting_price_zh": "常用操作可免费体验。Premium 参考 USD 7/月，年付与地区报价可能不同。",
+      "starting_price_en": "Basic tools are free. Premium around USD 7 monthly or USD 60 yearly. iLoveAPI bills separately.",
+      "starting_price_zh": "基础操作免费。Premium 月付参考 USD 7，年付 USD 60。iLoveAPI 单独计费。",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -620,15 +631,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free starter tests; Micro plans from ~$5/mo",
-      "starting_price_zh": "免费账号可测基础瀑布图；Micro 约 $5/月起",
+      "starting_price_en": "Basic tests are free. Lite includes one performance monitor at USD 4.99/mo billed annually.",
+      "starting_price_zh": "基础测试免费。Lite 年付折合 USD 4.99/月，含 1 个性能监控位",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Waterfall loading analyzer identifying oversized storefront images and slow Shopify apps",
       "positioning_zh": "逐文件展示独立站商品页图片与脚本加载瀑布图的速度预检诊断工具",
-      "key_limitation_en": "Free account restricts test regions, daily runs, and mobile device locations",
-      "key_limitation_zh": "免费版测试节点与每日次数受限，移动端真机节点测试需付费档",
+      "key_limitation_en": "Free accounts limit locations and tests. Check monitor slots before scheduling.",
+      "key_limitation_zh": "免费账号可选地区和测试次数有限，排程需核对监控位",
       "official_url": "https://gtmetrix.com",
       "audit_date": "2026-12"
     },
@@ -1011,8 +1022,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Permanent free spelling/grammar tier; Pro ~$12/mo (annual)",
-      "starting_price_zh": "基础拼写语法永久免费；Pro 约 $12/月（年付折算）",
+      "starting_price_en": "Free basic checks. Pro $144/year or $30/mo per seat.",
+      "starting_price_zh": "基础纠错免费。Pro 每人年付 $144 或月付 $30",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -1021,8 +1032,8 @@
       ],
       "positioning_en": "Real-time English grammar, spelling, and tone checker polishing overseas product copy and support replies",
       "positioning_zh": "英文标题、五点卖点、A+ 文案与海外客服邮件上架前的实时语法与地道表达校对工具",
-      "key_limitation_en": "English-only and does not flag marketplace-restricted health or compliance claims",
-      "key_limitation_zh": "仅支持英语，无法检测电商平台违禁医疗/夸大宣称词",
+      "key_limitation_en": "Rewriting varies by language. Check medical claims and restricted wording against each marketplace’s rules.",
+      "key_limitation_zh": "不同语言的改写功能有差异。医疗宣称和平台禁用词还需按站点规则核查。",
       "official_url": "https://www.grammarly.com",
       "audit_date": "2026-12"
     },
@@ -1034,8 +1045,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free 30+ language checker; Premium ~$4.99/mo (annual)",
-      "starting_price_zh": "免费版支持 30+ 语种基础校对；Premium 约 $4.99/月（年付折算）",
+      "starting_price_en": "Free in 30+ languages. Example $69.90/year or ~$4.99/mo for two years.",
+      "starting_price_zh": "免费校对 30 多种语言。示例 $69.90/年，双年付约 $4.99/月",
       "platforms": [
         "Amazon",
         "Shopify",

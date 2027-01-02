@@ -1,14 +1,19 @@
-# EcomFlow Hub Datasets (`v2026.12.31`, CC-BY-4.0)
+# EcomFlow Hub Datasets (`Dataset 2.2.1` / `v2027.01.02`, CC-BY-4.0)
 
-This directory contains 8 paired cross-border e-commerce benchmark datasets (16 UTF-8 CSV and JSON files) audited in December 2026:
+This release contains eight CSV/JSON pairs. Of the 250 distinct tools, 249 retain a December 2026 audit date and only Clay has a January 2027 audit date.
 
-1. `ecomflow-250-catalog.{csv,json}` — Master catalog of 250 audited tools across 5 operational stages (14 CSV columns).
-2. `billing-transparency.{csv,json}` — 250-tool billing and pricing transparency audit (17 CSV columns).
-3. `marketplace-seller-fees.{csv,json}` — 7-marketplace official referral, payment, and plan fee schedule (21 rows, 16 CSV columns; explicit `null` for contract/site-variable channels).
-4. `product-research.{csv,json}` — 50 product research & competitive intelligence tools.
-5. `ai-visual-tco.{csv,json}` — 50 AI product visual tools + reproducible 3-scenario annual TCO curves (300 / 3,000 / 18,000 images/yr).
-6. `listing-compliance.{csv,json}` — 50 listing preflight utilities + 7-marketplace official main-image specs.
-7. `erp-listing-stack.{csv,json}` — 50 multi-channel ERP & inventory sync platforms.
-8. `social-acquisition.{csv,json}` — 50 retention & social acquisition tools.
+All 16 UTF-8 data files total `1,093,355` bytes (`307,443` bytes across 8 CSV files and `785,912` bytes across 8 JSON files; `temporalCoverage: 2026-12/2027-01`, `releaseDate: 2027-01-01`). The 8 CSV files contain `771` cross-table rows in aggregate (multiple views of the 250 distinct tools plus 21 seller-fee records, not 771 distinct tools). The separate release manifest (`open-data-release.json`) is hosted online and is not a 17th file in this directory.
 
+1. `ecomflow-250-catalog.{csv,json}` — Master catalog of 250 audited tools across 5 operational stages (14 CSV columns). Mandatory subscriptions account for 115 tools (46.0%); among the remaining tools, 87 are freemium (34.8%), 44 free (17.6%), 3 pay-as-you-go (1.2%) and 1 a one-time purchase (0.4%). Access conditions are recorded separately. Katana moved from mandatory subscription to freemium without a mandatory subscription; Stamped.io moved in the opposite direction.
+2. `billing-transparency.{csv,json}` — 250-tool billing and pricing transparency audit (17 CSV columns). The snapshot confirms numeric pricing or an explicitly free product for 201 of 250 tools; public pricing was not confirmed for the remaining 49. Introduces `credit_expiry_policy = rollover_capped` (`1/250`, Clay: on monthly Clay Flex, Data Credits roll over up to twice the monthly allowance; Actions reset each cycle), updates `monthly_reset` to `16/250` and `not_disclosed` to `215/250`, and records that 79 of 250 tools (31.6%) have an official reference (covering pricing pages, FAQs, and official tool homepages).
+3. `marketplace-seller-fees.{csv,json}` — 21 seller-fee records across seven sales channels (10 fixed, 9 tiered and 2 variable schedules with nulls for unknown fee fields; 16 CSV columns). Unknown fee fields on contract- or site-variable channels (`Temu`, `Shopee SEA`) are `null` in JSON and blank in CSV, while fixed zero fields such as `monthly_usd` remain `0`. Seven boundary caveats were sharpened and seven Walmart source links changed (one row overlapped, 13 changed records total).
+4. `product-research.{csv,json}` — 50 product research & competitive intelligence tools (14 CSV columns).
+5. `ai-visual-tco.{csv,json}` — 50 AI product visual tools (14 CSV columns) + bounded 3-scenario annual TCO model (`300 / 3,000 / 18,000` images/yr) separating fixed seat base fees from unpriced monthly quota overages (`Scenario A`: `312 / 0 / 312` USD; `Scenarios B` and `C` record monthly shortfalls of `220` and `1,340` images and set `flair_overage_usd` and total `flair_usd` to explicit `null`).
+6. `listing-compliance.{csv,json}` — 50 listing preflight utilities (14 CSV columns) + 7-marketplace main-image baseline separating universal platform caps from compression examples and upload-path limits (`example_mb`, `target_mb`, `cap_range_mb`, `direct_max_mb`, `some_bulk_max_mb`; Amazon `500 px` longest-side upload floor vs. `>= 1,000 px` longest-side zoom recommendation; Shopee `example_mb: 2`; TikTok Shop `direct_max_mb: 10` vs. `some_bulk_max_mb: 5`).
+7. `erp-listing-stack.{csv,json}` — 50 multi-channel ERP & inventory sync platforms (14 CSV columns).
+8. `social-acquisition.{csv,json}` — 50 retention & social acquisition tools (14 CSV columns).
+
+Release manifest (SHA-256 & record diffs): https://ecomflowhub.com/data/open-data-release.json
+Immutable previous archive (`2.2.0` / `v2026.12.31.1`): https://zenodo.org/records/25823391 (`10.5281/zenodo.25823391`)
+Series Concept DOI (all versions): https://doi.org/10.5281/zenodo.25823390
 Companion hub: https://ecomflowhub.com/en/benchmarks | Contact: ecomflowhub@ecomflowhub.com

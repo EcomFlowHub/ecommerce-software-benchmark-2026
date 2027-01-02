@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "erp-listing-stack",
   "reportUrl": "https://ecomflowhub.com/benchmarks/erp-listing-stack",
   "title": {
@@ -78,11 +81,11 @@
   },
   "summary": {
     "total_tools": 50,
-    "mandatory_subscription_count": 29,
-    "mandatory_subscription_rate_pct": 58,
+    "mandatory_subscription_count": 28,
+    "mandatory_subscription_rate_pct": 56,
     "free_count": 3,
     "payg_open_count": 2,
-    "freemium_open_count": 16,
+    "freemium_open_count": 17,
     "one_time_license_count": 0,
     "platform_coverage": {
       "Amazon": 46,
@@ -129,8 +132,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier under monthly order thresholds (~3,000–5,000 orders/mo); scales by order volume or modular annual tiers",
-      "starting_price_zh": "低单量档位提供免费版（通常月订单 3,000–5,000 单内）；超额按单量阶梯或模块化年付计费",
+      "starting_price_en": "Free up to 3,000 orders per month. Request an annual volume quote for higher usage.",
+      "starting_price_zh": "每月不超过 3,000 单可长期免费使用。超出后按单量选择包年方案，价格需询价。",
       "platforms": [
         "Amazon",
         "Walmart",
@@ -178,8 +181,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Permanent free plan (~3–5 stores, ~1,500–3,000 orders/mo); paid plans scale by monthly order cap",
-      "starting_price_zh": "永久免费档（约 3–5 店铺、月 1,500–3,000 单内）；付费档按月订单上限阶梯订阅",
+      "starting_price_en": "Free entry plan. Check regional store and order caps and paid warehouse access.",
+      "starting_price_zh": "基础版免费，店铺与订单限额按地区核对。付费档另查仓库权限",
       "platforms": [
         "Shopee",
         "TikTok Shop",
@@ -530,18 +533,18 @@
       "name_zh": "Katana Cloud Inventory",
       "category": "erp",
       "tier": "indexed",
-      "pricing_model": "subscription",
-      "mandatory_subscription": true,
-      "starting_price_en": "Starter from ~$179/mo (billed annually)",
-      "starting_price_zh": "Starter 约 $179/月起（年付折算）",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free up to 30 SKUs on Shopify only. Advantage requires an annual quote.",
+      "starting_price_zh": "免费档限 30 个 SKU，仅接 Shopify。Advantage 按范围询年价。",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
       "positioning_en": "Cloud manufacturing ERP tracking raw-material BOMs, workshop schedules, and Shopify/Amazon stock",
       "positioning_zh": "专为工贸一体或自研生产型品牌打造的 BOM 原材料、生产排程与独立站库存同步 ERP",
-      "key_limitation_en": "Built for brands managing in-house manufacturing/BOMs rather than pure finished-goods traders",
-      "key_limitation_zh": "偏向自带工厂/组装生产线的品牌，纯贸易采购贴牌卖家用不上重型 MRP 模块",
+      "key_limitation_en": "More SKUs or channels need a quote. Finished-goods importers may have little use for production planning.",
+      "key_limitation_zh": "多渠道或超出免费额度需书面年约，单纯采购成品先核算制造模块的使用率。",
       "official_url": "https://katanamrp.com",
       "audit_date": "2026-12"
     },
@@ -623,8 +626,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free up to 30 orders/mo; Pro from ~$29/mo",
-      "starting_price_zh": "月 30 单内免费；Pro 约 $29/月起",
+      "starting_price_en": "Free through 30 orders/mo. Pro 100 starts at $29/mo plus optional FBA routing.",
+      "starting_price_zh": "每月 30 单内免费，Pro 100 每月 $29 起，FBA 路由另计",
       "platforms": [
         "Amazon",
         "eBay",
@@ -670,8 +673,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free up to 20 listings; paid plans from ~$29/mo",
-      "starting_price_zh": "基础同步含免费档（限 20 条商品）；付费约 $29/月起",
+      "starting_price_en": "Listing sync has a 7-day trial. $29/mo covers 3 channels and 1,000 listings. Product feeds have a separate free tier.",
+      "starting_price_zh": "多渠道同步试用 7 天，$29/月起含 3 渠道、1,000 条刊登。商品 Feed 另有免费档",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -681,8 +684,8 @@
       ],
       "positioning_en": "Lightweight multi-channel tool syncing a Shopify/WooCommerce master catalog to Etsy, eBay, Amazon, and TikTok",
       "positioning_zh": "将独立站作为主商品库一键铺向 Etsy、eBay、Amazon 与 TikTok Shop 的轻量同步工具",
-      "key_limitation_en": "Catalog and stock sync only—omits purchasing, warehouse picking, and financial accounting",
-      "key_limitation_zh": "专注商品上架与库存同步，不含采购单、仓库拣货或复杂利润报表",
+      "key_limitation_en": "The same item counts once per sales channel. Order sync has no monthly order cap.",
+      "key_limitation_zh": "同一商品在不同销售渠道分别计刊登量，订单同步不限单数。",
       "official_url": "https://litcommerce.com",
       "audit_date": "2026-12"
     },
@@ -1081,8 +1084,8 @@
       ],
       "positioning_en": "Automated accrual bookkeeping bridge reconciling marketplace settlements cleanly into Xero and QuickBooks",
       "positioning_zh": "欧美跨境会计师常用的电商结算对账桥梁，自动按权责发生制拆分回款进 Xero / QuickBooks",
-      "key_limitation_en": "Requires Xero or QuickBooks and bills separately per marketplace channel and order tier",
-      "key_limitation_zh": "需配合 Xero / QuickBooks 等欧美会计软件使用，且每个销售渠道单独按单量计费",
+      "key_limitation_en": "Budget for a separate ledger. Choose single or combined order tiers and check connections. Mini excludes automated COGS.",
+      "key_limitation_zh": "另需总账软件。可单渠道订阅或按合并订单量与连接数选档，Mini 不含自动销售成本核算。",
       "official_url": "https://www.a2xaccounting.com",
       "audit_date": "2026-12"
     },
@@ -1226,15 +1229,15 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Essential from ~$155/mo (Shopify brands)",
-      "starting_price_zh": "Essential 约 $155/月起（面向 Shopify 品牌）",
+      "starting_price_en": "USD 340/mo on annual terms for 1,000 returns/year. Checkout+ by approval.",
+      "starting_price_zh": "年约 USD 340/月起，含 1,000 笔退货/年。Checkout+ 需审核",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Exchange-first Shopify returns platform converting cash refunds into instant size swaps and store credit",
       "positioning_zh": "专为 Shopify 服饰鞋履品牌打造的“换货优先”退换货履约系统，把退款转化为换码/店内抵用金",
-      "key_limitation_en": "High starting price and Shopify-exclusive—best justified for higher-volume apparel/footwear brands",
-      "key_limitation_zh": "起步月费偏高且深度绑定 Shopify 生态，更适合退货率较高的中大型服饰 DTC 品牌",
+      "key_limitation_en": "Request terms above the annual allowance. Verify US and Canadian domestic coverage and measure how a buyer fee affects checkout.",
+      "key_limitation_zh": "超出年度额度需询价。使用 Checkout+ 前应核对美加境内退件范围和买家付费对转化的影响",
       "official_url": "https://www.loopreturns.com",
       "audit_date": "2026-12"
     }

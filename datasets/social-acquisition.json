@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "social-acquisition",
   "reportUrl": "https://ecomflowhub.com/benchmarks/social-acquisition",
   "title": {
@@ -77,11 +80,11 @@
   },
   "summary": {
     "total_tools": 50,
-    "mandatory_subscription_count": 23,
-    "mandatory_subscription_rate_pct": 46,
+    "mandatory_subscription_count": 24,
+    "mandatory_subscription_rate_pct": 48,
     "free_count": 1,
     "payg_open_count": 0,
-    "freemium_open_count": 26,
+    "freemium_open_count": 25,
     "one_time_license_count": 0,
     "platform_coverage": {
       "Shopify": 50,
@@ -186,8 +189,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Permanent free tier (≤250 contacts, 500 emails/mo). Standard from USD 16/mo (Pro USD 59/mo with SMS credit)",
-      "starting_price_zh": "永久免费档（≤250 联系人、500 封/月）。Standard USD 16/月起（Pro USD 59/月含等额 SMS 额度）",
+      "starting_price_en": "Free for 250 contacts and 500 emails. Standard from USD 16, Pro from USD 59 per cycle. SMS extra.",
+      "starting_price_zh": "免费档 250 人、500 封。Standard 每期 USD 16 起，Pro 每期 USD 59 起，短信另购",
       "platforms": [
         "Shopify"
       ],
@@ -413,15 +416,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Starter $0 base ($25/mo min SMS spend); Growth ~$100/mo",
-      "starting_price_zh": "Starter 免费月租（最低消费 $25/月短信费起）；Growth 约 $100/月起",
+      "starting_price_en": "Starter has a USD 0 platform fee with a USD 49 monthly minimum after trial. Growth costs USD 100/month plus messages and carrier fees",
+      "starting_price_zh": "Starter 平台月费 USD 0，试用后每月最低消费 USD 49。Growth 月费 USD 100，另计短信和运营商费",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Shopify-native SMS lifecycle automation and two-way text commerce platform",
       "positioning_zh": "专为 Shopify 打造的合规美国短信（SMS）生命周期营销与双向短信导购工具",
-      "key_limitation_en": "SMS-only with carrier fees and primary focus on US/North American compliance",
-      "key_limitation_zh": "专注 SMS 单通道且主要面向北美手机号合规体系，另计运营商通道费",
+      "key_limitation_en": "Check destinations, message segments and carrier fees. Confirm availability and pricing for additional messaging channels.",
+      "key_limitation_zh": "按发送地区和短信分段计算用量，运营商费用另列。其他消息渠道须核对套餐与地区限制",
       "official_url": "https://postscript.io",
       "audit_date": "2026-12"
     },
@@ -433,15 +436,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Capped free tiers for Reviews/Loyalty; paid modules ~$15–$199+/mo",
-      "starting_price_zh": "评论/忠诚度含受限免费档；各模块付费版约 $15–$199/月起",
+      "starting_price_en": "Free entry for Reviews and Loyalty. Loyalty Pro from $199/mo.",
+      "starting_price_zh": "评论与忠诚度各有免费档，Loyalty Pro $199/月起",
       "platforms": [
         "Shopify"
       ],
-      "positioning_en": "Unified DTC retention suite spanning product reviews, loyalty points, referrals, and SMS/email",
-      "positioning_zh": "整合商品带图评论、积分忠诚度、裂变推荐与短信邮件的独立站留存产品家族",
-      "key_limitation_en": "Each module scales independently by order volume, making full-suite bundles costly",
-      "key_limitation_zh": "各子模块分别按月订单量阶梯收费，全部开通时年度总费用上升非常快",
+      "positioning_en": "Collect photo reviews, syndicate them to retailers and manage points and referrals.",
+      "positioning_zh": "收集图文评论、向零售渠道分发评价，管理积分与推荐奖励",
+      "key_limitation_en": "Reviews and Loyalty have separate order brackets. Native email and SMS have closed, so budget for an external messaging service.",
+      "key_limitation_zh": "评论与忠诚度分开按单量计费。原生邮件、短信已停用，需另接营销平台。",
       "official_url": "https://www.yotpo.com",
       "audit_date": "2026-12"
     },
@@ -491,10 +494,10 @@
       "name_zh": "Stamped.io",
       "category": "growth",
       "tier": "indexed",
-      "pricing_model": "freemium",
-      "mandatory_subscription": false,
-      "starting_price_en": "Free Lite tier (≤50 orders/mo); Basic from ~$23/mo",
-      "starting_price_zh": "Lite 免费档（≤50 单/月）；Basic 约 $23/月起",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Paid widgets. USD 23/mo for 200 orders in one offer. Separate product quotes start at USD 199/mo.",
+      "starting_price_zh": "评论组件需付费。200 单方案示例 USD 23/月，另有 USD 199 起的产品报价，按合同确认",
       "platforms": [
         "Shopify"
       ],
@@ -513,15 +516,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier (≤200 orders/mo); Starter from ~$49/mo",
-      "starting_price_zh": "免费档（≤200 单/月）；Starter 约 $49/月起",
+      "starting_price_en": "Free to 200 orders/mo. Essential $15, Standard $79, Growth $199, Plus $999/mo billed annually.",
+      "starting_price_zh": "免费至每月 200 单。Essential $15、Standard $79、Growth $199、Plus 年付折合 $999/月",
       "platforms": [
         "Shopify"
       ],
-      "positioning_en": "Self-serve loyalty points, VIP tiers, and referral rewards widget built for growing Shopify stores",
-      "positioning_zh": "零代码在独立站部署消费积分、会员分级与老带新推荐奖励计划的轻量忠诚度插件",
-      "key_limitation_en": "Removing branding and unlocking full VIP tiers sits at the ~$199/mo Growth plan",
-      "key_limitation_zh": "超过 200 单/月须升级付费，去 Smile 品牌标识与深度 VIP 等级位于 $199/月 Growth 档",
+      "positioning_en": "Points, VIP tiers and referrals. Essential and Standard cover 500 and 1,000 monthly orders.",
+      "positioning_zh": "积分、会员分级与推荐奖励。Essential 和 Standard 每月含 500 和 1,000 单",
+      "key_limitation_en": "Growth includes VIP and 2,500 orders with $20 per extra 100. Smile Plus includes API access and 7,500 orders with $5 per extra 100.",
+      "key_limitation_zh": "VIP 从 Growth 开放，每月含 2,500 单，超额每百单 $20。Smile Plus 含 API 和 7,500 单，超额每百单 $5。",
       "official_url": "https://smile.io",
       "audit_date": "2026-12"
     },
@@ -616,8 +619,8 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Professional from ~$99/mo (billed annually)",
-      "starting_price_zh": "Standard / Professional 约 $99/月起（年付折算）",
+      "starting_price_en": "Annual rates start at $69/mo for Essentials or $99 per seat for Standard.",
+      "starting_price_zh": "Essentials 年付折月 $69，Standard 每席折月 $99",
       "platforms": [
         "Shopify",
         "TikTok Shop",
@@ -625,8 +628,8 @@
       ],
       "positioning_en": "Multi-brand social scheduling, unified social inbox, and approval-workflow suite",
       "positioning_zh": "面向多品牌团队的社媒矩阵排期、统一评论收件箱与多级审核发布平台",
-      "key_limitation_en": "No free tier and high ~$99/mo entry price compared to leaner schedulers like Buffer",
-      "key_limitation_zh": "已取消旧版免费档，起步月费较高（约 $99/月），单人卖家用 Buffer 性价比更高",
+      "key_limitation_en": "Essentials covers one user. Check Standard or higher seat pricing for a shared inbox.",
+      "key_limitation_zh": "Essentials 限单人，需共享收件箱时核对 Standard 以上的席位费。",
       "official_url": "https://www.hootsuite.com",
       "audit_date": "2026-12"
     },
@@ -659,16 +662,16 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Standard from ~$199/seat/mo",
-      "starting_price_zh": "Standard 约 $199/席位/月起",
+      "starting_price_en": "Annual rates per seat start at $79/mo for Essentials or $199 for Standard.",
+      "starting_price_zh": "Essentials 年付折月 $79/席，Standard 每席折月 $199",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
       "positioning_en": "Enterprise social publishing, brand sentiment listening, competitor analytics, and care suite",
       "positioning_zh": "企业级社媒发布、品牌舆情监听（Social Listening）、竞品社媒基准与客服协作平台",
-      "key_limitation_en": "Steep per-seat enterprise pricing (~$199+/seat/mo) geared strictly toward larger teams",
-      "key_limitation_zh": "按席位高价订阅（$199+/席位/月），仅适合成熟出海品牌或代运营机构",
+      "key_limitation_en": "Standard includes five social profiles. Compare add-ons and tier changes before expanding.",
+      "key_limitation_zh": "Standard 含 5 个社媒账号，扩展账号前需比较升档和加购费用。",
       "official_url": "https://sproutsocial.com",
       "audit_date": "2026-12"
     },
@@ -680,8 +683,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier (1 brand, 50 posts/mo); Starter ~$18–$22/mo",
-      "starting_price_zh": "永久免费档（1 个品牌、50 条/月）；Starter 约 $18–$22/月起",
+      "starting_price_en": "Free for 1 brand, 20 posts/mo. From $20/mo annually, X extra.",
+      "starting_price_zh": "免费 1 品牌每月 20 帖。年付约 $20/月起，X 另计",
       "platforms": [
         "Shopify",
         "TikTok Shop",
@@ -786,15 +789,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Free summary dashboard; Attribution Starter from ~$129/mo (scales by GMV)",
-      "starting_price_zh": "Founders Dashboard 含免费版；Starter 归因像素约 $129/月起（按 GMV 阶梯）",
+      "starting_price_en": "Free includes basic attribution. Foundation and Automate use annual GMV quotes with a 12-month commitment.",
+      "starting_price_zh": "免费版（Free）含基础归因。Foundation 与 Automate 按年 GMV 询价，付费方案承诺 12 个月",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Shopify first-party attribution pixel, blended MER dashboard, creative analytics, and cohort reporting",
       "positioning_zh": "Shopify 品牌广泛使用的第一方像素归因、跨渠道 MER 汇总、素材 ROAS 与复购队列分析看板",
-      "key_limitation_en": "GMV-tiered pricing escalates quickly—best justified once monthly paid-ad spend scales",
-      "key_limitation_zh": "按店铺年度 GMV 阶梯涨价显著，月广告消耗较低的冷启动小店投入产出比不划算",
+      "key_limitation_en": "Paid analytics carry an annual term. Organic sales can raise the GMV tier even with flat ad spend.",
+      "key_limitation_zh": "进阶归因按年签约，自然订单也可能抬高计费档位。先核对付费分析能否改善投放。",
       "official_url": "https://www.triplewhale.com",
       "audit_date": "2026-12"
     },
@@ -806,15 +809,15 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Starter from ~$1,000/mo (mid-market/enterprise ad spenders)",
-      "starting_price_zh": "Starter 约 $1,000/月起（面向中大型多渠道投流品牌）",
+      "starting_price_en": "Shopify from ~$1,500/mo. Professional from ~$3,500/mo annually.",
+      "starting_price_zh": "Shopify 约 $1,500/月起，专业版年付折月约 $3,500 起",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Enterprise multi-touch attribution and media-mix modeling platform for high-spend DTC brands",
       "positioning_zh": "面向高消耗欧美 DTC 品牌的多触点归因与媒体组合模型（MMM）全渠道广告测量平台",
-      "key_limitation_en": "Starts around $1,000/mo—strictly for brands running substantial multi-channel ad budgets",
-      "key_limitation_zh": "月费 $1,000 起步，完全面向月广告预算数万美元以上的成熟品牌",
+      "key_limitation_en": "Ad spend, channels, stores and pageviews affect the quote. Confirm trial terms and export access.",
+      "key_limitation_zh": "广告支出、渠道、店铺和浏览量都会影响报价。试用条件和数据导出范围需事先确认。",
       "official_url": "https://www.northbeam.io",
       "audit_date": "2026-12"
     },
@@ -826,8 +829,8 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Revenue-tiered subscription starting around ~$230+/mo",
-      "starting_price_zh": "按追踪营收规模阶梯订阅（约 $230+/月起）",
+      "starting_price_en": "Tracked revenue quotes. Shopify examples $69–129/mo, Business from ~$230/mo annually.",
+      "starting_price_zh": "按归因营收报价。Shopify 试算 $69–129/月，年约商业版约 $230/月起",
       "platforms": [
         "Shopify"
       ],
@@ -866,15 +869,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free Basic (35 sessions/day); Plus from ~$39/mo",
-      "starting_price_zh": "Basic 免费（35 会话/天）；Plus 约 $39/月起",
+      "starting_price_en": "Contentsquare Free. Growth from $39/mo annually or $49 monthly.",
+      "starting_price_zh": "Contentsquare 免费档。Growth 年付折合 $39/月起，月付 $49 起",
       "platforms": [
         "Shopify"
       ],
-      "positioning_en": "Storefront CRO suite pairing heatmaps and replays with exit-intent customer feedback surveys",
-      "positioning_zh": "结合热力图、会话录屏与弃购退出原因弹窗调研的独立站转化率优化（CRO）工具",
-      "key_limitation_en": "Tight 35 daily sessions on free plan—Microsoft Clarity beats it on pure free heatmaps/replays",
-      "key_limitation_zh": "免费档每日录屏额度极低（仅 35 会话），单纯看热力图与录屏时 Microsoft Clarity 更划算",
+      "positioning_en": "Heatmaps, session replay and on-site surveys. Growth starts at 7,000 monthly sessions.",
+      "positioning_zh": "热力图、会话回放与站内问卷。Growth 从每月 7,000 会话起按量分档",
+      "key_limitation_en": "Free samples about 5% of 200,000 monthly sessions, with up to 10,000 replays for one month and 100 survey responses. Growth retains analytics for 13 months, with separate replay limits.",
+      "key_limitation_zh": "免费档每月 20 万会话约抽样 5%，最多 1 万条回放保留 1 个月，含 100 份问卷回复。Growth 分析数据留存 13 个月，回放另限。",
       "official_url": "https://contentsquare.com/hotjar/",
       "audit_date": "2026-12"
     },
@@ -1090,18 +1093,18 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier (100 credits/mo); Starter from ~$149/mo",
-      "starting_price_zh": "免费档（100 积分/月）；Starter 约 $149/月起",
+      "starting_price_en": "Free 100 data credits/mo. Flex $50, Launch $185, Growth $495/mo.",
+      "starting_price_zh": "免费 100 数据积分/月。Flex $50，Launch $185，Growth $495/月。",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
       "positioning_en": "Waterfall data-enrichment spreadsheet automating personalized B2B retail buyer and distributor research",
       "positioning_zh": "串联数十家商业数据供应商进行瀑布流补全与个性化开发信研究的 B2B 增长自动化表格",
-      "key_limitation_en": "High ~$149/mo paid entry and workflow learning curve—best suited for higher-ACV B2B export sales",
-      "key_limitation_zh": "付费起步价高（$149/月起）且表格编排有一定学习曲线，适合高客单 B2B 出海团队",
+      "key_limitation_en": "Actions reset each cycle. Paid monthly Data Credits accumulate up to twice the monthly allowance. Renew at the same or a higher annual tier to carry over unused credits up to 15% of the annual allowance. CRM sync and webhook triggers require Growth or above.",
+      "key_limitation_zh": "Actions 每期清零。付费月档数据积分最多累积到月额的 2 倍。年约同档或升档续签时，剩余积分最多结转年额的 15%。CRM 同步和 Webhook 触发需 Growth 或更高档。",
       "official_url": "https://www.clay.com",
-      "audit_date": "2026-12"
+      "audit_date": "2027-01"
     },
     {
       "slug": "pipedrive",
@@ -1111,16 +1114,16 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Essential ~$14–$24/seat/mo (billed annually)",
-      "starting_price_zh": "Essential 约 $14–$24/席位/月起（年付折算）",
+      "starting_price_en": "Lite / Growth / Premium / Ultimate cost $14 / $39 / $59 / $79 per seat monthly on annual billing.",
+      "starting_price_zh": "Lite / Growth / Premium / Ultimate 年付每席每月 $14 / $39 / $59 / $79。",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
-      "positioning_en": "Clean deal-pipeline CRM tailored for B2B wholesale negotiations, OEM custom orders, and trade-show leads",
-      "positioning_zh": "界面极其清爽的交易漏斗驱动型销售 CRM，适合跟进 OEM 定制大单、海外分销商与展会询盘",
-      "key_limitation_en": "No permanent free plan (14-day trial only) and built for B2B sales pipelines rather than B2C retail flows",
-      "key_limitation_zh": "无永久免费档（仅 14 天试用），且聚焦 B2B 销售跟单而非 C 端零售自动营销",
+      "positioning_en": "Track wholesale inquiries, quotes and orders in a shared sales pipeline",
+      "positioning_zh": "从询盘、报价到成交，按销售漏斗管理批发与定制订单",
+      "key_limitation_en": "Trial only. Full email sync and follow-up automation start on Growth.",
+      "key_limitation_zh": "没有永久免费档。Lite 不含完整邮件同步与跟进自动化，需从 Growth 起核价。",
       "official_url": "https://www.pipedrive.com",
       "audit_date": "2026-12"
     }

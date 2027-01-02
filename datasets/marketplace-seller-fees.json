@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "marketplace-seller-fees",
   "reportUrl": "https://ecomflowhub.com/benchmarks/marketplace-seller-fees",
   "title": {
@@ -47,8 +50,8 @@
       "monthly_usd": 39.99,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_fixed",
-      "hidden_cost_caveat": "Professional plan shown. Budget separately for FBA, fuel and peak storage.",
-      "hidden_cost_caveat_zh": "专业销售计划月费另计。FBA 配送、燃油附加费和旺季仓储另收。",
+      "hidden_cost_caveat": "For eligible flat-rate categories only. Check Beauty and Accessories tiers separately. Add FBA fulfillment, surcharges and storage.",
+      "hidden_cost_caveat_zh": "仅限适用 15% 的类目。美妆和电子配件另查分档。FBA 配送、附加费与仓储另收。",
       "official_doc_url": "https://sell.amazon.com/pricing",
       "audit_date": "2026-12"
     },
@@ -65,8 +68,8 @@
       "monthly_usd": 39.99,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_fixed",
-      "hidden_cost_caveat": "Accessories have their own marginal rates.",
-      "hidden_cost_caveat_zh": "配件另按分段费率计。",
+      "hidden_cost_caveat": "Electronics Accessories incur 15% on the first $100 and 8% on the excess.",
+      "hidden_cost_caveat_zh": "电子配件前 $100 收 15%，仅超额部分收 8%。",
       "official_doc_url": "https://sell.amazon.com/pricing",
       "audit_date": "2026-12"
     },
@@ -83,8 +86,8 @@
       "monthly_usd": 39.99,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_tiered",
-      "hidden_cost_caveat": "The selected rate applies to the entire sales price.",
-      "hidden_cost_caveat_zh": "按总售价选档，再对全额计费。",
+      "hidden_cost_caveat": "Apply one rate to the full price with a $0.30 minimum. A $10 beauty item costs $0.80 at 8%. Above $10, apply 15% to the full price.",
+      "hidden_cost_caveat_zh": "按总售价选档，整件最低 $0.30。美妆 $10 按 8% 收 $0.80，超过 $10 则全额按 15%。",
       "official_doc_url": "https://sell.amazon.com/pricing",
       "audit_date": "2026-12"
     },
@@ -191,8 +194,8 @@
       "monthly_usd": 0,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_fixed",
-      "hidden_cost_caveat": "Refund administration retains 20% of the refunded fee, capped at $5 per SKU. Add creator payouts.",
-      "hidden_cost_caveat_zh": "退款管理费按退回佣金的 20% 计，每个 SKU 最高 $5。达人分佣另计。",
+      "hidden_cost_caveat": "US 6% example for 2026-12. Check exemptions and special categories. Where applicable, refund administration retains 20% of the refunded fee, capped at $5 per SKU. Add creator payouts.",
+      "hidden_cost_caveat_zh": "2026-12 美区 6% 示例，特殊类目与豁免另核。适用时，退款管理费为退回佣金的 20%，每个 SKU 最高 $5。达人分佣另计。",
       "official_doc_url": "https://seller-us.tiktok.com/university/essay?knowledge_id=5982454398175018",
       "audit_date": "2026-12"
     },
@@ -227,8 +230,8 @@
       "monthly_usd": 0,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_tiered",
-      "hidden_cost_caveat": "Includes shipping and sales tax. Only the excess per item gets the 2.35% rate.",
-      "hidden_cost_caveat_zh": "含运费和销售税。仅每件超额部分按 2.35% 收取。",
+      "hidden_cost_caveat": "One item without a store subscription. The fee base generally includes shipping and sales tax. Above $10 add $0.40 per order. Charge 13.6% on the first $7,500 and 2.35% only on the excess.",
+      "hidden_cost_caveat_zh": "无店铺订阅的单件示例。通常计入运费和销售税。超过 $10 固定费 $0.40，前 $7,500 收 13.6%，仅超额部分收 2.35%。",
       "official_doc_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
       "audit_date": "2026-12"
     },
@@ -245,8 +248,8 @@
       "monthly_usd": 0,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_tiered",
-      "hidden_cost_caveat": "Fixed charge per order. International, conversion and promotion fees may apply.",
-      "hidden_cost_caveat_zh": "按单收取固定费。另计国际收款、汇兑和推广费。",
+      "hidden_cost_caveat": "At or below $10 the fixed fee is $0.30 per order. Check international, conversion and promotion fees.",
+      "hidden_cost_caveat_zh": "计费总额不超过 $10 时，每单固定费 $0.30。另核国际收款、汇兑和推广费。",
       "official_doc_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
       "audit_date": "2026-12"
     },
@@ -263,9 +266,9 @@
       "monthly_usd": 0,
       "annual_monthly_usd": null,
       "fee_certainty_tier": "official_fixed",
-      "hidden_cost_caveat": "Allow separately for WFS fulfillment and returns.",
-      "hidden_cost_caveat_zh": "WFS 履约、退货处理另计。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "hidden_cost_caveat": "US 15% category example for 2026-12. Budget separately for WFS fulfillment and returns.",
+      "hidden_cost_caveat_zh": "2026-12 美区 15% 类目示例。WFS 履约、退货处理另计。",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {
@@ -283,7 +286,7 @@
       "fee_certainty_tier": "official_fixed",
       "hidden_cost_caveat": "Separate marginal rates apply to compact appliances and accessories.",
       "hidden_cost_caveat_zh": "小家电和电子配件另有分段规则。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {
@@ -301,7 +304,7 @@
       "fee_certainty_tier": "official_fixed",
       "hidden_cost_caveat": "Confirm your assigned category in Seller Center.",
       "hidden_cost_caveat_zh": "请在卖家后台确认商品类目。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {
@@ -319,7 +322,7 @@
       "fee_certainty_tier": "official_tiered",
       "hidden_cost_caveat": "Whole-price tiers include shipping and handling in the total.",
       "hidden_cost_caveat_zh": "整单选档，销售总价包括运费和处理费。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {
@@ -337,7 +340,7 @@
       "fee_certainty_tier": "official_fixed",
       "hidden_cost_caveat": "Outdoor power tools use a separate $500 threshold.",
       "hidden_cost_caveat_zh": "户外电动工具另有分档，门槛为 $500。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {
@@ -355,7 +358,7 @@
       "fee_certainty_tier": "official_tiered",
       "hidden_cost_caveat": "Select one rate for the whole price including shipping.",
       "hidden_cost_caveat_zh": "按总售价选档，含运费。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {
@@ -373,7 +376,7 @@
       "fee_certainty_tier": "official_tiered",
       "hidden_cost_caveat": "8% applies only to the portion above $100.",
       "hidden_cost_caveat_zh": "仅对超出 $100 的部分按 8% 计费。",
-      "official_doc_url": "https://marketplace.walmart.com/referral-fees/",
+      "official_doc_url": "https://marketplace.walmart.com/pricing/",
       "audit_date": "2026-12"
     },
     {

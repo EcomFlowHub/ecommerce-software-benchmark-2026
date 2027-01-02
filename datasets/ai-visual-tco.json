@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "ai-visual-tco",
   "reportUrl": "https://ecomflowhub.com/benchmarks/ai-visual-tco",
   "title": {
@@ -104,35 +107,58 @@
       "photoroom_pro_monthly_usd": 12.99,
       "photoroom_max_monthly_usd": 34.99,
       "canva_pro_monthly_usd": 15,
-      "flair_pro_plus_monthly_usd": 26
+      "flair_pro_plus_monthly_usd": 26,
+      "flair_monthly_images_per_seat": 80,
+      "scope": "Twelve monthly payments rounded to annual whole dollars. Check export limits and add-ons separately. Flair assumes one generation per image. A shortfall in any active month requires extra capacity. Unknown overage and total costs are null."
     },
     "scenarios": [
       {
         "id": "A",
+        "active_months": 6,
+        "monthly_images": 50,
         "annual_images": 300,
         "studio_usd": 3600,
+        "payg_usd": 30,
+        "flair_seats": 1,
+        "flair_base_usd": 312,
+        "flair_monthly_quota": 80,
+        "flair_monthly_shortfall": 0,
+        "flair_overage_usd": 0,
         "flair_usd": 312,
         "canva_usd": 180,
-        "photoroom_usd": 156,
-        "payg_usd": 30
+        "photoroom_usd": 156
       },
       {
         "id": "B",
+        "active_months": 10,
+        "monthly_images": 300,
         "annual_images": 3000,
         "studio_usd": 36000,
-        "flair_usd": 312,
+        "payg_usd": 300,
+        "flair_seats": 1,
+        "flair_base_usd": 312,
+        "flair_monthly_quota": 80,
+        "flair_monthly_shortfall": 220,
+        "flair_overage_usd": null,
+        "flair_usd": null,
         "canva_usd": 180,
-        "photoroom_usd": 156,
-        "payg_usd": 300
+        "photoroom_usd": 156
       },
       {
         "id": "C",
+        "active_months": 12,
+        "monthly_images": 1500,
         "annual_images": 18000,
         "studio_usd": 216000,
-        "flair_usd": 624,
+        "payg_usd": 1800,
+        "flair_seats": 2,
+        "flair_base_usd": 624,
+        "flair_monthly_quota": 160,
+        "flair_monthly_shortfall": 1340,
+        "flair_overage_usd": null,
+        "flair_usd": null,
         "canva_usd": 180,
-        "photoroom_usd": 420,
-        "payg_usd": 1800
+        "photoroom_usd": 420
       }
     ]
   },
@@ -219,8 +245,8 @@
       "tier": "flagship",
       "pricing_model": "payg",
       "mandatory_subscription": false,
-      "starting_price_en": "From CNY 9.90 pay-as-you-go credit pack (no monthly sub, failed runs refunded/not charged); 7 local preflight tools free",
-      "starting_price_zh": "CNY 9.90 起充（按量扣积分，免包月，失败不扣费）；7 款本地预检工具免费",
+      "starting_price_en": "Personal packs from CNY 9.90 (990 regular credits; eligible first top-up doubles base credits to 1,980). Homepage/tool images 25–45 credits, product design 25–150 credits; team packs up to CNY 4,999; 7 local preflight tools free",
+      "starting_price_zh": "个人包 CNY 9.90 起（常规 990 积分，符合条件个人首充基础积分翻倍共得 1,980 积分）；首页生图与创作工具 25–45 积分/张、商品图设计 25–150 积分/张，团队包至 CNY 4,999；7 款本地预检工具免费",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -230,10 +256,10 @@
         "eBay",
         "Taobao / Tmall"
       ],
-      "positioning_en": "No-subscription e-commerce visual workbench with non-expiring CNY credits and 7 browser-local preflight tools",
-      "positioning_zh": "免强制包月、人民币积分永久有效的电商视觉工作台，内置 7 款浏览器本地上架预检微工具",
-      "key_limitation_en": "Account registration for cloud workflows currently requires a mainland China mobile phone number",
-      "key_limitation_zh": "云端 AI 工作流账号注册目前要求使用中国大陆手机号，纯海外无大陆号码的团队注册门槛较高",
+      "positioning_en": "All-in-one cross-border e-commerce workbench for AI product images, product videos, and desktop AI Canvas storyboards, with 20-language image copy, OpenAPI, and 7 local preflight tools",
+      "positioning_zh": "面向跨境电商卖家的一站式 AI 商品图、商品视频与电脑端 AI 画布分镜工作台，支持 20 种商品图多语文字、OpenAPI 及 7 款浏览器本地预检工具",
+      "key_limitation_en": "Cloud signup requires SMS verification with a mainland China mobile number. Billing is in CNY.",
+      "key_limitation_zh": "云端工作台注册需中国大陆手机号接收短信验证码，按人民币计价结算",
       "official_url": "https://apexerai.com/en",
       "audit_date": "2026-12"
     },
@@ -357,8 +383,8 @@
       "tier": "flagship",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Essentials web plan snapshot USD 19/mo. Check API packages, usage limits and expiry separately.",
-      "starting_price_zh": "Essentials 网页档参考 USD 19/月。批量接口需单独核对包价、用量与有效期。",
+      "starting_price_en": "Essentials USD 15 monthly or USD 9/mo billed annually for 500 web credits per month. API billed separately.",
+      "starting_price_zh": "Essentials 月付 USD 15，年付折合 USD 9/月，含每月 500 网页积分。API 另计。",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -650,8 +676,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Selected free templates; Unlimited ~$14.95/mo (lower annually)",
-      "starting_price_zh": "少量免费模板；Unlimited 约 $14.95/月起（年付更低）",
+      "starting_price_en": "Some free templates. Unlimited about $14.95 monthly or $89.69 annually.",
+      "starting_price_zh": "部分模板免费，Unlimited 月付约 $14.95、年付约 $89.69",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -672,8 +698,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free entry plan. Bulk automation and advanced exports depend on the plan.",
-      "starting_price_zh": "免费档提供基础样机。批量自动化与高级导出按套餐计费",
+      "starting_price_en": "50 starter credits. Pro around $15/mo annually. Request a quote for high volumes.",
+      "starting_price_zh": "免费试用 50 积分。Pro 年付折月约 $15，高并发用量询价",
       "platforms": [
         "Shopify",
         "Amazon"
@@ -915,8 +941,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Capped free tier; Hobbyist from ~$19–$24/mo",
-      "starting_price_zh": "含受限免费档；Hobbyist 约 $19–$24/月起",
+      "starting_price_en": "Free plan. Hobbyist costs $16/mo annually or $24 monthly for 10 media hours and 400 AI credits.",
+      "starting_price_zh": "含免费档，Hobbyist 年付折月 $16、月付 $24，含 10 小时素材和 400 AI 积分",
       "platforms": [
         "TikTok Shop",
         "Shopify",
@@ -924,8 +950,8 @@
       ],
       "positioning_en": "Transcript-driven video editor for cutting UGC product reviews, removing filler words, and adding captions",
       "positioning_zh": "像改 Word 文档一样删改口播视频、自动消杂音与加字幕的 UGC 剪辑工具",
-      "key_limitation_en": "Free exports are 720p watermarked; less suited for heavy motion-graphics compositing",
-      "key_limitation_zh": "免费档带水印且限 720p；复杂视觉特效不如传统剪辑软件",
+      "key_limitation_en": "Imported media hours and AI credits are separate limits. A short edit can use hours of footage.",
+      "key_limitation_zh": "导入素材时长和 AI 积分分开计量，短成片也可能消耗较多素材额度。",
       "official_url": "https://www.descript.com",
       "audit_date": "2026-12"
     },
@@ -959,8 +985,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Watermarked free tier; Lite ~$19–$24/mo",
-      "starting_price_zh": "免费版带水印；Lite 约 $19–$24/月起",
+      "starting_price_en": "Free exports carry a watermark. Annual monthly estimates vary by region, about $10–$12 for Creator and $22–$24 for Pro.",
+      "starting_price_zh": "免费导出带水印，Creator 年付折月约 $10–$12、Pro 约 $22–$24，依地区而定",
       "platforms": [
         "TikTok Shop",
         "Shopify",

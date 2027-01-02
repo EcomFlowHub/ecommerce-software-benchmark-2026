@@ -1,20 +1,23 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "billing-transparency",
   "reportUrl": "https://ecomflowhub.com/benchmarks/billing-transparency",
   "title": {
     "zh": "2026 跨境电商软件定价透明度实证（n=250）",
     "en": "2026 Ecommerce SaaS Pricing Transparency"
   },
-  "notes": "The denominator includes unknowns. Public price means a numeric price or a free product documented in the snapshot. No-card requires explicit evidence. Monthly reset describes the monthly allowance. The five licensing counts are exclusive. A free access gate may still require a subscription for the core workflow. A vendor homepage is a fallback when a separate pricing link is unavailable.",
+  "notes": "The denominator includes unknowns. Public price means a numeric price or a free product documented in the snapshot. No-card requires explicit evidence. Credit expiry covers the documented allowance. On monthly Clay Flex, Data Credits roll over up to twice the monthly allowance and Actions reset each cycle. The five licensing counts are exclusive. A free access gate may still require a subscription for the core workflow. A vendor homepage is a fallback when a separate pricing link is unavailable.",
   "summary": {
     "total_tools": 250,
     "mandatory_subscription_count": 115,
@@ -39,16 +42,16 @@
         "pct": 46.8
       },
       "paid_only": {
-        "count": 6,
-        "pct": 2.4
+        "count": 7,
+        "pct": 2.8
       },
       "time_limited_trial": {
-        "count": 14,
-        "pct": 5.6
+        "count": 15,
+        "pct": 6
       },
       "not_disclosed": {
-        "count": 69,
-        "pct": 27.6
+        "count": 67,
+        "pct": 26.8
       },
       "permanent_free": {
         "count": 44,
@@ -57,22 +60,22 @@
     },
     "card_requirement": {
       "not_disclosed": {
-        "count": 225,
-        "pct": 90
+        "count": 223,
+        "pct": 89.2
       },
       "no_card": {
-        "count": 25,
-        "pct": 10
+        "count": 27,
+        "pct": 10.8
       }
     },
     "credit_expiry_policy": {
       "monthly_reset": {
-        "count": 15,
-        "pct": 6
+        "count": 16,
+        "pct": 6.4
       },
       "not_disclosed": {
-        "count": 217,
-        "pct": 86.8
+        "count": 215,
+        "pct": 86
       },
       "non_expiring": {
         "count": 3,
@@ -81,12 +84,16 @@
       "no_credits_or_unlimited": {
         "count": 15,
         "pct": 6
+      },
+      "rollover_capped": {
+        "count": 1,
+        "pct": 0.4
       }
     },
     "billing_commitment": {
       "monthly_available": {
-        "count": 151,
-        "pct": 60.4
+        "count": 152,
+        "pct": 60.8
       },
       "free": {
         "count": 44,
@@ -97,8 +104,8 @@
         "pct": 4.8
       },
       "annual_or_sales_only": {
-        "count": 36,
-        "pct": 14.4
+        "count": 35,
+        "pct": 14
       },
       "payg": {
         "count": 6,
@@ -168,12 +175,12 @@
         },
         "credit_expiry_policy": {
           "monthly_reset": {
-            "count": 3,
-            "pct": 6
+            "count": 4,
+            "pct": 8
           },
           "not_disclosed": {
-            "count": 47,
-            "pct": 94
+            "count": 46,
+            "pct": 92
           }
         },
         "billing_commitment": {
@@ -257,12 +264,12 @@
         },
         "credit_expiry_policy": {
           "not_disclosed": {
-            "count": 42,
-            "pct": 84
+            "count": 41,
+            "pct": 82
           },
           "monthly_reset": {
-            "count": 6,
-            "pct": 12
+            "count": 7,
+            "pct": 14
           },
           "non_expiring": {
             "count": 1,
@@ -368,12 +375,12 @@
             "pct": 68
           },
           "annual_or_sales_only": {
-            "count": 4,
-            "pct": 8
+            "count": 3,
+            "pct": 6
           },
           "monthly_available": {
-            "count": 6,
-            "pct": 12
+            "count": 7,
+            "pct": 14
           },
           "payg": {
             "count": 3,
@@ -393,11 +400,11 @@
       },
       "erp": {
         "total_tools": 50,
-        "mandatory_subscription_count": 29,
-        "mandatory_subscription_rate_pct": 58,
+        "mandatory_subscription_count": 28,
+        "mandatory_subscription_rate_pct": 56,
         "free_count": 3,
         "payg_open_count": 2,
-        "freemium_open_count": 16,
+        "freemium_open_count": 17,
         "one_time_license_count": 0,
         "public_price_disclosed": {
           "false": {
@@ -411,8 +418,8 @@
         },
         "free_access_gate": {
           "freemium_open": {
-            "count": 18,
-            "pct": 36
+            "count": 19,
+            "pct": 38
           },
           "time_limited_trial": {
             "count": 4,
@@ -427,14 +434,18 @@
             "pct": 6
           },
           "not_disclosed": {
-            "count": 23,
-            "pct": 46
+            "count": 22,
+            "pct": 44
           }
         },
         "card_requirement": {
           "not_disclosed": {
-            "count": 50,
-            "pct": 100
+            "count": 49,
+            "pct": 98
+          },
+          "no_card": {
+            "count": 1,
+            "pct": 2
           }
         },
         "credit_expiry_policy": {
@@ -467,22 +478,22 @@
         },
         "mandatory_subscription": {
           "false": {
-            "count": 21,
-            "pct": 42
+            "count": 22,
+            "pct": 44
           },
           "true": {
-            "count": 29,
-            "pct": 58
+            "count": 28,
+            "pct": 56
           }
         }
       },
       "growth": {
         "total_tools": 50,
-        "mandatory_subscription_count": 23,
-        "mandatory_subscription_rate_pct": 46,
+        "mandatory_subscription_count": 24,
+        "mandatory_subscription_rate_pct": 48,
         "free_count": 1,
         "payg_open_count": 0,
-        "freemium_open_count": 26,
+        "freemium_open_count": 25,
         "one_time_license_count": 0,
         "public_price_disclosed": {
           "true": {
@@ -496,20 +507,20 @@
         },
         "free_access_gate": {
           "freemium_open": {
-            "count": 26,
-            "pct": 52
+            "count": 25,
+            "pct": 50
           },
           "time_limited_trial": {
-            "count": 2,
-            "pct": 4
+            "count": 3,
+            "pct": 6
           },
           "not_disclosed": {
-            "count": 20,
-            "pct": 40
+            "count": 19,
+            "pct": 38
           },
           "paid_only": {
-            "count": 1,
-            "pct": 2
+            "count": 2,
+            "pct": 4
           },
           "permanent_free": {
             "count": 1,
@@ -518,18 +529,26 @@
         },
         "card_requirement": {
           "not_disclosed": {
-            "count": 50,
-            "pct": 100
+            "count": 49,
+            "pct": 98
+          },
+          "no_card": {
+            "count": 1,
+            "pct": 2
           }
         },
         "credit_expiry_policy": {
           "monthly_reset": {
-            "count": 6,
-            "pct": 12
+            "count": 5,
+            "pct": 10
           },
           "not_disclosed": {
             "count": 44,
             "pct": 88
+          },
+          "rollover_capped": {
+            "count": 1,
+            "pct": 2
           }
         },
         "billing_commitment": {
@@ -548,12 +567,12 @@
         },
         "mandatory_subscription": {
           "false": {
-            "count": 27,
-            "pct": 54
+            "count": 26,
+            "pct": 52
           },
           "true": {
-            "count": 23,
-            "pct": 46
+            "count": 24,
+            "pct": 48
           }
         }
       }
@@ -670,8 +689,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://amzscout.net/pricing/",
       "source_type": "official_reference",
-      "starting_price_en": "Limited free trial. Seller's Bundle USD 49.99/mo billed monthly (discounted annually)",
-      "starting_price_zh": "提供有限次免费试用。Seller's Bundle 月付 USD 49.99/月（年付折合更低）",
+      "starting_price_en": "AI Toolset USD 399.99/year (USD 33.33/mo) or USD 59.99 monthly, before add-ons.",
+      "starting_price_zh": "AI Toolset 年付 USD 399.99（折合 USD 33.33/月），月付 USD 59.99，附加包另计",
       "audit_date": "2026-12"
     },
     {
@@ -706,10 +725,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.similarweb.com/packages/web/",
+      "official_pricing_url": "https://www.similarweb.com/corp/pricing/",
       "source_type": "official_reference",
-      "starting_price_en": "Free web/extension traffic snapshots; Starter from ~$125–$199/mo (lower billed annually)",
-      "starting_price_zh": "官网/插件提供免费快照预览；Starter 约 $125–$199/月起（年付折合更低）",
+      "starting_price_en": "Free snapshots. CI about $125/mo annually or $199 monthly. SEO + AEO from $333/mo annually.",
+      "starting_price_zh": "免费快照。竞争情报年付折月约 $125，月付约 $199。含 SEO 与 AEO 的组合年付折月约 $333。",
       "audit_date": "2026-12"
     },
     {
@@ -746,8 +765,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://www.minea.com/pricing",
       "source_type": "official_reference",
-      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo and Business USD 199/mo. Network access varies.",
-      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月，Business USD 199/月。跨渠道查询范围随套餐变化。",
+      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo. Confirm the Business bundle at checkout.",
+      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月。Business 需确认版本和结账价。",
       "audit_date": "2026-12"
     },
     {
@@ -1027,12 +1046,12 @@
       "public_price_disclosed": true,
       "free_access_gate": "not_disclosed",
       "card_requirement": "not_disclosed",
-      "credit_expiry_policy": "not_disclosed",
+      "credit_expiry_policy": "monthly_reset",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.pipiads.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Starter from ~$77/mo (discounted annually)",
-      "starting_price_zh": "Starter 约 $77/月起（年付折合更低）",
+      "official_pricing_url": "https://www.pipiads.com/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Basic about $49/mo for 30k credits, Advanced $99 for 100k",
+      "starting_price_zh": "Basic 月付约 $49 含 3 万积分，Advanced 约 $99 含 10 万积分",
       "audit_date": "2026-12"
     },
     {
@@ -1582,8 +1601,8 @@
       "billing_commitment": "payg",
       "official_pricing_url": "https://apexerai.com/en/pricing",
       "source_type": "official_reference",
-      "starting_price_en": "From CNY 9.90 pay-as-you-go credit pack (no monthly sub, failed runs refunded/not charged); 7 local preflight tools free",
-      "starting_price_zh": "CNY 9.90 起充（按量扣积分，免包月，失败不扣费）；7 款本地预检工具免费",
+      "starting_price_en": "Personal packs from CNY 9.90 (990 regular credits; eligible first top-up doubles base credits to 1,980). Homepage/tool images 25–45 credits, product design 25–150 credits; team packs up to CNY 4,999; 7 local preflight tools free",
+      "starting_price_zh": "个人包 CNY 9.90 起（常规 990 积分，符合条件个人首充基础积分翻倍共得 1,980 积分）；首页生图与创作工具 25–45 积分/张、商品图设计 25–150 积分/张，团队包至 CNY 4,999；7 款本地预检工具免费",
       "audit_date": "2026-12"
     },
     {
@@ -1696,8 +1715,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://claid.ai/pricing",
       "source_type": "official_reference",
-      "starting_price_en": "Essentials web plan snapshot USD 19/mo. Check API packages, usage limits and expiry separately.",
-      "starting_price_zh": "Essentials 网页档参考 USD 19/月。批量接口需单独核对包价、用量与有效期。",
+      "starting_price_en": "Essentials USD 15 monthly or USD 9/mo billed annually for 500 web credits per month. API billed separately.",
+      "starting_price_zh": "Essentials 月付 USD 15，年付折合 USD 9/月，含每月 500 网页积分。API 另计。",
       "audit_date": "2026-12"
     },
     {
@@ -1941,10 +1960,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://placeit.net",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Selected free templates; Unlimited ~$14.95/mo (lower annually)",
-      "starting_price_zh": "少量免费模板；Unlimited 约 $14.95/月起（年付更低）",
+      "official_pricing_url": "https://placeit.net/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Some free templates. Unlimited about $14.95 monthly or $89.69 annually.",
+      "starting_price_zh": "部分模板免费，Unlimited 月付约 $14.95、年付约 $89.69",
       "audit_date": "2026-12"
     },
     {
@@ -1960,10 +1979,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "not_disclosed",
-      "official_pricing_url": "https://dynamicmockups.com/",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free entry plan. Bulk automation and advanced exports depend on the plan.",
-      "starting_price_zh": "免费档提供基础样机。批量自动化与高级导出按套餐计费",
+      "official_pricing_url": "https://dynamicmockups.com/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "50 starter credits. Pro around $15/mo annually. Request a quote for high volumes.",
+      "starting_price_zh": "免费试用 50 积分。Pro 年付折月约 $15，高并发用量询价",
       "audit_date": "2026-12"
     },
     {
@@ -2167,12 +2186,12 @@
       "public_price_disclosed": true,
       "free_access_gate": "freemium_open",
       "card_requirement": "not_disclosed",
-      "credit_expiry_policy": "not_disclosed",
+      "credit_expiry_policy": "monthly_reset",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.descript.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Capped free tier; Hobbyist from ~$19–$24/mo",
-      "starting_price_zh": "含受限免费档；Hobbyist 约 $19–$24/月起",
+      "official_pricing_url": "https://www.descript.com/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Free plan. Hobbyist costs $16/mo annually or $24 monthly for 10 media hours and 400 AI credits.",
+      "starting_price_zh": "含免费档，Hobbyist 年付折月 $16、月付 $24，含 10 小时素材和 400 AI 积分",
       "audit_date": "2026-12"
     },
     {
@@ -2207,10 +2226,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.veed.io",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Watermarked free tier; Lite ~$19–$24/mo",
-      "starting_price_zh": "免费版带水印；Lite 约 $19–$24/月起",
+      "official_pricing_url": "https://www.veed.io/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Free exports carry a watermark. Annual monthly estimates vary by region, about $10–$12 for Creator and $22–$24 for Pro.",
+      "starting_price_zh": "免费导出带水印，Creator 年付折月约 $10–$12、Pro 约 $22–$24，依地区而定",
       "audit_date": "2026-12"
     },
     {
@@ -2589,8 +2608,8 @@
       "billing_commitment": "free",
       "official_pricing_url": "https://pagespeed.web.dev",
       "source_type": "official_reference",
-      "starting_price_en": "100% Free official Google utility (no login required)",
-      "starting_price_zh": "官方完全免费（免注册登录，无次数限制）",
+      "starting_price_en": "Free web tests without login. API quotas apply.",
+      "starting_price_zh": "网页检测免费，无需登录。API 受配额限制。",
       "audit_date": "2026-12"
     },
     {
@@ -2627,8 +2646,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://www.iloveimg.com/pricing",
       "source_type": "official_reference",
-      "starting_price_en": "Free basic tools. Premium snapshot USD 7/mo. Annual and regional prices vary.",
-      "starting_price_zh": "常用操作可免费体验。Premium 参考 USD 7/月，年付与地区报价可能不同。",
+      "starting_price_en": "Basic tools are free. Premium around USD 7 monthly or USD 60 yearly. iLoveAPI bills separately.",
+      "starting_price_zh": "基础操作免费。Premium 月付参考 USD 7，年付 USD 60。iLoveAPI 单独计费。",
       "audit_date": "2026-12"
     },
     {
@@ -2834,10 +2853,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://gtmetrix.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free starter tests; Micro plans from ~$5/mo",
-      "starting_price_zh": "免费账号可测基础瀑布图；Micro 约 $5/月起",
+      "official_pricing_url": "https://gtmetrix.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Basic tests are free. Lite includes one performance monitor at USD 4.99/mo billed annually.",
+      "starting_price_zh": "基础测试免费。Lite 年付折合 USD 4.99/月，含 1 个性能监控位",
       "audit_date": "2026-12"
     },
     {
@@ -3176,10 +3195,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.grammarly.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Permanent free spelling/grammar tier; Pro ~$12/mo (annual)",
-      "starting_price_zh": "基础拼写语法永久免费；Pro 约 $12/月（年付折算）",
+      "official_pricing_url": "https://www.grammarly.com/plans",
+      "source_type": "official_reference",
+      "starting_price_en": "Free basic checks. Pro $144/year or $30/mo per seat.",
+      "starting_price_zh": "基础纠错免费。Pro 每人年付 $144 或月付 $30",
       "audit_date": "2026-12"
     },
     {
@@ -3194,11 +3213,11 @@
       "free_access_gate": "freemium_open",
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
-      "billing_commitment": "annual_or_sales_only",
-      "official_pricing_url": "https://languagetool.org",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free 30+ language checker; Premium ~$4.99/mo (annual)",
-      "starting_price_zh": "免费版支持 30+ 语种基础校对；Premium 约 $4.99/月（年付折算）",
+      "billing_commitment": "monthly_available",
+      "official_pricing_url": "https://languagetool.org/premium",
+      "source_type": "official_reference",
+      "starting_price_en": "Free in 30+ languages. Example $69.90/year or ~$4.99/mo for two years.",
+      "starting_price_zh": "免费校对 30 多种语言。示例 $69.90/年，双年付约 $4.99/月",
       "audit_date": "2026-12"
     },
     {
@@ -3444,8 +3463,8 @@
       "billing_commitment": "annual_or_sales_only",
       "official_pricing_url": "https://www.lingxing.com/price.html",
       "source_type": "official_reference",
-      "starting_price_en": "Free tier under monthly order thresholds (~3,000–5,000 orders/mo); scales by order volume or modular annual tiers",
-      "starting_price_zh": "低单量档位提供免费版（通常月订单 3,000–5,000 单内）；超额按单量阶梯或模块化年付计费",
+      "starting_price_en": "Free up to 3,000 orders per month. Request an annual volume quote for higher usage.",
+      "starting_price_zh": "每月不超过 3,000 单可长期免费使用。超出后按单量选择包年方案，价格需询价。",
       "audit_date": "2026-12"
     },
     {
@@ -3482,8 +3501,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://www.bigseller.com/en_US/goods/price.htm",
       "source_type": "official_reference",
-      "starting_price_en": "Permanent free plan (~3–5 stores, ~1,500–3,000 orders/mo); paid plans scale by monthly order cap",
-      "starting_price_zh": "永久免费档（约 3–5 店铺、月 1,500–3,000 单内）；付费档按月订单上限阶梯订阅",
+      "starting_price_en": "Free entry plan. Check regional store and order caps and paid warehouse access.",
+      "starting_price_zh": "基础版免费，店铺与订单限额按地区核对。付费档另查仓库权限",
       "audit_date": "2026-12"
     },
     {
@@ -3758,17 +3777,17 @@
       "name_zh": "Katana Cloud Inventory",
       "category": "erp",
       "tier": "indexed",
-      "pricing_model": "subscription",
-      "mandatory_subscription": true,
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
       "public_price_disclosed": true,
-      "free_access_gate": "not_disclosed",
-      "card_requirement": "not_disclosed",
+      "free_access_gate": "freemium_open",
+      "card_requirement": "no_card",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "annual_or_sales_only",
-      "official_pricing_url": "https://katanamrp.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Starter from ~$179/mo (billed annually)",
-      "starting_price_zh": "Starter 约 $179/月起（年付折算）",
+      "official_pricing_url": "https://katanamrp.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Free up to 30 SKUs on Shopify only. Advantage requires an annual quote.",
+      "starting_price_zh": "免费档限 30 个 SKU，仅接 Shopify。Advantage 按范围询年价。",
       "audit_date": "2026-12"
     },
     {
@@ -3841,10 +3860,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.sellbrite.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free up to 30 orders/mo; Pro from ~$29/mo",
-      "starting_price_zh": "月 30 单内免费；Pro 约 $29/月起",
+      "official_pricing_url": "https://www.sellbrite.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Free through 30 orders/mo. Pro 100 starts at $29/mo plus optional FBA routing.",
+      "starting_price_zh": "每月 30 单内免费，Pro 100 每月 $29 起，FBA 路由另计",
       "audit_date": "2026-12"
     },
     {
@@ -3879,10 +3898,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://litcommerce.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free up to 20 listings; paid plans from ~$29/mo",
-      "starting_price_zh": "基础同步含免费档（限 20 条商品）；付费约 $29/月起",
+      "official_pricing_url": "https://litcommerce.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Listing sync has a 7-day trial. $29/mo covers 3 channels and 1,000 listings. Product feeds have a separate free tier.",
+      "starting_price_zh": "多渠道同步试用 7 天，$29/月起含 3 渠道、1,000 条刊登。商品 Feed 另有免费档",
       "audit_date": "2026-12"
     },
     {
@@ -4356,8 +4375,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://www.loopreturns.com",
       "source_type": "vendor_homepage",
-      "starting_price_en": "Essential from ~$155/mo (Shopify brands)",
-      "starting_price_zh": "Essential 约 $155/月起（面向 Shopify 品牌）",
+      "starting_price_en": "USD 340/mo on annual terms for 1,000 returns/year. Checkout+ by approval.",
+      "starting_price_zh": "年约 USD 340/月起，含 1,000 笔退货/年。Checkout+ 需审核",
       "audit_date": "2026-12"
     },
     {
@@ -4451,8 +4470,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://www.omnisend.com/pricing/",
       "source_type": "official_reference",
-      "starting_price_en": "Permanent free tier (≤250 contacts, 500 emails/mo). Standard from USD 16/mo (Pro USD 59/mo with SMS credit)",
-      "starting_price_zh": "永久免费档（≤250 联系人、500 封/月）。Standard USD 16/月起（Pro USD 59/月含等额 SMS 额度）",
+      "starting_price_en": "Free for 250 contacts and 500 emails. Standard from USD 16, Pro from USD 59 per cycle. SMS extra.",
+      "starting_price_zh": "免费档 250 人、500 封。Standard 每期 USD 16 起，Pro 每期 USD 59 起，短信另购",
       "audit_date": "2026-12"
     },
     {
@@ -4660,8 +4679,8 @@
       "billing_commitment": "monthly_available",
       "official_pricing_url": "https://postscript.io",
       "source_type": "vendor_homepage",
-      "starting_price_en": "Starter $0 base ($25/mo min SMS spend); Growth ~$100/mo",
-      "starting_price_zh": "Starter 免费月租（最低消费 $25/月短信费起）；Growth 约 $100/月起",
+      "starting_price_en": "Starter has a USD 0 platform fee with a USD 49 monthly minimum after trial. Growth costs USD 100/month plus messages and carrier fees",
+      "starting_price_zh": "Starter 平台月费 USD 0，试用后每月最低消费 USD 49。Growth 月费 USD 100，另计短信和运营商费",
       "audit_date": "2026-12"
     },
     {
@@ -4677,10 +4696,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.yotpo.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Capped free tiers for Reviews/Loyalty; paid modules ~$15–$199+/mo",
-      "starting_price_zh": "评论/忠诚度含受限免费档；各模块付费版约 $15–$199/月起",
+      "official_pricing_url": "https://www.yotpo.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Free entry for Reviews and Loyalty. Loyalty Pro from $199/mo.",
+      "starting_price_zh": "评论与忠诚度各有免费档，Loyalty Pro $199/月起",
       "audit_date": "2026-12"
     },
     {
@@ -4727,17 +4746,17 @@
       "name_zh": "Stamped.io",
       "category": "growth",
       "tier": "indexed",
-      "pricing_model": "freemium",
-      "mandatory_subscription": false,
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
       "public_price_disclosed": true,
-      "free_access_gate": "freemium_open",
+      "free_access_gate": "paid_only",
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://stamped.io",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free Lite tier (≤50 orders/mo); Basic from ~$23/mo",
-      "starting_price_zh": "Lite 免费档（≤50 单/月）；Basic 约 $23/月起",
+      "official_pricing_url": "https://stamped.io/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Paid widgets. USD 23/mo for 200 orders in one offer. Separate product quotes start at USD 199/mo.",
+      "starting_price_zh": "评论组件需付费。200 单方案示例 USD 23/月，另有 USD 199 起的产品报价，按合同确认",
       "audit_date": "2026-12"
     },
     {
@@ -4753,10 +4772,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://smile.io",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free tier (≤200 orders/mo); Starter from ~$49/mo",
-      "starting_price_zh": "免费档（≤200 单/月）；Starter 约 $49/月起",
+      "official_pricing_url": "https://smile.io/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Free to 200 orders/mo. Essential $15, Standard $79, Growth $199, Plus $999/mo billed annually.",
+      "starting_price_zh": "免费至每月 200 单。Essential $15、Standard $79、Growth $199、Plus 年付折合 $999/月",
       "audit_date": "2026-12"
     },
     {
@@ -4848,10 +4867,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "annual_or_sales_only",
-      "official_pricing_url": "https://www.hootsuite.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Professional from ~$99/mo (billed annually)",
-      "starting_price_zh": "Standard / Professional 约 $99/月起（年付折算）",
+      "official_pricing_url": "https://www.hootsuite.com/plans",
+      "source_type": "official_reference",
+      "starting_price_en": "Annual rates start at $69/mo for Essentials or $99 per seat for Standard.",
+      "starting_price_zh": "Essentials 年付折月 $69，Standard 每席折月 $99",
       "audit_date": "2026-12"
     },
     {
@@ -4886,10 +4905,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://sproutsocial.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Standard from ~$199/seat/mo",
-      "starting_price_zh": "Standard 约 $199/席位/月起",
+      "official_pricing_url": "https://sproutsocial.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Annual rates per seat start at $79/mo for Essentials or $199 for Standard.",
+      "starting_price_zh": "Essentials 年付折月 $79/席，Standard 每席折月 $199",
       "audit_date": "2026-12"
     },
     {
@@ -4905,10 +4924,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://metricool.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free tier (1 brand, 50 posts/mo); Starter ~$18–$22/mo",
-      "starting_price_zh": "永久免费档（1 个品牌、50 条/月）；Starter 约 $18–$22/月起",
+      "official_pricing_url": "https://metricool.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Free for 1 brand, 20 posts/mo. From $20/mo annually, X extra.",
+      "starting_price_zh": "免费 1 品牌每月 20 帖。年付约 $20/月起，X 另计",
       "audit_date": "2026-12"
     },
     {
@@ -4999,11 +5018,11 @@
       "free_access_gate": "freemium_open",
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
-      "billing_commitment": "monthly_available",
+      "billing_commitment": "annual_or_sales_only",
       "official_pricing_url": "https://www.triplewhale.com",
       "source_type": "vendor_homepage",
-      "starting_price_en": "Free summary dashboard; Attribution Starter from ~$129/mo (scales by GMV)",
-      "starting_price_zh": "Founders Dashboard 含免费版；Starter 归因像素约 $129/月起（按 GMV 阶梯）",
+      "starting_price_en": "Free includes basic attribution. Foundation and Automate use annual GMV quotes with a 12-month commitment.",
+      "starting_price_zh": "免费版（Free）含基础归因。Foundation 与 Automate 按年 GMV 询价，付费方案承诺 12 个月",
       "audit_date": "2026-12"
     },
     {
@@ -5019,10 +5038,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.northbeam.io",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Starter from ~$1,000/mo (mid-market/enterprise ad spenders)",
-      "starting_price_zh": "Starter 约 $1,000/月起（面向中大型多渠道投流品牌）",
+      "official_pricing_url": "https://www.northbeam.io/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Shopify from ~$1,500/mo. Professional from ~$3,500/mo annually.",
+      "starting_price_zh": "Shopify 约 $1,500/月起，专业版年付折月约 $3,500 起",
       "audit_date": "2026-12"
     },
     {
@@ -5038,10 +5057,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://hyros.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Revenue-tiered subscription starting around ~$230+/mo",
-      "starting_price_zh": "按追踪营收规模阶梯订阅（约 $230+/月起）",
+      "official_pricing_url": "https://hyros.com/pricing-ai-tracking",
+      "source_type": "official_reference",
+      "starting_price_en": "Tracked revenue quotes. Shopify examples $69–129/mo, Business from ~$230/mo annually.",
+      "starting_price_zh": "按归因营收报价。Shopify 试算 $69–129/月，年约商业版约 $230/月起",
       "audit_date": "2026-12"
     },
     {
@@ -5076,10 +5095,10 @@
       "card_requirement": "not_disclosed",
       "credit_expiry_policy": "not_disclosed",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://contentsquare.com/hotjar/",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free Basic (35 sessions/day); Plus from ~$39/mo",
-      "starting_price_zh": "Basic 免费（35 会话/天）；Plus 约 $39/月起",
+      "official_pricing_url": "https://contentsquare.com/pricing/",
+      "source_type": "official_reference",
+      "starting_price_en": "Contentsquare Free. Growth from $39/mo annually or $49 monthly.",
+      "starting_price_zh": "Contentsquare 免费档。Growth 年付折合 $39/月起，月付 $49 起",
       "audit_date": "2026-12"
     },
     {
@@ -5283,13 +5302,13 @@
       "public_price_disclosed": true,
       "free_access_gate": "freemium_open",
       "card_requirement": "not_disclosed",
-      "credit_expiry_policy": "monthly_reset",
+      "credit_expiry_policy": "rollover_capped",
       "billing_commitment": "monthly_available",
-      "official_pricing_url": "https://www.clay.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Free tier (100 credits/mo); Starter from ~$149/mo",
-      "starting_price_zh": "免费档（100 积分/月）；Starter 约 $149/月起",
-      "audit_date": "2026-12"
+      "official_pricing_url": "https://www.clay.com/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Free 100 data credits/mo. Flex $50, Launch $185, Growth $495/mo.",
+      "starting_price_zh": "免费 100 数据积分/月。Flex $50，Launch $185，Growth $495/月。",
+      "audit_date": "2027-01"
     },
     {
       "slug": "pipedrive",
@@ -5300,14 +5319,14 @@
       "pricing_model": "subscription",
       "mandatory_subscription": true,
       "public_price_disclosed": true,
-      "free_access_gate": "not_disclosed",
-      "card_requirement": "not_disclosed",
+      "free_access_gate": "time_limited_trial",
+      "card_requirement": "no_card",
       "credit_expiry_policy": "not_disclosed",
-      "billing_commitment": "annual_or_sales_only",
-      "official_pricing_url": "https://www.pipedrive.com",
-      "source_type": "vendor_homepage",
-      "starting_price_en": "Essential ~$14–$24/seat/mo (billed annually)",
-      "starting_price_zh": "Essential 约 $14–$24/席位/月起（年付折算）",
+      "billing_commitment": "monthly_available",
+      "official_pricing_url": "https://www.pipedrive.com/en/pricing",
+      "source_type": "official_reference",
+      "starting_price_en": "Lite / Growth / Premium / Ultimate cost $14 / $39 / $59 / $79 per seat monthly on annual billing.",
+      "starting_price_zh": "Lite / Growth / Premium / Ultimate 年付每席每月 $14 / $39 / $59 / $79。",
       "audit_date": "2026-12"
     }
   ]

@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "ecomflow-250-catalog",
   "reportUrl": "https://ecomflowhub.com/benchmarks",
   "title": {
@@ -288,8 +291,8 @@
       "tier": "flagship",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Limited free trial. Seller's Bundle USD 49.99/mo billed monthly (discounted annually)",
-      "starting_price_zh": "提供有限次免费试用。Seller's Bundle 月付 USD 49.99/月（年付折合更低）",
+      "starting_price_en": "AI Toolset USD 399.99/year (USD 33.33/mo) or USD 59.99 monthly, before add-ons.",
+      "starting_price_zh": "AI Toolset 年付 USD 399.99（折合 USD 33.33/月），月付 USD 59.99，附加包另计",
       "platforms": [
         "Amazon"
       ],
@@ -328,8 +331,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Free web/extension traffic snapshots; Starter from ~$125–$199/mo (lower billed annually)",
-      "starting_price_zh": "官网/插件提供免费快照预览；Starter 约 $125–$199/月起（年付折合更低）",
+      "starting_price_en": "Free snapshots. CI about $125/mo annually or $199 monthly. SEO + AEO from $333/mo annually.",
+      "starting_price_zh": "免费快照。竞争情报年付折月约 $125，月付约 $199。含 SEO 与 AEO 的组合年付折月约 $333。",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -338,8 +341,8 @@
       ],
       "positioning_en": "Competitive traffic, channel-mix, referral, and keyword intelligence platform for DTC storefronts and marketplaces",
       "positioning_zh": "用于拆解独立站与竞品官网总流量、渠道结构、核心外链与付费投放来源的竞争情报平台",
-      "key_limitation_en": "High paid entry cost (~$125–$199/mo), and traffic estimates lose precision on small domains (<10k visits/mo)",
-      "key_limitation_zh": "付费版价格偏高（Starter 档即超 $125/月），对低月流量的冷启动独立站估算误差较大",
+      "key_limitation_en": "Small-site estimates can be noisy. Check historical and country coverage before comparing seasons.",
+      "key_limitation_zh": "小站流量估算误差较大，比较季节波动前先核对历史月份与国家覆盖",
       "official_url": "https://www.similarweb.com",
       "audit_date": "2026-12"
     },
@@ -372,8 +375,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo and Business USD 199/mo. Network access varies.",
-      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月，Business USD 199/月。跨渠道查询范围随套餐变化。",
+      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo. Confirm the Business bundle at checkout.",
+      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月。Business 需确认版本和结账价。",
       "platforms": [
         "Shopify",
         "TikTok Shop"
@@ -683,16 +686,16 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Starter from ~$77/mo (discounted annually)",
-      "starting_price_zh": "Starter 约 $77/月起（年付折合更低）",
+      "starting_price_en": "Basic about $49/mo for 30k credits, Advanced $99 for 100k",
+      "starting_price_zh": "Basic 月付约 $49 含 3 万积分，Advanced 约 $99 含 10 万积分",
       "platforms": [
         "TikTok Shop",
         "Shopify"
       ],
       "positioning_en": "Dedicated TikTok paid-ad creative library, winning product finder, and advertiser spy tool",
       "positioning_zh": "专注 TikTok 信息流广告素材库、爆品落地页与广告主投放趋势的分析平台",
-      "key_limitation_en": "Relatively steep monthly subscription with daily query caps on lower plans",
-      "key_limitation_zh": "入门订阅价格偏高且单日查询条数受套餐档位限制",
+      "key_limitation_en": "Plan credits reset each billing month. Listing results cost 1 credit each and details cost 20. Top-ups have separate terms.",
+      "key_limitation_zh": "订阅积分按账期月重置，列表每条 1 积分、打开详情 20 积分。另购积分规则不同。",
       "official_url": "https://www.pipiads.com",
       "audit_date": "2026-12"
     },
@@ -1288,8 +1291,8 @@
       "tier": "flagship",
       "pricing_model": "payg",
       "mandatory_subscription": false,
-      "starting_price_en": "From CNY 9.90 pay-as-you-go credit pack (no monthly sub, failed runs refunded/not charged); 7 local preflight tools free",
-      "starting_price_zh": "CNY 9.90 起充（按量扣积分，免包月，失败不扣费）；7 款本地预检工具免费",
+      "starting_price_en": "Personal packs from CNY 9.90 (990 regular credits; eligible first top-up doubles base credits to 1,980). Homepage/tool images 25–45 credits, product design 25–150 credits; team packs up to CNY 4,999; 7 local preflight tools free",
+      "starting_price_zh": "个人包 CNY 9.90 起（常规 990 积分，符合条件个人首充基础积分翻倍共得 1,980 积分）；首页生图与创作工具 25–45 积分/张、商品图设计 25–150 积分/张，团队包至 CNY 4,999；7 款本地预检工具免费",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -1299,10 +1302,10 @@
         "eBay",
         "Taobao / Tmall"
       ],
-      "positioning_en": "No-subscription e-commerce visual workbench with non-expiring CNY credits and 7 browser-local preflight tools",
-      "positioning_zh": "免强制包月、人民币积分永久有效的电商视觉工作台，内置 7 款浏览器本地上架预检微工具",
-      "key_limitation_en": "Account registration for cloud workflows currently requires a mainland China mobile phone number",
-      "key_limitation_zh": "云端 AI 工作流账号注册目前要求使用中国大陆手机号，纯海外无大陆号码的团队注册门槛较高",
+      "positioning_en": "All-in-one cross-border e-commerce workbench for AI product images, product videos, and desktop AI Canvas storyboards, with 20-language image copy, OpenAPI, and 7 local preflight tools",
+      "positioning_zh": "面向跨境电商卖家的一站式 AI 商品图、商品视频与电脑端 AI 画布分镜工作台，支持 20 种商品图多语文字、OpenAPI 及 7 款浏览器本地预检工具",
+      "key_limitation_en": "Cloud signup requires SMS verification with a mainland China mobile number. Billing is in CNY.",
+      "key_limitation_zh": "云端工作台注册需中国大陆手机号接收短信验证码，按人民币计价结算",
       "official_url": "https://apexerai.com/en",
       "audit_date": "2026-12"
     },
@@ -1426,8 +1429,8 @@
       "tier": "flagship",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Essentials web plan snapshot USD 19/mo. Check API packages, usage limits and expiry separately.",
-      "starting_price_zh": "Essentials 网页档参考 USD 19/月。批量接口需单独核对包价、用量与有效期。",
+      "starting_price_en": "Essentials USD 15 monthly or USD 9/mo billed annually for 500 web credits per month. API billed separately.",
+      "starting_price_zh": "Essentials 月付 USD 15，年付折合 USD 9/月，含每月 500 网页积分。API 另计。",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -1719,8 +1722,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Selected free templates; Unlimited ~$14.95/mo (lower annually)",
-      "starting_price_zh": "少量免费模板；Unlimited 约 $14.95/月起（年付更低）",
+      "starting_price_en": "Some free templates. Unlimited about $14.95 monthly or $89.69 annually.",
+      "starting_price_zh": "部分模板免费，Unlimited 月付约 $14.95、年付约 $89.69",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -1741,8 +1744,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free entry plan. Bulk automation and advanced exports depend on the plan.",
-      "starting_price_zh": "免费档提供基础样机。批量自动化与高级导出按套餐计费",
+      "starting_price_en": "50 starter credits. Pro around $15/mo annually. Request a quote for high volumes.",
+      "starting_price_zh": "免费试用 50 积分。Pro 年付折月约 $15，高并发用量询价",
       "platforms": [
         "Shopify",
         "Amazon"
@@ -1984,8 +1987,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Capped free tier; Hobbyist from ~$19–$24/mo",
-      "starting_price_zh": "含受限免费档；Hobbyist 约 $19–$24/月起",
+      "starting_price_en": "Free plan. Hobbyist costs $16/mo annually or $24 monthly for 10 media hours and 400 AI credits.",
+      "starting_price_zh": "含免费档，Hobbyist 年付折月 $16、月付 $24，含 10 小时素材和 400 AI 积分",
       "platforms": [
         "TikTok Shop",
         "Shopify",
@@ -1993,8 +1996,8 @@
       ],
       "positioning_en": "Transcript-driven video editor for cutting UGC product reviews, removing filler words, and adding captions",
       "positioning_zh": "像改 Word 文档一样删改口播视频、自动消杂音与加字幕的 UGC 剪辑工具",
-      "key_limitation_en": "Free exports are 720p watermarked; less suited for heavy motion-graphics compositing",
-      "key_limitation_zh": "免费档带水印且限 720p；复杂视觉特效不如传统剪辑软件",
+      "key_limitation_en": "Imported media hours and AI credits are separate limits. A short edit can use hours of footage.",
+      "key_limitation_zh": "导入素材时长和 AI 积分分开计量，短成片也可能消耗较多素材额度。",
       "official_url": "https://www.descript.com",
       "audit_date": "2026-12"
     },
@@ -2028,8 +2031,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Watermarked free tier; Lite ~$19–$24/mo",
-      "starting_price_zh": "免费版带水印；Lite 约 $19–$24/月起",
+      "starting_price_en": "Free exports carry a watermark. Annual monthly estimates vary by region, about $10–$12 for Creator and $22–$24 for Pro.",
+      "starting_price_zh": "免费导出带水印，Creator 年付折月约 $10–$12、Pro 约 $22–$24，依地区而定",
       "platforms": [
         "TikTok Shop",
         "Shopify",
@@ -2480,8 +2483,8 @@
       "tier": "flagship",
       "pricing_model": "free",
       "mandatory_subscription": false,
-      "starting_price_en": "100% Free official Google utility (no login required)",
-      "starting_price_zh": "官方完全免费（免注册登录，无次数限制）",
+      "starting_price_en": "Free web tests without login. API quotas apply.",
+      "starting_price_zh": "网页检测免费，无需登录。API 受配额限制。",
       "platforms": [
         "Shopify"
       ],
@@ -2522,8 +2525,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free basic tools. Premium snapshot USD 7/mo. Annual and regional prices vary.",
-      "starting_price_zh": "常用操作可免费体验。Premium 参考 USD 7/月，年付与地区报价可能不同。",
+      "starting_price_en": "Basic tools are free. Premium around USD 7 monthly or USD 60 yearly. iLoveAPI bills separately.",
+      "starting_price_zh": "基础操作免费。Premium 月付参考 USD 7，年付 USD 60。iLoveAPI 单独计费。",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -2785,15 +2788,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free starter tests; Micro plans from ~$5/mo",
-      "starting_price_zh": "免费账号可测基础瀑布图；Micro 约 $5/月起",
+      "starting_price_en": "Basic tests are free. Lite includes one performance monitor at USD 4.99/mo billed annually.",
+      "starting_price_zh": "基础测试免费。Lite 年付折合 USD 4.99/月，含 1 个性能监控位",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Waterfall loading analyzer identifying oversized storefront images and slow Shopify apps",
       "positioning_zh": "逐文件展示独立站商品页图片与脚本加载瀑布图的速度预检诊断工具",
-      "key_limitation_en": "Free account restricts test regions, daily runs, and mobile device locations",
-      "key_limitation_zh": "免费版测试节点与每日次数受限，移动端真机节点测试需付费档",
+      "key_limitation_en": "Free accounts limit locations and tests. Check monitor slots before scheduling.",
+      "key_limitation_zh": "免费账号可选地区和测试次数有限，排程需核对监控位",
       "official_url": "https://gtmetrix.com",
       "audit_date": "2026-12"
     },
@@ -3176,8 +3179,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Permanent free spelling/grammar tier; Pro ~$12/mo (annual)",
-      "starting_price_zh": "基础拼写语法永久免费；Pro 约 $12/月（年付折算）",
+      "starting_price_en": "Free basic checks. Pro $144/year or $30/mo per seat.",
+      "starting_price_zh": "基础纠错免费。Pro 每人年付 $144 或月付 $30",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -3186,8 +3189,8 @@
       ],
       "positioning_en": "Real-time English grammar, spelling, and tone checker polishing overseas product copy and support replies",
       "positioning_zh": "英文标题、五点卖点、A+ 文案与海外客服邮件上架前的实时语法与地道表达校对工具",
-      "key_limitation_en": "English-only and does not flag marketplace-restricted health or compliance claims",
-      "key_limitation_zh": "仅支持英语，无法检测电商平台违禁医疗/夸大宣称词",
+      "key_limitation_en": "Rewriting varies by language. Check medical claims and restricted wording against each marketplace’s rules.",
+      "key_limitation_zh": "不同语言的改写功能有差异。医疗宣称和平台禁用词还需按站点规则核查。",
       "official_url": "https://www.grammarly.com",
       "audit_date": "2026-12"
     },
@@ -3199,8 +3202,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free 30+ language checker; Premium ~$4.99/mo (annual)",
-      "starting_price_zh": "免费版支持 30+ 语种基础校对；Premium 约 $4.99/月（年付折算）",
+      "starting_price_en": "Free in 30+ languages. Example $69.90/year or ~$4.99/mo for two years.",
+      "starting_price_zh": "免费校对 30 多种语言。示例 $69.90/年，双年付约 $4.99/月",
       "platforms": [
         "Amazon",
         "Shopify",
@@ -3475,8 +3478,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier under monthly order thresholds (~3,000–5,000 orders/mo); scales by order volume or modular annual tiers",
-      "starting_price_zh": "低单量档位提供免费版（通常月订单 3,000–5,000 单内）；超额按单量阶梯或模块化年付计费",
+      "starting_price_en": "Free up to 3,000 orders per month. Request an annual volume quote for higher usage.",
+      "starting_price_zh": "每月不超过 3,000 单可长期免费使用。超出后按单量选择包年方案，价格需询价。",
       "platforms": [
         "Amazon",
         "Walmart",
@@ -3524,8 +3527,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Permanent free plan (~3–5 stores, ~1,500–3,000 orders/mo); paid plans scale by monthly order cap",
-      "starting_price_zh": "永久免费档（约 3–5 店铺、月 1,500–3,000 单内）；付费档按月订单上限阶梯订阅",
+      "starting_price_en": "Free entry plan. Check regional store and order caps and paid warehouse access.",
+      "starting_price_zh": "基础版免费，店铺与订单限额按地区核对。付费档另查仓库权限",
       "platforms": [
         "Shopee",
         "TikTok Shop",
@@ -3876,18 +3879,18 @@
       "name_zh": "Katana Cloud Inventory",
       "category": "erp",
       "tier": "indexed",
-      "pricing_model": "subscription",
-      "mandatory_subscription": true,
-      "starting_price_en": "Starter from ~$179/mo (billed annually)",
-      "starting_price_zh": "Starter 约 $179/月起（年付折算）",
+      "pricing_model": "freemium",
+      "mandatory_subscription": false,
+      "starting_price_en": "Free up to 30 SKUs on Shopify only. Advantage requires an annual quote.",
+      "starting_price_zh": "免费档限 30 个 SKU，仅接 Shopify。Advantage 按范围询年价。",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
       "positioning_en": "Cloud manufacturing ERP tracking raw-material BOMs, workshop schedules, and Shopify/Amazon stock",
       "positioning_zh": "专为工贸一体或自研生产型品牌打造的 BOM 原材料、生产排程与独立站库存同步 ERP",
-      "key_limitation_en": "Built for brands managing in-house manufacturing/BOMs rather than pure finished-goods traders",
-      "key_limitation_zh": "偏向自带工厂/组装生产线的品牌，纯贸易采购贴牌卖家用不上重型 MRP 模块",
+      "key_limitation_en": "More SKUs or channels need a quote. Finished-goods importers may have little use for production planning.",
+      "key_limitation_zh": "多渠道或超出免费额度需书面年约，单纯采购成品先核算制造模块的使用率。",
       "official_url": "https://katanamrp.com",
       "audit_date": "2026-12"
     },
@@ -3969,8 +3972,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free up to 30 orders/mo; Pro from ~$29/mo",
-      "starting_price_zh": "月 30 单内免费；Pro 约 $29/月起",
+      "starting_price_en": "Free through 30 orders/mo. Pro 100 starts at $29/mo plus optional FBA routing.",
+      "starting_price_zh": "每月 30 单内免费，Pro 100 每月 $29 起，FBA 路由另计",
       "platforms": [
         "Amazon",
         "eBay",
@@ -4016,8 +4019,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free up to 20 listings; paid plans from ~$29/mo",
-      "starting_price_zh": "基础同步含免费档（限 20 条商品）；付费约 $29/月起",
+      "starting_price_en": "Listing sync has a 7-day trial. $29/mo covers 3 channels and 1,000 listings. Product feeds have a separate free tier.",
+      "starting_price_zh": "多渠道同步试用 7 天，$29/月起含 3 渠道、1,000 条刊登。商品 Feed 另有免费档",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -4027,8 +4030,8 @@
       ],
       "positioning_en": "Lightweight multi-channel tool syncing a Shopify/WooCommerce master catalog to Etsy, eBay, Amazon, and TikTok",
       "positioning_zh": "将独立站作为主商品库一键铺向 Etsy、eBay、Amazon 与 TikTok Shop 的轻量同步工具",
-      "key_limitation_en": "Catalog and stock sync only—omits purchasing, warehouse picking, and financial accounting",
-      "key_limitation_zh": "专注商品上架与库存同步，不含采购单、仓库拣货或复杂利润报表",
+      "key_limitation_en": "The same item counts once per sales channel. Order sync has no monthly order cap.",
+      "key_limitation_zh": "同一商品在不同销售渠道分别计刊登量，订单同步不限单数。",
       "official_url": "https://litcommerce.com",
       "audit_date": "2026-12"
     },
@@ -4427,8 +4430,8 @@
       ],
       "positioning_en": "Automated accrual bookkeeping bridge reconciling marketplace settlements cleanly into Xero and QuickBooks",
       "positioning_zh": "欧美跨境会计师常用的电商结算对账桥梁，自动按权责发生制拆分回款进 Xero / QuickBooks",
-      "key_limitation_en": "Requires Xero or QuickBooks and bills separately per marketplace channel and order tier",
-      "key_limitation_zh": "需配合 Xero / QuickBooks 等欧美会计软件使用，且每个销售渠道单独按单量计费",
+      "key_limitation_en": "Budget for a separate ledger. Choose single or combined order tiers and check connections. Mini excludes automated COGS.",
+      "key_limitation_zh": "另需总账软件。可单渠道订阅或按合并订单量与连接数选档，Mini 不含自动销售成本核算。",
       "official_url": "https://www.a2xaccounting.com",
       "audit_date": "2026-12"
     },
@@ -4572,15 +4575,15 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Essential from ~$155/mo (Shopify brands)",
-      "starting_price_zh": "Essential 约 $155/月起（面向 Shopify 品牌）",
+      "starting_price_en": "USD 340/mo on annual terms for 1,000 returns/year. Checkout+ by approval.",
+      "starting_price_zh": "年约 USD 340/月起，含 1,000 笔退货/年。Checkout+ 需审核",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Exchange-first Shopify returns platform converting cash refunds into instant size swaps and store credit",
       "positioning_zh": "专为 Shopify 服饰鞋履品牌打造的“换货优先”退换货履约系统，把退款转化为换码/店内抵用金",
-      "key_limitation_en": "High starting price and Shopify-exclusive—best justified for higher-volume apparel/footwear brands",
-      "key_limitation_zh": "起步月费偏高且深度绑定 Shopify 生态，更适合退货率较高的中大型服饰 DTC 品牌",
+      "key_limitation_en": "Request terms above the annual allowance. Verify US and Canadian domestic coverage and measure how a buyer fee affects checkout.",
+      "key_limitation_zh": "超出年度额度需询价。使用 Checkout+ 前应核对美加境内退件范围和买家付费对转化的影响",
       "official_url": "https://www.loopreturns.com",
       "audit_date": "2026-12"
     },
@@ -4678,8 +4681,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Permanent free tier (≤250 contacts, 500 emails/mo). Standard from USD 16/mo (Pro USD 59/mo with SMS credit)",
-      "starting_price_zh": "永久免费档（≤250 联系人、500 封/月）。Standard USD 16/月起（Pro USD 59/月含等额 SMS 额度）",
+      "starting_price_en": "Free for 250 contacts and 500 emails. Standard from USD 16, Pro from USD 59 per cycle. SMS extra.",
+      "starting_price_zh": "免费档 250 人、500 封。Standard 每期 USD 16 起，Pro 每期 USD 59 起，短信另购",
       "platforms": [
         "Shopify"
       ],
@@ -4905,15 +4908,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Starter $0 base ($25/mo min SMS spend); Growth ~$100/mo",
-      "starting_price_zh": "Starter 免费月租（最低消费 $25/月短信费起）；Growth 约 $100/月起",
+      "starting_price_en": "Starter has a USD 0 platform fee with a USD 49 monthly minimum after trial. Growth costs USD 100/month plus messages and carrier fees",
+      "starting_price_zh": "Starter 平台月费 USD 0，试用后每月最低消费 USD 49。Growth 月费 USD 100，另计短信和运营商费",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Shopify-native SMS lifecycle automation and two-way text commerce platform",
       "positioning_zh": "专为 Shopify 打造的合规美国短信（SMS）生命周期营销与双向短信导购工具",
-      "key_limitation_en": "SMS-only with carrier fees and primary focus on US/North American compliance",
-      "key_limitation_zh": "专注 SMS 单通道且主要面向北美手机号合规体系，另计运营商通道费",
+      "key_limitation_en": "Check destinations, message segments and carrier fees. Confirm availability and pricing for additional messaging channels.",
+      "key_limitation_zh": "按发送地区和短信分段计算用量，运营商费用另列。其他消息渠道须核对套餐与地区限制",
       "official_url": "https://postscript.io",
       "audit_date": "2026-12"
     },
@@ -4925,15 +4928,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Capped free tiers for Reviews/Loyalty; paid modules ~$15–$199+/mo",
-      "starting_price_zh": "评论/忠诚度含受限免费档；各模块付费版约 $15–$199/月起",
+      "starting_price_en": "Free entry for Reviews and Loyalty. Loyalty Pro from $199/mo.",
+      "starting_price_zh": "评论与忠诚度各有免费档，Loyalty Pro $199/月起",
       "platforms": [
         "Shopify"
       ],
-      "positioning_en": "Unified DTC retention suite spanning product reviews, loyalty points, referrals, and SMS/email",
-      "positioning_zh": "整合商品带图评论、积分忠诚度、裂变推荐与短信邮件的独立站留存产品家族",
-      "key_limitation_en": "Each module scales independently by order volume, making full-suite bundles costly",
-      "key_limitation_zh": "各子模块分别按月订单量阶梯收费，全部开通时年度总费用上升非常快",
+      "positioning_en": "Collect photo reviews, syndicate them to retailers and manage points and referrals.",
+      "positioning_zh": "收集图文评论、向零售渠道分发评价，管理积分与推荐奖励",
+      "key_limitation_en": "Reviews and Loyalty have separate order brackets. Native email and SMS have closed, so budget for an external messaging service.",
+      "key_limitation_zh": "评论与忠诚度分开按单量计费。原生邮件、短信已停用，需另接营销平台。",
       "official_url": "https://www.yotpo.com",
       "audit_date": "2026-12"
     },
@@ -4983,10 +4986,10 @@
       "name_zh": "Stamped.io",
       "category": "growth",
       "tier": "indexed",
-      "pricing_model": "freemium",
-      "mandatory_subscription": false,
-      "starting_price_en": "Free Lite tier (≤50 orders/mo); Basic from ~$23/mo",
-      "starting_price_zh": "Lite 免费档（≤50 单/月）；Basic 约 $23/月起",
+      "pricing_model": "subscription",
+      "mandatory_subscription": true,
+      "starting_price_en": "Paid widgets. USD 23/mo for 200 orders in one offer. Separate product quotes start at USD 199/mo.",
+      "starting_price_zh": "评论组件需付费。200 单方案示例 USD 23/月，另有 USD 199 起的产品报价，按合同确认",
       "platforms": [
         "Shopify"
       ],
@@ -5005,15 +5008,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier (≤200 orders/mo); Starter from ~$49/mo",
-      "starting_price_zh": "免费档（≤200 单/月）；Starter 约 $49/月起",
+      "starting_price_en": "Free to 200 orders/mo. Essential $15, Standard $79, Growth $199, Plus $999/mo billed annually.",
+      "starting_price_zh": "免费至每月 200 单。Essential $15、Standard $79、Growth $199、Plus 年付折合 $999/月",
       "platforms": [
         "Shopify"
       ],
-      "positioning_en": "Self-serve loyalty points, VIP tiers, and referral rewards widget built for growing Shopify stores",
-      "positioning_zh": "零代码在独立站部署消费积分、会员分级与老带新推荐奖励计划的轻量忠诚度插件",
-      "key_limitation_en": "Removing branding and unlocking full VIP tiers sits at the ~$199/mo Growth plan",
-      "key_limitation_zh": "超过 200 单/月须升级付费，去 Smile 品牌标识与深度 VIP 等级位于 $199/月 Growth 档",
+      "positioning_en": "Points, VIP tiers and referrals. Essential and Standard cover 500 and 1,000 monthly orders.",
+      "positioning_zh": "积分、会员分级与推荐奖励。Essential 和 Standard 每月含 500 和 1,000 单",
+      "key_limitation_en": "Growth includes VIP and 2,500 orders with $20 per extra 100. Smile Plus includes API access and 7,500 orders with $5 per extra 100.",
+      "key_limitation_zh": "VIP 从 Growth 开放，每月含 2,500 单，超额每百单 $20。Smile Plus 含 API 和 7,500 单，超额每百单 $5。",
       "official_url": "https://smile.io",
       "audit_date": "2026-12"
     },
@@ -5108,8 +5111,8 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Professional from ~$99/mo (billed annually)",
-      "starting_price_zh": "Standard / Professional 约 $99/月起（年付折算）",
+      "starting_price_en": "Annual rates start at $69/mo for Essentials or $99 per seat for Standard.",
+      "starting_price_zh": "Essentials 年付折月 $69，Standard 每席折月 $99",
       "platforms": [
         "Shopify",
         "TikTok Shop",
@@ -5117,8 +5120,8 @@
       ],
       "positioning_en": "Multi-brand social scheduling, unified social inbox, and approval-workflow suite",
       "positioning_zh": "面向多品牌团队的社媒矩阵排期、统一评论收件箱与多级审核发布平台",
-      "key_limitation_en": "No free tier and high ~$99/mo entry price compared to leaner schedulers like Buffer",
-      "key_limitation_zh": "已取消旧版免费档，起步月费较高（约 $99/月），单人卖家用 Buffer 性价比更高",
+      "key_limitation_en": "Essentials covers one user. Check Standard or higher seat pricing for a shared inbox.",
+      "key_limitation_zh": "Essentials 限单人，需共享收件箱时核对 Standard 以上的席位费。",
       "official_url": "https://www.hootsuite.com",
       "audit_date": "2026-12"
     },
@@ -5151,16 +5154,16 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Standard from ~$199/seat/mo",
-      "starting_price_zh": "Standard 约 $199/席位/月起",
+      "starting_price_en": "Annual rates per seat start at $79/mo for Essentials or $199 for Standard.",
+      "starting_price_zh": "Essentials 年付折月 $79/席，Standard 每席折月 $199",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
       "positioning_en": "Enterprise social publishing, brand sentiment listening, competitor analytics, and care suite",
       "positioning_zh": "企业级社媒发布、品牌舆情监听（Social Listening）、竞品社媒基准与客服协作平台",
-      "key_limitation_en": "Steep per-seat enterprise pricing (~$199+/seat/mo) geared strictly toward larger teams",
-      "key_limitation_zh": "按席位高价订阅（$199+/席位/月），仅适合成熟出海品牌或代运营机构",
+      "key_limitation_en": "Standard includes five social profiles. Compare add-ons and tier changes before expanding.",
+      "key_limitation_zh": "Standard 含 5 个社媒账号，扩展账号前需比较升档和加购费用。",
       "official_url": "https://sproutsocial.com",
       "audit_date": "2026-12"
     },
@@ -5172,8 +5175,8 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier (1 brand, 50 posts/mo); Starter ~$18–$22/mo",
-      "starting_price_zh": "永久免费档（1 个品牌、50 条/月）；Starter 约 $18–$22/月起",
+      "starting_price_en": "Free for 1 brand, 20 posts/mo. From $20/mo annually, X extra.",
+      "starting_price_zh": "免费 1 品牌每月 20 帖。年付约 $20/月起，X 另计",
       "platforms": [
         "Shopify",
         "TikTok Shop",
@@ -5278,15 +5281,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Free summary dashboard; Attribution Starter from ~$129/mo (scales by GMV)",
-      "starting_price_zh": "Founders Dashboard 含免费版；Starter 归因像素约 $129/月起（按 GMV 阶梯）",
+      "starting_price_en": "Free includes basic attribution. Foundation and Automate use annual GMV quotes with a 12-month commitment.",
+      "starting_price_zh": "免费版（Free）含基础归因。Foundation 与 Automate 按年 GMV 询价，付费方案承诺 12 个月",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Shopify first-party attribution pixel, blended MER dashboard, creative analytics, and cohort reporting",
       "positioning_zh": "Shopify 品牌广泛使用的第一方像素归因、跨渠道 MER 汇总、素材 ROAS 与复购队列分析看板",
-      "key_limitation_en": "GMV-tiered pricing escalates quickly—best justified once monthly paid-ad spend scales",
-      "key_limitation_zh": "按店铺年度 GMV 阶梯涨价显著，月广告消耗较低的冷启动小店投入产出比不划算",
+      "key_limitation_en": "Paid analytics carry an annual term. Organic sales can raise the GMV tier even with flat ad spend.",
+      "key_limitation_zh": "进阶归因按年签约，自然订单也可能抬高计费档位。先核对付费分析能否改善投放。",
       "official_url": "https://www.triplewhale.com",
       "audit_date": "2026-12"
     },
@@ -5298,15 +5301,15 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Starter from ~$1,000/mo (mid-market/enterprise ad spenders)",
-      "starting_price_zh": "Starter 约 $1,000/月起（面向中大型多渠道投流品牌）",
+      "starting_price_en": "Shopify from ~$1,500/mo. Professional from ~$3,500/mo annually.",
+      "starting_price_zh": "Shopify 约 $1,500/月起，专业版年付折月约 $3,500 起",
       "platforms": [
         "Shopify"
       ],
       "positioning_en": "Enterprise multi-touch attribution and media-mix modeling platform for high-spend DTC brands",
       "positioning_zh": "面向高消耗欧美 DTC 品牌的多触点归因与媒体组合模型（MMM）全渠道广告测量平台",
-      "key_limitation_en": "Starts around $1,000/mo—strictly for brands running substantial multi-channel ad budgets",
-      "key_limitation_zh": "月费 $1,000 起步，完全面向月广告预算数万美元以上的成熟品牌",
+      "key_limitation_en": "Ad spend, channels, stores and pageviews affect the quote. Confirm trial terms and export access.",
+      "key_limitation_zh": "广告支出、渠道、店铺和浏览量都会影响报价。试用条件和数据导出范围需事先确认。",
       "official_url": "https://www.northbeam.io",
       "audit_date": "2026-12"
     },
@@ -5318,8 +5321,8 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Revenue-tiered subscription starting around ~$230+/mo",
-      "starting_price_zh": "按追踪营收规模阶梯订阅（约 $230+/月起）",
+      "starting_price_en": "Tracked revenue quotes. Shopify examples $69–129/mo, Business from ~$230/mo annually.",
+      "starting_price_zh": "按归因营收报价。Shopify 试算 $69–129/月，年约商业版约 $230/月起",
       "platforms": [
         "Shopify"
       ],
@@ -5358,15 +5361,15 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free Basic (35 sessions/day); Plus from ~$39/mo",
-      "starting_price_zh": "Basic 免费（35 会话/天）；Plus 约 $39/月起",
+      "starting_price_en": "Contentsquare Free. Growth from $39/mo annually or $49 monthly.",
+      "starting_price_zh": "Contentsquare 免费档。Growth 年付折合 $39/月起，月付 $49 起",
       "platforms": [
         "Shopify"
       ],
-      "positioning_en": "Storefront CRO suite pairing heatmaps and replays with exit-intent customer feedback surveys",
-      "positioning_zh": "结合热力图、会话录屏与弃购退出原因弹窗调研的独立站转化率优化（CRO）工具",
-      "key_limitation_en": "Tight 35 daily sessions on free plan—Microsoft Clarity beats it on pure free heatmaps/replays",
-      "key_limitation_zh": "免费档每日录屏额度极低（仅 35 会话），单纯看热力图与录屏时 Microsoft Clarity 更划算",
+      "positioning_en": "Heatmaps, session replay and on-site surveys. Growth starts at 7,000 monthly sessions.",
+      "positioning_zh": "热力图、会话回放与站内问卷。Growth 从每月 7,000 会话起按量分档",
+      "key_limitation_en": "Free samples about 5% of 200,000 monthly sessions, with up to 10,000 replays for one month and 100 survey responses. Growth retains analytics for 13 months, with separate replay limits.",
+      "key_limitation_zh": "免费档每月 20 万会话约抽样 5%，最多 1 万条回放保留 1 个月，含 100 份问卷回复。Growth 分析数据留存 13 个月，回放另限。",
       "official_url": "https://contentsquare.com/hotjar/",
       "audit_date": "2026-12"
     },
@@ -5582,18 +5585,18 @@
       "tier": "indexed",
       "pricing_model": "freemium",
       "mandatory_subscription": false,
-      "starting_price_en": "Free tier (100 credits/mo); Starter from ~$149/mo",
-      "starting_price_zh": "免费档（100 积分/月）；Starter 约 $149/月起",
+      "starting_price_en": "Free 100 data credits/mo. Flex $50, Launch $185, Growth $495/mo.",
+      "starting_price_zh": "免费 100 数据积分/月。Flex $50，Launch $185，Growth $495/月。",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
       "positioning_en": "Waterfall data-enrichment spreadsheet automating personalized B2B retail buyer and distributor research",
       "positioning_zh": "串联数十家商业数据供应商进行瀑布流补全与个性化开发信研究的 B2B 增长自动化表格",
-      "key_limitation_en": "High ~$149/mo paid entry and workflow learning curve—best suited for higher-ACV B2B export sales",
-      "key_limitation_zh": "付费起步价高（$149/月起）且表格编排有一定学习曲线，适合高客单 B2B 出海团队",
+      "key_limitation_en": "Actions reset each cycle. Paid monthly Data Credits accumulate up to twice the monthly allowance. Renew at the same or a higher annual tier to carry over unused credits up to 15% of the annual allowance. CRM sync and webhook triggers require Growth or above.",
+      "key_limitation_zh": "Actions 每期清零。付费月档数据积分最多累积到月额的 2 倍。年约同档或升档续签时，剩余积分最多结转年额的 15%。CRM 同步和 Webhook 触发需 Growth 或更高档。",
       "official_url": "https://www.clay.com",
-      "audit_date": "2026-12"
+      "audit_date": "2027-01"
     },
     {
       "slug": "pipedrive",
@@ -5603,16 +5606,16 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Essential ~$14–$24/seat/mo (billed annually)",
-      "starting_price_zh": "Essential 约 $14–$24/席位/月起（年付折算）",
+      "starting_price_en": "Lite / Growth / Premium / Ultimate cost $14 / $39 / $59 / $79 per seat monthly on annual billing.",
+      "starting_price_zh": "Lite / Growth / Premium / Ultimate 年付每席每月 $14 / $39 / $59 / $79。",
       "platforms": [
         "Shopify",
         "Amazon"
       ],
-      "positioning_en": "Clean deal-pipeline CRM tailored for B2B wholesale negotiations, OEM custom orders, and trade-show leads",
-      "positioning_zh": "界面极其清爽的交易漏斗驱动型销售 CRM，适合跟进 OEM 定制大单、海外分销商与展会询盘",
-      "key_limitation_en": "No permanent free plan (14-day trial only) and built for B2B sales pipelines rather than B2C retail flows",
-      "key_limitation_zh": "无永久免费档（仅 14 天试用），且聚焦 B2B 销售跟单而非 C 端零售自动营销",
+      "positioning_en": "Track wholesale inquiries, quotes and orders in a shared sales pipeline",
+      "positioning_zh": "从询盘、报价到成交，按销售漏斗管理批发与定制订单",
+      "key_limitation_en": "Trial only. Full email sync and follow-up automation start on Growth.",
+      "key_limitation_zh": "没有永久免费档。Lite 不含完整邮件同步与跟进自动化，需从 Growth 起核价。",
       "official_url": "https://www.pipedrive.com",
       "audit_date": "2026-12"
     }

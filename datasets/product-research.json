@@ -1,13 +1,16 @@
 {
   "schemaVersion": "2.0",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "verifiedDate": "2026-12",
+  "verifiedDate": "2026-12/2027-01",
+  "temporalCoverage": "2026-12/2027-01",
+  "releaseDate": "2027-01-01",
   "publisher": {
     "name": "EcomFlow Hub",
     "url": "https://ecomflowhub.com"
   },
   "methodologyUrl": "https://ecomflowhub.com/methodology",
+  "releaseManifest": "https://ecomflowhub.com/data/open-data-release.json",
   "datasetId": "product-research",
   "reportUrl": "https://ecomflowhub.com/benchmarks/product-research",
   "title": {
@@ -203,8 +206,8 @@
       "tier": "flagship",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Limited free trial. Seller's Bundle USD 49.99/mo billed monthly (discounted annually)",
-      "starting_price_zh": "提供有限次免费试用。Seller's Bundle 月付 USD 49.99/月（年付折合更低）",
+      "starting_price_en": "AI Toolset USD 399.99/year (USD 33.33/mo) or USD 59.99 monthly, before add-ons.",
+      "starting_price_zh": "AI Toolset 年付 USD 399.99（折合 USD 33.33/月），月付 USD 59.99，附加包另计",
       "platforms": [
         "Amazon"
       ],
@@ -243,8 +246,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Free web/extension traffic snapshots; Starter from ~$125–$199/mo (lower billed annually)",
-      "starting_price_zh": "官网/插件提供免费快照预览；Starter 约 $125–$199/月起（年付折合更低）",
+      "starting_price_en": "Free snapshots. CI about $125/mo annually or $199 monthly. SEO + AEO from $333/mo annually.",
+      "starting_price_zh": "免费快照。竞争情报年付折月约 $125，月付约 $199。含 SEO 与 AEO 的组合年付折月约 $333。",
       "platforms": [
         "Shopify",
         "Amazon",
@@ -253,8 +256,8 @@
       ],
       "positioning_en": "Competitive traffic, channel-mix, referral, and keyword intelligence platform for DTC storefronts and marketplaces",
       "positioning_zh": "用于拆解独立站与竞品官网总流量、渠道结构、核心外链与付费投放来源的竞争情报平台",
-      "key_limitation_en": "High paid entry cost (~$125–$199/mo), and traffic estimates lose precision on small domains (<10k visits/mo)",
-      "key_limitation_zh": "付费版价格偏高（Starter 档即超 $125/月），对低月流量的冷启动独立站估算误差较大",
+      "key_limitation_en": "Small-site estimates can be noisy. Check historical and country coverage before comparing seasons.",
+      "key_limitation_zh": "小站流量估算误差较大，比较季节波动前先核对历史月份与国家覆盖",
       "official_url": "https://www.similarweb.com",
       "audit_date": "2026-12"
     },
@@ -287,8 +290,8 @@
       "tier": "flagship",
       "pricing_model": "freemium",
       "mandatory_subscription": true,
-      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo and Business USD 199/mo. Network access varies.",
-      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月，Business USD 199/月。跨渠道查询范围随套餐变化。",
+      "starting_price_en": "Starter USD 49/mo, Premium USD 99/mo. Confirm the Business bundle at checkout.",
+      "starting_price_zh": "Starter USD 49/月，Premium USD 99/月。Business 需确认版本和结账价。",
       "platforms": [
         "Shopify",
         "TikTok Shop"
@@ -598,16 +601,16 @@
       "tier": "indexed",
       "pricing_model": "subscription",
       "mandatory_subscription": true,
-      "starting_price_en": "Starter from ~$77/mo (discounted annually)",
-      "starting_price_zh": "Starter 约 $77/月起（年付折合更低）",
+      "starting_price_en": "Basic about $49/mo for 30k credits, Advanced $99 for 100k",
+      "starting_price_zh": "Basic 月付约 $49 含 3 万积分，Advanced 约 $99 含 10 万积分",
       "platforms": [
         "TikTok Shop",
         "Shopify"
       ],
       "positioning_en": "Dedicated TikTok paid-ad creative library, winning product finder, and advertiser spy tool",
       "positioning_zh": "专注 TikTok 信息流广告素材库、爆品落地页与广告主投放趋势的分析平台",
-      "key_limitation_en": "Relatively steep monthly subscription with daily query caps on lower plans",
-      "key_limitation_zh": "入门订阅价格偏高且单日查询条数受套餐档位限制",
+      "key_limitation_en": "Plan credits reset each billing month. Listing results cost 1 credit each and details cost 20. Top-ups have separate terms.",
+      "key_limitation_zh": "订阅积分按账期月重置，列表每条 1 积分、打开详情 20 积分。另购积分规则不同。",
       "official_url": "https://www.pipiads.com",
       "audit_date": "2026-12"
     },
